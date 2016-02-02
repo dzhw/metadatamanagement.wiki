@@ -2,7 +2,7 @@
 Welcome to the Wiki of the MetadataManagement platform of our Research Data Center (RDC)!
 
 This Wiki contains documentation for developers of the MetadataManagement platform as well as for users.
-- [Product Vision](Vision)
+- [Product Vision](Product Vision)
 - [Glossary](Glossary)
-- [Definition of Done](Dod)
-- [Sprint History](Sprint_History)
+- [Definition of Done](Definition of Done)
+- [Sprint History](Sprint History)

@@ -35,8 +35,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 = Sprint Retrospektiven =
 Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hieraus resultierenden Aufgaben sind zusätzlich beschrieben.
 
-[[./images/retros/Retro%201/IMG_1461.JPG|width=20px]]
 == Sprint 1 ==
+[[https://raw.githubusercontent.com/wiki/dzhw/metadatamanagement/images/retros/Retro%201/IMG_1461.JPG]] 
 @Karsten, René: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 
 @Amine, Daniel, René: Wir möchten mehr und früher Fragen stellen, dafür wollen wir Pair Programming ausprobieren.
@@ -47,16 +47,14 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 
 
 == Sprint 2 ==
-{|
-|| [[https://raw.githubusercontent.com/wiki/dzhw/metadatamanagement/images/retros/Retro%201/IMG_1461.JPG|width=20px]]      || @Karsten, René, Andreas: Wir möchten ein für alle sichtbares Product Backlog anlegen.
+[[https://raw.githubusercontent.com/wiki/dzhw/metadatamanagement/images/retros/Retro%201/IMG_1461.JPG]]
+@Karsten, René, Andreas: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 
 @DevTeam: Wir wollen Aufgaben in denen der Controller und das zugehörige Thymeleaf Template entwickelt werden muss, nur noch zu zweit machen.
 
 @Andreas: Weiter darauf achten, dass wir detaillierte Sprint Backlog Items schreiben
 
 @alle: Änderungen am Domänenmodell sollen immer an alle kommuniziert werden.
-
-|}
 
 [[File:Retrospektive Sprint 3.jpg|left|thumb|Retrospektive Sprint 3|100px]]
 == Sprint 3 ==

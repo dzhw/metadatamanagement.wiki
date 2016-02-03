@@ -45,7 +45,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 
 @Andreas, Amine, Daniel, René: Wir möchten Product Backlog Items im Sprint Planning systematischer runterbrechen in Sprint Backlog Items.
 
-[[File:Retrospektive Sprint 2.jpg|left|thumb|Retrospektive Sprint 2|100px]]
+[[https://raw.githubusercontent.com/wiki/dzhw/metadatamanagement/images/retros/Retro%201/IMG_1461.JPG|left|thumb|Retrospektive Sprint 2|100px]]
 == Sprint 2 ==
 @Karsten, René, Andreas: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 

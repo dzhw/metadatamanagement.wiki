@@ -1,0 +1,31 @@
+# Sprint History
+{| class="wikitable sortable"
+|-
+! Sprint                          !! Zeitraum         !! Sprint Vision                          !! Teamkapazität (in PT)               !! Geschätzt (Story Points)    !! Geschafft (Story Points) 
+|-
+|style="text-align:right"| 1      || 21.7 - 3.8.2015  || Variablenmanagement (anlegen & suchen) || Entwickler: 20, Domänenexperte: 5   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+1%22 0]
+|-
+|style="text-align:right"| 2      || 4.8. - 17.8.2015 || Variablenmanagement (anlegen & suchen) || Entwickler: 24, Domänenexperte: 5   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+2%22 8]
+|-
+|style="text-align:right"| 3      || 18.8. - 31.8.2015 || Search-As-You-Type & Variablen bearbeiten || Entwickler: 28, Domänenexperte: 5   ||style="text-align:right"| 39 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+3%22 39]
+|-
+|style="text-align:right"| 4      || 1.9. - 14.9.2015 || Filtering Variables & Variable Details || Entwickler: 30, Domänenexperte: 5   ||style="text-align:right"| 31 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%204 26]
+|-
+|style="text-align:right"| 5      || 15.9. - 28.9.2015 || Legal Requirements & Filterorder || Entwickler: 21,5, Domänenexperte: 3  ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%205 16]
+|-
+|style="text-align:right"| 6      || 29.9. - 12.10.2015 || Question Management & Suggest-As-You-Type || Entwickler: 14, Domänenexperte: 5  ||style="text-align:right"| 56 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%206 15]
+|-
+|style="text-align:right"| 7      || 13.10. - 26.10.2015 || Question Management & Suggest-As-You-Type || Entwickler: 10, Domänenexperte: 5  ||style="text-align:right"| 41 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%207 0]
+|-
+|style="text-align:right"| 8      || 27.10. - 9.11.2015 || Migrate to JHipster and Start Metadataschema || Entwickler: 24, Domänenexperte: 3,5  ||style="text-align:right"| 74 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%208 61]
+|-
+|style="text-align:right"| 9      || 10.11. - 23.11.2015 || Migrate to MongoDB and reanimate search || Entwickler: 30, Domänenexperte: 4  ||style="text-align:right"| 51 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%209 18]
+|-
+|style="text-align:right"| 10     || 24.11. - 07.12.2015 || Save the world                          || Entwickler: 29, Domänenexperte: 2,5  ||style="text-align:right"| 81 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2010 76]
+|-
+|style="text-align:right"| 11     || 08.12. - 21.12.2015 || Test the REST                           || Entwickler: 27, Domänenexperte: 4    ||style="text-align:right"| 88 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2011 58]
+|-
+|style="text-align:right"| 12     || 12.01.2016 - 25.01.2016 || Möge das Testen mit dir sein                       || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| 92  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2012 64]
+|-
+|style="text-align:right"| 13     || 26.01.2016 - 08.02.2016 || ??                       || Entwickler: 28, Domänenexperte: 5    ||style="text-align:right"| 119  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2013 ??]
+|}

@@ -5,6 +5,7 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 
 ## Developer Docs
 * [[Domain Model]]
+* [[Sprint History]]
 * [[Definition of Done]]
 
 ## User Docs

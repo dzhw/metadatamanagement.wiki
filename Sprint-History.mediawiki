@@ -1,7 +1,9 @@
-# Sprint History
+= Sprint History =
+Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ein Sprint bei uns auf zwei Wochen begrenzt ist, sollte sich hieraus nach der Durchführung von mehreren Sprints eine Entwicklungsgeschwindigkeit ableiten lassen.
+
 {| class="wikitable sortable"
 |-
-! Sprint                          !! Zeitraum         !! Sprint Vision                          !! Teamkapazität (in PT)               !! Geschätzt (Story Points)    !! Geschafft (Story Points) 
+! Sprint                          !! Zeitraum         !! Sprint Vision                          !! Teamkapazität (in PT)               !! Geschätzt (Story Points)    !! Geschafft (Story Points)
 |-
 |style="text-align:right"| 1      || 21.7 - 3.8.2015  || Variablenmanagement (anlegen & suchen) || Entwickler: 20, Domänenexperte: 5   ||style="text-align:right"| 28 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+1%22 0]
 |-
@@ -29,3 +31,133 @@
 |-
 |style="text-align:right"| 13     || 26.01.2016 - 08.02.2016 || ??                       || Entwickler: 28, Domänenexperte: 5    ||style="text-align:right"| 119  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2013 ??]
 |}
+
+== Sprint Retrospektiven ==
+Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hieraus resultierenden Aufgaben sind zusätzlich beschrieben.
+
+[[File:images/retros/Retro 1/IMG_1461.jpg|left|thumb|Retrospektive Sprint 1|50px]]
+=== Sprint 1 ===
+@Karsten, René: Wir möchten ein für alle sichtbares Product Backlog anlegen.
+
+@Amine, Daniel, René: Wir möchten mehr und früher Fragen stellen, dafür wollen wir Pair Programming ausprobieren.
+
+@Andreas: Bitte achte darauf, dass wir neue Kollegen besser einarbeiten.
+
+@Andreas, Amine, Daniel, René: Wir möchten Product Backlog Items im Sprint Planning systematischer runterbrechen in Sprint Backlog Items.
+
+[[File:Retrospektive Sprint 2.jpg|left|thumb|Retrospektive Sprint 2|100px]]
+=== Sprint 2 ===
+@Karsten, René, Andreas: Wir möchten ein für alle sichtbares Product Backlog anlegen.
+
+@DevTeam: Wir wollen Aufgaben in denen der Controller und das zugehörige Thymeleaf Template entwickelt werden muss, nur noch zu zweit machen.
+
+@Andreas: Weiter darauf achten, dass wir detaillierte Sprint Backlog Items schreiben
+
+@alle: Änderungen am Domänenmodell sollen immer an alle kommuniziert werden.
+
+[[File:Retrospektive Sprint 3.jpg|left|thumb|Retrospektive Sprint 3|100px]]
+=== Sprint 3 ===
+@Karsten, René: Product Backlog bei Github Issues anlegen und zusätzlich im Wiki dokumentieren, wie jeder PBIs anlegen kann.
+
+@DevTeam: Aufgaben untereinander ggf, nach dem Daily umverteilen, wenn einzelne nichts zu tun haben.
+
+@alle: Andreas früher testen lassen.
+
+@DevTeam: Prioritäten für das Testen durch Andreas festlegen.
+
+@René: Neue ToDos ins Product Backlog aufnehmen.
+
+@René: GUI Tests in Definition of Done aufnehmen.
+
+[[File:Retrospektive Sprint 4.jpg|left|thumb|Retrospektive Sprint 4|100px]]
+=== Sprint 4 ===
+@alle: Bei Planung neuer Items beachten, dass Wissen breiter gestreut wird.
+
+@alle: Worklow (Development->Review->Test) beibehalten.
+
+@René: Automatisierte Tests (w3c) auf Prio 1 setzen.
+
+@alle: Karsten weiter auf seine Pflichten als Product Owner hinweisen.
+
+@Entwickler: Hinweis an Tester geben, auf was beim Testen zu achten ist.
+
+@Andreas: Überlegen ob Hiwi beim Testen unterstützen könnte.
+
+@Daniel: Mögliche Bachelorarbeit im Kopf behalten (Fokus Sommersemester 2016)
+
+[[File:Retrospektive Sprint 5.jpg|left|thumb|Retrospektive Sprint 5|100px]]
+=== Sprint 5 ===
+@Karsten: Bitte an den Reviews teilnehmen
+
+@Karsten: Bitte die Kommunikation mit den SoWis intensivieren
+
+@Andreas: Am Ende des Sprints 100% Deiner Zeit freihalten
+
+@alle: Auch halbfertige Items in der Review vorstellen und diskutieren
+
+@Entwickler: Product Backlog Item für autom. Javascripttest schreiben
+
+@René: Termin mit Karsten zum Thema Assistent Product Owner machen
+
+[[File:Retrospektive Sprint 7.jpg|left|thumb|Retrospektive Sprint 7|100px]]
+=== Sprint 7 ===
+@alle: Noch ein wenig aushalten, dass die Produkt Vision (Aufgabenstellung) unklar ist.
+
+@René: Scrum Board (nicht digital) wieder beleben.
+
+@Karsten: Ein Metadatenschema entwerfen, damit das Product Backlog mehr und genauere Items enthält.
+
+@Karsten: Im Jour Fixe ansprechen, wie Anforderungen kommuniziert werden sollen.
+
+[[File:Retrospektive Sprint 8.jpg|left|thumb|Retrospektive Sprint 8|100px]]
+=== Sprint 8 ===
+@René: Vorschlag einer korrigierten Produktvision erstellen und Karsten vorlegen.
+
+@Andreas, René: Anfangen mit der Erstellung des Metadatenschemas.
+
+[[File:Retrospektive Sprint 9.jpg|left|thumb|Retrospektive Sprint 9|100px]]
+=== Sprint 9 ===
+@René: Kreativere Moderationstechniken für Retrospektiven verwenden.
+
+@Franky: Weiteren Termin für Erstellung des Metadatenschemas machen.
+
+@Franky: Termin mit Karsten zum Thema "Diskussion Variablenreport" machen.
+
+@Karsten: Neue Devrechner für Amine und Daniel besorgen!
+
+@Amine: Früher Fragen!
+
+@alle: Variablenreport prototypisch in den nächsten Sprints implementieren.
+
+[[File:Retrospektive Sprint 10.jpg|left|thumb|Retrospektive Sprint 10|100px]]
+=== Sprint 10 ===
+@alle: Abwarten, dass sich das Thema "Hardwarelager" durch Katharina erledigt.
+
+@Karsten: Bitte ein großes Whiteboard besorgen.
+
+@Karsten: Mehr Product Backlog Items schreiben!
+
+@alle: Mehr Bug Issues anlegen.
+
+@alle: Während des Sprints nur Aufgaben im Rahmen von Sprint Backlog Items machen.
+
+@Karsten: Mehr Feedback von den Sowis einholen.
+
+@René: Bei der Erstellung des Metadatenschemas, Franky an DDI erinnern, um möglichst konform zu bleiben.
+
+@alle: Abwarten und prüfen, dass wir ein immer höheres Tempo erreichen.
+
+=== Sprint 11 ===
+Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
+
+[[File:Retrospektive Sprint 12.jpg|left|thumb|Retrospektive Sprint 12|100px]]
+=== Sprint 12 ===
+@alle: Weiter aushalten, dass das Domänenmodell erst langsam klarer wird.
+
+@DevTeam: Kritisch beobachten, ob die hohe Testabdeckung weiter notwendig ist und später diskutieren.
+
+@René: Zu einem gemeinsamen Termin zur Vorstellung des Metadatenschemas einladen.
+
+@Karsten: Glossar anfangen und von René und Franky reviewen lassen.
+
+@Franky: Weiter kritisch beobachten, ob Testen bereits möglich ist, wenn Issue Status Test bekommt.

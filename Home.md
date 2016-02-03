@@ -7,6 +7,7 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 * [[Domain Model]]
 * [[Sprint History]]
 * [[Definition of Done]]
+* [[CI Pipeline]]
 
 ## User Docs
 * [[Glossary]]

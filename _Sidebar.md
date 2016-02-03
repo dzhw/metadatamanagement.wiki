@@ -3,5 +3,5 @@
 **Developer Docs**
 * [[Definition of Done]]
 
-** User Docs
+**User Docs**
 * [[Glossary]]

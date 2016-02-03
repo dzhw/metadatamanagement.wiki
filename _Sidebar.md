@@ -1,5 +1,7 @@
 [Wiki Home](Home)
-- [Product Vision](Product Vision)
-- [Glossary](Glossary)
-- [Definition of Done](Definition of Done)
-- [Sprint History](Sprint History)
+
+**Developer Docs**
+* [[Definition of Done]]
+
+** User Docs
+* [[Glossary]]

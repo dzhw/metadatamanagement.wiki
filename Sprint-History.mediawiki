@@ -1,4 +1,4 @@
-== Sprint History ==
+= Sprint History =
 Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ein Sprint bei uns auf zwei Wochen begrenzt ist, sollte sich hieraus nach der Durchführung von mehreren Sprints eine Entwicklungsgeschwindigkeit ableiten lassen.
 
 {| class="wikitable sortable"
@@ -32,11 +32,11 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 13     || 26.01.2016 - 08.02.2016 || ??                       || Entwickler: 28, Domänenexperte: 5    ||style="text-align:right"| 119  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2013 ??]
 |}
 
-== Sprint Retrospektiven ==
+= Sprint Retrospektiven =
 Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hieraus resultierenden Aufgaben sind zusätzlich beschrieben.
 
 [[images/retros/Retro 1/IMG_1461.jpg]]
-=== Sprint 1 ===
+== Sprint 1 ==
 @Karsten, René: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 
 @Amine, Daniel, René: Wir möchten mehr und früher Fragen stellen, dafür wollen wir Pair Programming ausprobieren.
@@ -46,7 +46,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @Andreas, Amine, Daniel, René: Wir möchten Product Backlog Items im Sprint Planning systematischer runterbrechen in Sprint Backlog Items.
 
 [[File:Retrospektive Sprint 2.jpg|left|thumb|Retrospektive Sprint 2|100px]]
-=== Sprint 2 ===
+== Sprint 2 ==
 @Karsten, René, Andreas: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 
 @DevTeam: Wir wollen Aufgaben in denen der Controller und das zugehörige Thymeleaf Template entwickelt werden muss, nur noch zu zweit machen.
@@ -56,7 +56,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @alle: Änderungen am Domänenmodell sollen immer an alle kommuniziert werden.
 
 [[File:Retrospektive Sprint 3.jpg|left|thumb|Retrospektive Sprint 3|100px]]
-=== Sprint 3 ===
+== Sprint 3 ==
 @Karsten, René: Product Backlog bei Github Issues anlegen und zusätzlich im Wiki dokumentieren, wie jeder PBIs anlegen kann.
 
 @DevTeam: Aufgaben untereinander ggf, nach dem Daily umverteilen, wenn einzelne nichts zu tun haben.
@@ -70,7 +70,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @René: GUI Tests in Definition of Done aufnehmen.
 
 [[File:Retrospektive Sprint 4.jpg|left|thumb|Retrospektive Sprint 4|100px]]
-=== Sprint 4 ===
+== Sprint 4 ==
 @alle: Bei Planung neuer Items beachten, dass Wissen breiter gestreut wird.
 
 @alle: Worklow (Development->Review->Test) beibehalten.
@@ -86,7 +86,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @Daniel: Mögliche Bachelorarbeit im Kopf behalten (Fokus Sommersemester 2016)
 
 [[File:Retrospektive Sprint 5.jpg|left|thumb|Retrospektive Sprint 5|100px]]
-=== Sprint 5 ===
+== Sprint 5 ==
 @Karsten: Bitte an den Reviews teilnehmen
 
 @Karsten: Bitte die Kommunikation mit den SoWis intensivieren
@@ -100,7 +100,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @René: Termin mit Karsten zum Thema Assistent Product Owner machen
 
 [[File:Retrospektive Sprint 7.jpg|left|thumb|Retrospektive Sprint 7|100px]]
-=== Sprint 7 ===
+== Sprint 7 ==
 @alle: Noch ein wenig aushalten, dass die Produkt Vision (Aufgabenstellung) unklar ist.
 
 @René: Scrum Board (nicht digital) wieder beleben.
@@ -110,13 +110,13 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @Karsten: Im Jour Fixe ansprechen, wie Anforderungen kommuniziert werden sollen.
 
 [[File:Retrospektive Sprint 8.jpg|left|thumb|Retrospektive Sprint 8|100px]]
-=== Sprint 8 ===
+== Sprint 8 ==
 @René: Vorschlag einer korrigierten Produktvision erstellen und Karsten vorlegen.
 
 @Andreas, René: Anfangen mit der Erstellung des Metadatenschemas.
 
 [[File:Retrospektive Sprint 9.jpg|left|thumb|Retrospektive Sprint 9|100px]]
-=== Sprint 9 ===
+== Sprint 9 ==
 @René: Kreativere Moderationstechniken für Retrospektiven verwenden.
 
 @Franky: Weiteren Termin für Erstellung des Metadatenschemas machen.
@@ -130,7 +130,7 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 @alle: Variablenreport prototypisch in den nächsten Sprints implementieren.
 
 [[File:Retrospektive Sprint 10.jpg|left|thumb|Retrospektive Sprint 10|100px]]
-=== Sprint 10 ===
+== Sprint 10 ==
 @alle: Abwarten, dass sich das Thema "Hardwarelager" durch Katharina erledigt.
 
 @Karsten: Bitte ein großes Whiteboard besorgen.
@@ -147,11 +147,11 @@ Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hier
 
 @alle: Abwarten und prüfen, dass wir ein immer höheres Tempo erreichen.
 
-=== Sprint 11 ===
+== Sprint 11 ==
 Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 
 [[File:Retrospektive Sprint 12.jpg|left|thumb|Retrospektive Sprint 12|100px]]
-=== Sprint 12 ===
+== Sprint 12 ==
 @alle: Weiter aushalten, dass das Domänenmodell erst langsam klarer wird.
 
 @DevTeam: Kritisch beobachten, ob die hohe Testabdeckung weiter notwendig ist und später diskutieren.

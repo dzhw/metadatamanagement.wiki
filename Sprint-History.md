@@ -3,4 +3,4 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Ein S
 
 |Sprint  |Zeitraum    |Sprint Vision |Teamkapazität (in PT) |Geschätzt (Points) |Geschafft (Points)|
 |--------|------------|--------------|----------------------|-------------------------|------------------------|
-
+|1       | 21.7 - 3.8.2015|Variablenmanagement (anlegen & suchen)|Entwickler: 20, Domänenexperte: 5|28|[0](https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+1%22)|

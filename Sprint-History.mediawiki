@@ -1,4 +1,4 @@
-= Sprint History =
+== Sprint History ==
 Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ein Sprint bei uns auf zwei Wochen begrenzt ist, sollte sich hieraus nach der Durchführung von mehreren Sprints eine Entwicklungsgeschwindigkeit ableiten lassen.
 
 {| class="wikitable sortable"
@@ -35,7 +35,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 == Sprint Retrospektiven ==
 Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hieraus resultierenden Aufgaben sind zusätzlich beschrieben.
 
-[[File:'images/retros/Retro 1/IMG_1461.jpg'|left|thumb|Retrospektive Sprint 1|50px]]
+[[images/retros/Retro 1/IMG_1461.jpg]]
 === Sprint 1 ===
 @Karsten, René: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 

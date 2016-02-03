@@ -4,5 +4,5 @@
 * [[Domain Model]]
 * [[Definition of Done]]
 
-** User Docs
+**User Docs**
 * [[Glossary]]

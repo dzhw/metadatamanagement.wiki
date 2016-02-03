@@ -35,7 +35,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 = Sprint Retrospektiven =
 Hier sind die Fotoprotokolle zu unseren Sprint Retrospektiven abgelegt. Die hieraus resultierenden Aufgaben sind zusätzlich beschrieben.
 
-[[/images/retros/Retro%201/IMG_1461.JPG]]
+[[./images/retros/Retro%201/IMG_1461.JPG|width=20px]]
 == Sprint 1 ==
 @Karsten, René: Wir möchten ein für alle sichtbares Product Backlog anlegen.
 

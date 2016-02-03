@@ -4,6 +4,7 @@ Welcome to the Wiki of the MetadataManagement platform of our Research Data Cent
 This Wiki contains documentation for developers of the MetadataManagement platform as well as for users of the MetadataManagement platform.
 
 ## Developer Docs
+* [[Domain Model]]
 * [[Definition of Done]]
 
 ## User Docs

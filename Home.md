@@ -5,6 +5,7 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 
 ## Developer Docs
 * [[Domain Model]]
+* [[System Architecture]]
 * [[Sprint History]]
 * [[Definition of Done]]
 * [[CI Pipeline]]

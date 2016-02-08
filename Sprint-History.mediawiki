@@ -29,7 +29,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 12     || 12.01.2016 - 25.01.2016 || Möge das Testen mit dir sein                       || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| 92  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2012 64]
 |-
-|style="text-align:right"| 13     || 26.01.2016 - 08.02.2016 || ??                       || Entwickler: 28, Domänenexperte: 5    ||style="text-align:right"| 119  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2013 ??]
+|style="text-align:right"| 13     || 26.01.2016 - 08.02.2016 || ??                       || Entwickler: 28, Domänenexperte: 2,5    ||style="text-align:right"| 119  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2013 69]
+|-
+|style="text-align:right"| 14     || 09.02.2016 - 22.02.2016 || ??                       || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| ??  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/milestones/Release%20Sprint%2014 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -162,3 +164,9 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @Karsten: Glossar anfangen und von René und Franky reviewen lassen.
 
 @Franky: Weiter kritisch beobachten, ob Testen bereits möglich ist, wenn Issue Status Test bekommt.
+
+== Sprint 13 ==
+[[images/retros/Retro 13/IMG_1649.JPG]]
+@Karsten: Produkt Vision wieder schärfen und zukünftige Arbeitsprozesse definieren
+
+@René: Ticket für Laptop erstellen

@@ -12,3 +12,4 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 
 ## User Docs
 * [[Glossary]]
+* [[Interfaces]]

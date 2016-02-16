@@ -9,6 +9,7 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 * [[Sprint History]]
 * [[Definition of Done]]
 * [[CI Pipeline]]
+* [[Atom Packages]]
 
 ## User Docs
 * [[Glossary]]

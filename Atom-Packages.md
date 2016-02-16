@@ -24,4 +24,23 @@
 * jshint
 * json-schema
 * language-javascript-better
-
+* language-javascript-jsx
+* language-mediawiki
+* language-mongodb
+* linter
+* linter-jscs
+* linter-jshint
+* linter-scss-lint
+* minimap
+* minimap-highlight-selected
+* nuclide
+* pretty-json
+* project-manager
+* script
+* terminal-plus
+* todo-show
+* travis-ci-status
+* tree-view-git-status
+* turbo-javascript
+* vim-mode
+* xml-formatter

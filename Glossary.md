@@ -13,6 +13,11 @@ This page contains definitions for the vocabulary used within our system.
 
 <!-- /TOC -->
 ## Atomic Question
+* **name:** number of the question in the questionnaire
+* **sectionHeader:** name of the topic/section in the questionnaire. Expressed in German and English.
+* **question text:**
+* **instruction:**
+* **introduction:**
 
 ## Bibliographical Reference
 
@@ -33,9 +38,9 @@ This page contains definitions for the vocabulary used within our system.
 * **label:** A display label for the variable. Describes the content of the variable as short and accurately as possible. Expressed in German and English.
 * **description:** A description of the content and purpose of the variable in addition to the variable label, e.g. information for coding (ISCO, ISCED...), scales (BIG 5) oder interpretation. Is Optional. Expressed in German and English.
 * **accessWays:** indicates the access way of the variable (CUF, Download-SUF, Remote-SUF, Onsite-SUF).
-* **filterExpression:** 
-* **filterDescription:** 
-* **filterExpressionLanguage:**
+* **filterExpression:**  
+* **filterDescription:** A description of the filter expression on the basis of the used variable and value labels (e.g. if sex==female). Expressed in German and English.
+* **filterExpressionLanguage:** indicates the type of programming language of the rule (Stata, Spel)
 * **distributionSvg:**
 * **GenerationDetails:** Processing instructions of the variable (only filled if the variable is generated/derivated)
    * _description:_ A description of the generation/derivation instruction (rule) on the basis of the used variable and value labels (e.g. generate male=ja if sex==male). Expressed in German and English.

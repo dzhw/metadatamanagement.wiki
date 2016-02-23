@@ -31,7 +31,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 13     || 26.01.2016 - 08.02.2016 || ??                       || Entwickler: 28, Domänenexperte: 2,5    ||style="text-align:right"| 119  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+13%22 69]
 |-
-|style="text-align:right"| 14     || 09.02.2016 - 22.02.2016 || Megalomania              || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| 154  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+14%22 ??]
+|style="text-align:right"| 14     || 09.02.2016 - 22.02.2016 || Megalomania              || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| 154  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+14%22 93]
 |-
 |style="text-align:right"| 15     || 23.02.2016 - 07.03.2016 || ??              || Entwickler: 28, Domänenexperte: 0    ||style="text-align:right"| ??  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+15%22 ??]
 

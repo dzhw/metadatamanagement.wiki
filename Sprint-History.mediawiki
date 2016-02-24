@@ -173,3 +173,11 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @Karsten: Produkt Vision wieder schärfen und zukünftige Arbeitsprozesse definieren
 
 @René: Ticket für Laptop erstellen
+
+== Sprint 14 ==
+[[images/retros/Retro 14/IMG_1656.JPG]]
+@Karsten: Aufschreiben, was '''nach Projektantrag''' entwickelt werden soll und '''was nicht'''.
+
+@alle: Skizzieren der fachlichen Systemgrenzen des Metadatamanagement Systems.
+
+@Karsten: Prozesse allen Projektbeteiligten in der nächsten Review vorstellen.

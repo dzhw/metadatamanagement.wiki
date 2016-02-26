@@ -12,5 +12,6 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 * [[Atom Packages]]
 
 ## User Docs
+* [[Product Vision]]
 * [[Glossary]]
 * [[Interfaces]]

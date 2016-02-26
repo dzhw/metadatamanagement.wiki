@@ -8,5 +8,6 @@
 * [[CI Pipeline]]
 
 **User Docs**
+* [[Product Vision]]
 * [[Glossary]]
 * [[Interfaces]]

@@ -35,7 +35,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 15     || 23.02.2016 - 07.03.2016 || Importing important metadata || Entwickler: 26, Domänenexperte: 0    ||style="text-align:right"| 107  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+15%22 57]
 |-
-|style="text-align:right"| 16     || 08.03.2016 - 21.03.2016 || ?? || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| ??  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+16%22 ??]
+|style="text-align:right"| 16     || 08.03.2016 - 21.03.2016 || Continue importing important metadata and validate it || Entwickler: 30, Domänenexperte: 5    ||style="text-align:right"| 128  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+16%22 ??]
 |}
 
 = Sprint Retrospektiven =

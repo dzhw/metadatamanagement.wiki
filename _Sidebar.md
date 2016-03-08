@@ -11,3 +11,4 @@
 * [[Product Vision]]
 * [[Glossary]]
 * [[Interfaces]]
+ * [[Input Generation]]

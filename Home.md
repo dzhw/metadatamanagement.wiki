@@ -15,4 +15,4 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 * [[Product Vision]]
 * [[Glossary]]
 * [[Interfaces]]
-** [[Input Generation]]
+ * [[Input Generation]]

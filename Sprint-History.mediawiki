@@ -182,3 +182,17 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @alle: Skizzieren der fachlichen Systemgrenzen des Metadatamanagement Systems.
 
 @Karsten: Prozesse allen Projektbeteiligten in der nächsten Review vorstellen.
+
+== Sprint 15 ==
+[[images/retros/Retro 15/tasks.jpg]]
+@Karsten, Anne und Franky: Das Wissen über das Erzeugen der Importdaten verteilen.
+
+@Anne: Mit Zeitmanagement experimentieren (wie Franky)
+
+@Franky: Vertreter für Tests finden.
+
+@René: Vertreter für Reviews finden.
+
+@Karsten: Gesund bleiben ;-)
+
+@René: Protractor Tests reviewen und fixen.

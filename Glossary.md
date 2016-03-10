@@ -13,6 +13,7 @@ This page contains definitions for the vocabulary used within our system.
 
 <!-- /TOC -->
 ## Atomic Question
+* **type:** defines if the question is open or SingleChoice
 * **name:** number of the question in the questionnaire
 * **sectionHeader:** name of the topic/section in the questionnaire. Expressed in German and English.
 * **question text:**
@@ -41,7 +42,7 @@ This page contains definitions for the vocabulary used within our system.
 * **filterExpression:**  
 * **filterDescription:** A description of the filter expression on the basis of the used variable and value labels (e.g. if sex==female). Expressed in German and English.
 * **filterExpressionLanguage:** indicates the type of programming language of the rule (Stata, Spel)
-* **distributionSvg:**
+* **distributionSvg:** chart with descriptive statistics of the variable (histogram or/and boxplot chart). In svg-format.
 * **GenerationDetails:** Processing instructions of the variable (only filled if the variable is generated/derivated)
    * _description:_ A description of the generation/derivation instruction (rule) on the basis of the used variable and value labels (e.g. generate male=ja if sex==male). Expressed in German and English.
    * _rule:_ the generation instruction in a structured format (ruleExpressionLanguage) (e.g. generate var2=1 if var2==2)  

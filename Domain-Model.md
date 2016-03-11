@@ -1,10 +1,34 @@
 # Domain Model
+
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Overview](#overview)
+- [Validation](#validation)
+	- [DataAcquisitionProject](#dataacquisitionproject)
+		- [Release](#release)
+	- [Survey](#survey)
+	- [DataSet](#dataset)
+	- [Variable](#variable)
+		- [FilterDetails](#filterdetails)
+		- [GenerationDetails](#generationdetails)
+		- [Statistics](#statistics)
+		- [Value](#value)
+	- [AtomicQuestion](#atomicquestion)
+	- [Questionnaire](#questionnaire)
+	- [Concept](#concept)
+	- [BibliographicalReference](#bibliographicalreference)
+- [DataAcquisitionProject Validation](#dataacquisitionproject-validation)
+
+<!-- /TOC -->
+
 ## Overview
 The following picture models the relationships and attributes of the domain objects which are managed by our system.
 ![Domain Model](images/domain-model.png)
 
 ## Validation
 Before saving an object of the domain model it is validated by our backend. This section describes the validation rules for each attribute of each object.
+
+In addition to the validation per object there will be a DataAcquisitionProject Validation which checks the consistency of the data of the entire project.
 
 For Strings and I18nStrings the following abbreviations restrict the max length (number of characters):
 - **SMALL**: 32 characters
@@ -13,29 +37,91 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 - **X-LARGE**: 1 MB
 
 ### DataAcquisitionProject
-| Attributes |      Validation Rules      |
-|------------|:--------------------------:|
+| Attribute |      Validation Rules      |
+|------------|:---------------------------|
 | id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß)                           |
 | surveySeries | Max Length MEDIUM |
 | panelName | Max Length MEDIUM |
 
 #### Release
-| Attributes |      Validation Rules      |
-|------------|:--------------------------:|
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
 | version    | Mandatory, Max Length SMALL, Numeric + "."
 | doi | Max Length MEDIUM |
 | date | Mandatory |
-| notes | Max Max Length LARGE |
+| notes | Max Length LARGE |
 
 ### Survey
-| Attributes |      Validation Rules      |
-|------------|:--------------------------:|
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + Number)                          |
-| title | Length MEDIUM |
+| title | Max Length MEDIUM |
 | fieldPeriod | Mandatory, start before end |
 
 ### DataSet
-| Attributes |      Validation Rules      |
-|------------|:--------------------------:|
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ds" + Number)                          |
 | description | Max Length LARGE |
+
+### Variable
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + variable name)                          |
+| dataType | Mandatory, de = "string" or "numerisch", en = "string" or "numeric" |
+| scaleLevel | Mandatory, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
+| name | Mandatory, Max Length SMALL, Unique within DataAcquisitionProject, Alphanumeric (english) + "_" and must not start with a number |
+| description | Max Length LARGE |
+| accessWays | Min Size 1, Must only contain "cuf", "suf" and "remote" |
+
+#### FilterDetails
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| filterExpression | Mandatory, Max Length MEDIUM |
+| filterDescription | Max Length LARGE |
+| filterExpressionLanguage | Mandatory, either "stata" or "spel" |
+
+#### GenerationDetails
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| description | Max Length LARGE |
+| rule | Mandatory, Max Length LARGE |
+| ruleExpressionLanguage | Mandatory, either "stata" or "r" |
+
+#### Statistics
+No validation rules are applied apart from the fact that each attribute must be a number.
+
+#### Value
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| code | either class or code must be non empty and both must not be set |
+| label | Max Length MEDIUM |
+| absoluteFrequency | Mandatory |
+| relativeFrequency | Mandatory |
+| isAMissing | "true" or "false", false if not provided |
+| class | Max Length SMALL, either class or code must be non empty and both must not be set |
+
+### AtomicQuestion
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + variable name)                          |
+| type | de = "offen" or "single choice", en = "open" or "single choice" |
+| name | Mandatory, Max Length SMALL |
+| compositeQuestionName | Mandatory, Max Length SMALL |
+| footnote | Max Length LARGE |
+| questionText | Max Length LARGE |
+| instruction | Max Length LARGE |
+| introduction | Max Length LARGE |
+| sectionHeader | Max Length MEDIUM |
+
+### Questionnaire
+coming soon
+
+### Concept
+coming soon
+
+### BibliographicalReference
+coming soon
+
+## DataAcquisitionProject Validation
+This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.

@@ -2,6 +2,7 @@
 
 **Developer Docs**
 * [[Domain Model]]
+* [[Design Vision]]
 * [[System Architecture]]
 * [[Sprint History]]
 * [[Definition of Done]]

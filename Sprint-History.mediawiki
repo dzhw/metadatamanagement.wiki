@@ -35,7 +35,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 15     || 23.02.2016 - 07.03.2016 || Importing important metadata || Entwickler: 26, Domänenexperte: 0    ||style="text-align:right"| 107  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+15%22 57]
 |-
-|style="text-align:right"| 16     || 08.03.2016 - 21.03.2016 || Continue importing important metadata and validate it || Entwickler: 30, Domänenexperten: 7    ||style="text-align:right"| 128  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+16%22 ??]
+|style="text-align:right"| 16     || 08.03.2016 - 21.03.2016 || Continue importing important metadata and validate it || Entwickler: 30, Domänenexperten: 7    ||style="text-align:right"| 128  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+16%22 43]
+|-
+|style="text-align:right"| 17     || 22.03.2016 - 04.04.2016 || ?? || Entwickler: 24, Domänenexperten: 5,5    ||style="text-align:right"| ??  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+17%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -196,3 +198,13 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @Karsten: Gesund bleiben ;-)
 
 @René: Protractor Tests reviewen und fixen.
+
+== Sprint 16 ==
+[[images/retros/Retro 15/IMG_1672.JPG]]
+@alle: Wiki mit Sprint "releasen" und gegen letzten Release implementieren.
+
+@alle: GitHub Issues '''mehr''' für das Anforderungsmanagement von den Sowis nutzen lassen.
+
+@Anne: Stunden temporär aufstocken.
+
+@Karsten, Anne, Franky: Fragetypen für die ersten Projekte zusammenstellen.

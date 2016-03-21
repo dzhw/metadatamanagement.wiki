@@ -14,11 +14,6 @@ The zip structure is as follows:
 ```
 variables.zip
  |--variables.xlsx
- |--distributions
- |              |--de
- |                  |--variableId.svg
- |              |--en
- |                  |--variableId.svg
  |--values
          |--variableId.json
 ```

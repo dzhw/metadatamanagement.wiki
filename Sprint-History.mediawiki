@@ -200,7 +200,7 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @René: Protractor Tests reviewen und fixen.
 
 == Sprint 16 ==
-[[images/retros/Retro 15/IMG_1672.JPG]]
+[[images/retros/Retro 16/IMG_1672.JPG]]
 @alle: Wiki mit Sprint "releasen" und gegen letzten Release implementieren.
 
 @alle: GitHub Issues '''mehr''' für das Anforderungsmanagement von den Sowis nutzen lassen.

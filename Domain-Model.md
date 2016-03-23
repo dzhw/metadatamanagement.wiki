@@ -67,7 +67,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Variable
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + variable name)                          |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", starting with DataAcquisitionProjectId + "-"                          |
 | dataType | Mandatory, de = "string" or "numerisch", en = "string" or "numeric" |
 | scaleLevel | Mandatory, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
 | name | Mandatory, Max Length SMALL, Unique within DataAcquisitionProject, Alphanumeric (english) + "_" and must not start with a number |

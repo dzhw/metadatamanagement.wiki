@@ -95,12 +95,12 @@ No validation rules are applied apart from the fact that each attribute must be 
 #### Value
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| code | either class or code must be non empty and both must not be set |
+| code | either valueClass or code must be non empty and both must not be set |
 | label | Max Length MEDIUM |
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | isAMissing | "true" or "false", false if not provided |
-| class | Max Length SMALL, either class or code must be non empty and both must not be set |
+| valueClass | Max Length SMALL, either class or code must be non empty and both must not be set |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |

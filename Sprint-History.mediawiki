@@ -37,7 +37,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 16     || 08.03.2016 - 21.03.2016 || Continue importing important metadata and validate it || Entwickler: 30, Domänenexperten: 7    ||style="text-align:right"| 128  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+16%22 43]
 |-
-|style="text-align:right"| 17     || 22.03.2016 - 04.04.2016 || Happy Eastern ;-) || Entwickler: 24, Domänenexperten: 5,5    ||style="text-align:right"| 145  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+17%22 ??]
+|style="text-align:right"| 17     || 22.03.2016 - 04.04.2016 || Happy Eastern ;-) || Entwickler: 24, Domänenexperten: 5,5    ||style="text-align:right"| 145  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+17%22 29]
+|-
+|style="text-align:right"| 18     || 05.04.2016 - 18.04.2016 || ?? || Entwickler: 29, Domänenexperten: 7    ||style="text-align:right"| ??  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+18%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -208,3 +210,19 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @Anne: Stunden temporär aufstocken.
 
 @Karsten, Anne, Franky: Fragetypen für die ersten Projekte zusammenstellen.
+
+== Sprint 17 ==
+[[images/retros/Retro 17/IMG_1682.JPG]]
+@Softis: Selbständig die GUI testen mit selbstgenerierten Testdaten.
+
+@Softis: Jasminetests erstmal mit niedrigerer Priorität umsetzen.
+
+@Sowis: Aufgaben (SUFs) umpriorisieren.
+
+@alle: Den kurzen Dienstweg '''mehr''' nutzen. Wenn das nicht reicht, zieht Franky zu den Softis.
+
+@alle: Frageobjekt im Sprintplanning diskutieren.
+
+@Softis: Mehr technische Issues schreiben, anstatt gleich zu implementieren.
+
+@alle: Aufgabe für manuelles produzieren von Metadaten einplanen (Welche Felder sind überhaupt manuell zu erfassen?).

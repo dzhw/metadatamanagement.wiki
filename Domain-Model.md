@@ -56,7 +56,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + Number)                          |
 | title | Max Length MEDIUM |
-| fieldPeriod | Mandatory, start before end |
+| fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
 
 ### DataSet
 | Attribute |      Validation Rules      |

@@ -25,7 +25,7 @@
 * AtomicQuestion -> abs2005-MOPRENDE
 * BibliographicalReference -> bibtexkey
 
-### Genration Rule
+### Genration rules
 * DataAcquesitionProject / Survey / DataSet / -> is created manually
 * Variable -> is given by the name of the variable
 * AtomicQuestion -> is given by the name of the corresponding variable

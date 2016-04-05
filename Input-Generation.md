@@ -4,6 +4,7 @@
 ## Variable Import
 ## AtomicQuestion Import
 ## ID generation logic
+
 ### Logic
 * DataAcquesitionProject -> ???
 * Survey -> DAP-id + "-" + "sy" + "number"
@@ -14,6 +15,7 @@
 * AtomicQuestion -> DAP-id + "-" + variable name of the corresponding variable
 * BibliographicalReference -> bibtexkey
 * Concept -> ???
+
 ### Examples 
 * DataAcquesitionProject -> abs2005
 * Survey -> abs2005-sy1
@@ -22,6 +24,7 @@
 * Questionare -> abs2005-qu1
 * AtomicQuestion -> abs2005-MOPRENDE
 * BibliographicalReference -> bibtexkey
+
 ### Genration Rule
 * DataAcquesitionProject / Survey / DataSet / -> is created manually
 * Variable -> is given by the name of the variable

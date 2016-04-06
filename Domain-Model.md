@@ -79,6 +79,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | accessWays | Min Size 1, Must only contain "cuf", "suf" and "remote" |
 | surveyIds | Mandatory, Min Size 1  |
 | dataSetIds | Mandatory, Min Size 1  |
+| valueSummary | Mandatory, if there is at least one value |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |
@@ -104,8 +105,17 @@ No validation rules are applied apart from the fact that each attribute must be 
 | label | Max Length MEDIUM |
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
+| validRelativeFrequency | Mandatory |
 | isAMissing | "true" or "false", false if not provided |
 | valueClass | Max Length SMALL, either class or code must be non empty and both must not be set, unique within one variable |
+
+#### ValueSummary
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| totalAbsoluteFrequency | Mandatory |
+| totalValidAbsoluteFrequency | Mandatory |
+| totalRelativeFrequency | Mandatory |
+| totalValidRelativeFrequency | Mandatory |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |
@@ -119,7 +129,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | instruction | Max Length LARGE |
 | introduction | Max Length LARGE |
 | sectionHeader | Max Length MEDIUM |
-| variableId | Mandatory, must be equal to id | 
+| variableId | Mandatory, must be equal to id |
 | questionnaireId | Mandatory |
 
 ### Questionnaire

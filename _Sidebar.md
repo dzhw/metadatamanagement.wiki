@@ -13,3 +13,4 @@
 * [[Glossary]]
 * [[Interfaces]]
  * [[Input Generation]]
+ * [[Report Generation]]

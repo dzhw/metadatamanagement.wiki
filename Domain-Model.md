@@ -57,12 +57,15 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + Number)                          |
 | title | Max Length MEDIUM |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
+| dataSetIds | Mandatory, Min Size 1  |
 
 ### DataSet
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ds" + Number)                          |
 | description | Max Length LARGE |
+| variableIds | Mandatory, Min Size 1  |
+| surveyIds | Mandatory, Min Size 1  |
 
 ### Variable
 | Attribute |      Validation Rules      |
@@ -72,8 +75,10 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | scaleLevel | Mandatory, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
 | name | Mandatory, Max Length SMALL, Unique within DataAcquisitionProject, Alphanumeric (english) + "_" and must not start with a number |
 | description | Max Length LARGE |
-| label | Mandatory, Max Length Medium |
+| label | Max Length Medium, either de or en must be present |
 | accessWays | Min Size 1, Must only contain "cuf", "suf" and "remote" |
+| surveyIds | Mandatory, Min Size 1  |
+| dataSetIds | Mandatory, Min Size 1  |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |
@@ -95,12 +100,12 @@ No validation rules are applied apart from the fact that each attribute must be 
 #### Value
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| code | either valueClass or code must be non empty and both must not be set |
+| code | either valueClass or code must be non empty and both must not be set, unique within one variable |
 | label | Max Length MEDIUM |
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | isAMissing | "true" or "false", false if not provided |
-| valueClass | Max Length SMALL, either class or code must be non empty and both must not be set |
+| valueClass | Max Length SMALL, either class or code must be non empty and both must not be set, unique within one variable |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |
@@ -114,6 +119,8 @@ No validation rules are applied apart from the fact that each attribute must be 
 | instruction | Max Length LARGE |
 | introduction | Max Length LARGE |
 | sectionHeader | Max Length MEDIUM |
+| variableId | Mandatory, must be equal to id | 
+| questionnaireId | Mandatory |
 
 ### Questionnaire
 coming soon

@@ -19,3 +19,4 @@ Our development environment which contains the latest features is currently acce
 * [[Glossary]]
 * [[Interfaces]]
  * [[Input Generation]]
+ * [[Report Generation]]

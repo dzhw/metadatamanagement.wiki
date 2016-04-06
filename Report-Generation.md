@@ -4,7 +4,7 @@
 - the tables should be in german 
 
 ## nominal and ordinal variables with <=20 values
-- the table consists of the attributes: Code (Values); Label; Frequencies; Percent; Valid Percent; sum (valid); sum (total). 
+- the table should consist of the attributes: Code (Values); Label; Frequencies; Percent; Valid Percent; sum (valid); sum (total). 
 - valid and missing values should be seperated in the backend via the missing attribute ("missing":true/false)
 - missing values should be situated below the valid values and seperated by \hline ( see also [example table](https://github.com/dzhw/metadatamanagement-io/blob/master/development/excel/2016-04-06_Vorlage_Tabelle_Variablenreport.xlsx) )
 

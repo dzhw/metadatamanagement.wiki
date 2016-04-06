@@ -14,3 +14,5 @@
 
 ## metric variables
 - there will be no tables for metric variables.  
+
+# histogram requirements

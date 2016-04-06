@@ -39,7 +39,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 17     || 22.03.2016 - 04.04.2016 || Happy Eastern ;-) || Entwickler: 24, Domänenexperten: 5,5    ||style="text-align:right"| 145  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+17%22 34]
 |-
-|style="text-align:right"| 18     || 05.04.2016 - 18.04.2016 || What the variable report!? || Entwickler: 29, Domänenexperten: 6    ||style="text-align:right"| ??  ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+18%22 ??]
+|style="text-align:right"| 18     || 05.04.2016 - 18.04.2016 || What the variable report!? || Entwickler: 29, Domänenexperten: 6    ||style="text-align:right"| 149 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+18%22 ??]
 |}
 
 = Sprint Retrospektiven =

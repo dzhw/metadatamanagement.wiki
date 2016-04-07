@@ -15,7 +15,9 @@
 - [ ] if a variable has more than 20 values display only the first _and_ last 10 values and seperate them with one line consiting of three dots (...) (see also [example table, sheet Tabellen Layout](https://github.com/dzhw/metadatamanagement-io/blob/aaa238105671ac21e08b73722938a16ed2cbf0e2/development/excel/2016-04-07_Inhalte_Variablenreport.xlsx) )
 
 **metric variables**
+
 _we upated our decisions concering tables for metric variables_
+
 - [ ] there should be a table for metric variables with reduced informations in the valid section and full information in the missing section.
 - [ ] for the valid cases the table should onyl include the total number of cases
 - [ ] for the missing cases the table should include the differentiated missing codes with corresponding case numbers

@@ -11,8 +11,8 @@
 
 
 **nominal (and ordinal) variables with >20 values**
-- [ ] use the table for nomial/ordinal variables as defined above
-- [ ] if a variable has more than 20 values display only the first _and_ last 10 values and seperate them with one line consiting of three dots (...) (see also [example table, sheet Tabellen Layout](https://github.com/dzhw/metadatamanagement-io/blob/aaa238105671ac21e08b73722938a16ed2cbf0e2/development/excel/2016-04-07_Inhalte_Variablenreport.xlsx) )
+- [x] use the table for nomial/ordinal variables as defined above
+- [x] if a variable has more than 20 values display only the first _and_ last 10 values and seperate them with one line consiting of three dots (...) (see also [example table, sheet Tabellen Layout](https://github.com/dzhw/metadatamanagement-io/blob/aaa238105671ac21e08b73722938a16ed2cbf0e2/development/excel/2016-04-07_Inhalte_Variablenreport.xlsx) )
 
 **metric variables**
 

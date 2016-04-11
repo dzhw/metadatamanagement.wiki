@@ -120,7 +120,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", starting with DataAcquisitionProjectId + "-"                      |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", starting with DataAcquisitionProjectId + "-", must be equal to variableId |
 | type | Mandatory, de = "offen" or "single choice", en = "open" or "single choice" |
 | name | Mandatory, Max Length SMALL |
 | compositeQuestionName | Mandatory, Max Length SMALL |
@@ -129,7 +129,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | instruction | Max Length LARGE |
 | introduction | Max Length LARGE |
 | sectionHeader | Max Length MEDIUM |
-| variableId | Mandatory, must be equal to id |
+| variableId | Mandatory |
 | questionnaireId | Mandatory |
 
 ### Questionnaire

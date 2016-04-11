@@ -13,6 +13,7 @@
 		- [GenerationDetails](#generationdetails)
 		- [Statistics](#statistics)
 		- [Value](#value)
+		- [ValueSummary](#valuesummary)
 	- [AtomicQuestion](#atomicquestion)
 	- [Questionnaire](#questionnaire)
 	- [Concept](#concept)
@@ -114,7 +115,6 @@ No validation rules are applied apart from the fact that each attribute must be 
 |------------|:--------------------------|
 | totalAbsoluteFrequency | Mandatory |
 | totalValidAbsoluteFrequency | Mandatory |
-| totalRelativeFrequency | Mandatory |
 | totalValidRelativeFrequency | Mandatory |
 
 ### AtomicQuestion

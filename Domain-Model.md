@@ -122,7 +122,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", starting with DataAcquisitionProjectId + "-", must be equal to variableId |
 | type | Mandatory, de = "offen" or "single choice", en = "open" or "single choice" |
-| name | Mandatory, Max Length SMALL |
+| name | Mandatory, Max Length SMALL, Unique within a questionnaire |
 | compositeQuestionName | Mandatory, Max Length SMALL |
 | footnote | Max Length LARGE |
 | questionText | Max Length LARGE |

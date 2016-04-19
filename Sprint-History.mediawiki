@@ -228,3 +228,21 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @Softis: Mehr technische Issues schreiben, anstatt gleich zu implementieren.
 
 @alle: Aufgabe für manuelles produzieren von Metadaten einplanen (Welche Felder sind überhaupt manuell zu erfassen?).
+
+== Sprint 18 ==
+[[images/retros/Retro 18/tasks.jpg]]
+@Karsten: Informationen über Zeitplanung besorgen
+
+@SOWI: Abschließend kleinere Items formulieren und diese Personen zuordnen
+
+@DEV-TEAM: Möglichst zeitnah Expertisen durchwechseln
+
+@Franky: Lokales Testsystem aufsetzen
+
+@DEV-TEAM: Backlog-Items auf potentiellen Branch überprüfen
+
+@Alle: Nur in Backlogitems formulierte Anforderungen werden umgesetzt. Weitere Klärung über Github
+
+@Karsten: Anforderungsprofil verstehen
+
+@Karsten: Bedeutung der Prio-Kategorien ins Wiki stellen

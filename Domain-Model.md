@@ -85,9 +85,9 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 #### FilterDetails
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| filterExpression | Mandatory, Max Length MEDIUM |
-| filterDescription | Max Length LARGE |
-| filterExpressionLanguage | Mandatory, either "stata" or "spel" |
+| expression | Mandatory, Max Length MEDIUM |
+| description | Max Length LARGE |
+| expressionLanguage | Mandatory, either "stata" or "spel" |
 
 #### GenerationDetails
 | Attribute |      Validation Rules      |

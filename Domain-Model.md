@@ -101,8 +101,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | totalAbsoluteFrequency | Mandatory |
 | totalValidAbsoluteFrequency | Mandatory |
 | totalValidRelativeFrequency | Mandatory |
-| missings | Unique Code within the missings |
-| validResponses | Unique Value within the validResponses |
 
 #### Statistics
 No validation rules are applied apart from the fact that each attribute must be a number.
@@ -110,16 +108,23 @@ No validation rules are applied apart from the fact that each attribute must be 
 #### Histogram
 No validation rules are applied apart from the fact that each attribute must be a number.
 
-#### Value
+#### Missing
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| code | either valueClass or code must be non empty and both must not be set, unique within one variable |
+| code | Mandatory, Unique within one variable |
 | label | Max Length MEDIUM |
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
-| isAMissing | "true" or "false", false if not provided |
-| valueClass | Max Length SMALL, either class or code must be non empty and both must not be set, unique within one variable |
+
+#### ValidResponse
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| label | Max Length MEDIUM |
+| absoluteFrequency | Mandatory |
+| relativeFrequency | Mandatory |
+| validRelativeFrequency | Mandatory |
+| value | Mandatory, Max Length SMALL |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |

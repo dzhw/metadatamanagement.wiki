@@ -95,7 +95,19 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | rule | Max Length LARGE, either rule or description(.de or .en) must be set or all can be set |
 | ruleExpressionLanguage | Mandatory, either "stata" or "r" |
 
+#### Distribution
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| totalAbsoluteFrequency | Mandatory |
+| totalValidAbsoluteFrequency | Mandatory |
+| totalValidRelativeFrequency | Mandatory |
+| missings | Unique Code within the missings |
+| validResponses | Unique Value within the validResponses |
+
 #### Statistics
+No validation rules are applied apart from the fact that each attribute must be a number.
+
+#### Histogram
 No validation rules are applied apart from the fact that each attribute must be a number.
 
 #### Value
@@ -108,13 +120,6 @@ No validation rules are applied apart from the fact that each attribute must be 
 | validRelativeFrequency | Mandatory |
 | isAMissing | "true" or "false", false if not provided |
 | valueClass | Max Length SMALL, either class or code must be non empty and both must not be set, unique within one variable |
-
-#### ValueSummary
-| Attribute |      Validation Rules      |
-|------------|:--------------------------|
-| totalAbsoluteFrequency | Mandatory |
-| totalValidAbsoluteFrequency | Mandatory |
-| totalValidRelativeFrequency | Mandatory |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |

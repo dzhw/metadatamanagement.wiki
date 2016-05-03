@@ -92,7 +92,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | description | Max Length LARGE |
-| rule | Max Length LARGE, either rule or description(.de or .en) must be set or all can be set |
+| rule | Mandatory, if there is a ruleExpressionLanguage, max Length LARGE, either rule or description(.de or .en) must be set or all can be set |
 | ruleExpressionLanguage | Mandatory, if there is a rule, either "stata" or "r" |
 
 #### Distribution

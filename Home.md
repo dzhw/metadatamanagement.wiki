@@ -13,6 +13,7 @@ Our development environment which contains the latest features is currently acce
 * [[Definition of Done]]
 * [[CI Pipeline]]
 * [[Atom Packages]]
+* [[Tex Template]]
 
 ## User Docs
 * [[Product Vision]]

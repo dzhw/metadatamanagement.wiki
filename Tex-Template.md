@@ -20,7 +20,7 @@ TemplateExample.zip
 The central tex template. The Main.tex will be include all tex files within the variables folder and the Introduction.tex. The preamble is also define in this tex.
 
 ### Introduction.tex 
-If you want to add data of the database to the introduction, you have to replace this introduction before an upload to the server for the freemarker interpretation. The primary idea of the introduction is a place for manually written text for introducing the report.
+If you want to add data from the database to the introduction, you have to replace this introduction before an upload to the server for the freemarker interpretation. The primary idea of the introduction is a place for manually written text for introducing the report.
 
 ### variables/Variable.tex 
 The Variable.tex is the basic template for all variables. The Freemarker code within the tex template can differ between different scale levels for example. Variables with different scale levels get different diagramms, tables and so on. Every variable will be save as one single file after the interpretation of the Freemarker Code by the server. For example: If you have 1234 variables in a data set, 1234 files should be in the variables folder.

@@ -1,6 +1,7 @@
 # Interfaces
 This page describes all interfaces of our platform.
-All upload files have to be encoded in UTF8.
+
+Notice: all upload files have to be encoded in UTF8.
 
 ## Survey Import
 For a given DataAcquisitionProject all Surveys can be imported. The following example file shows the format of the **excel file** which is accepted as upload: [Survey Import File](examples/import/surveys.xlsx)

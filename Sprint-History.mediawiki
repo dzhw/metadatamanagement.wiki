@@ -45,7 +45,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 20     || 03.05.2016 - 16.05.2016 || Introduce data package || Entwickler: 22, Domänenexperten: 3    ||style="text-align:right"| 83 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+20%22 32]
 |-
-|style="text-align:right"| 20     || 17.05.2016 - 30.05.2016 || Stop fumbling arround || Entwickler: 30, Domänenexperten: 6    ||style="text-align:right"| 91 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+21%22 ??]
+|style="text-align:right"| 21     || 17.05.2016 - 30.05.2016 || Stop fumbling arround || Entwickler: 30, Domänenexperten: 6    ||style="text-align:right"| 91 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+21%22 ??]
 |}
 
 = Sprint Retrospektiven =

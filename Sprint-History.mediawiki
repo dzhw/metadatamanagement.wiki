@@ -43,7 +43,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 19     || 19.04.2016 - 02.05.2016 || Don't worry, be data set report. || Entwickler: 18, Domänenexperten: 6    ||style="text-align:right"| 146 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+19%22 87]
 |-
-|style="text-align:right"| 20     || 03.05.2016 - 16.05.2016 || Introduce data package || Entwickler: 22, Domänenexperten: 3    ||style="text-align:right"| 83 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+20%22 ??]
+|style="text-align:right"| 20     || 03.05.2016 - 16.05.2016 || Introduce data package || Entwickler: 22, Domänenexperten: 3    ||style="text-align:right"| 83 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+20%22 32]
+|-
+|style="text-align:right"| 20     || 17.05.2016 - 30.05.2016 || Stop fumbling arround || Entwickler: 30, Domänenexperten: 6    ||style="text-align:right"| 91 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+21%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -256,3 +258,15 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @alle: Diskussion über Wiki Struktur im nächsten Sprint abwarten.
 
 @Softis: Testanweisung mit bei der Issueübergabe angeben!
+
+== Sprint 20 ==
+[[images/retros/Retro 20/IMG_1752.JPG]]
+@alle: Sorgfältigere Backlog Items schreiben (User Story + Vision)
+
+@René: Andy und Anne für Scrummeetings motivieren
+
+@Franky: Andy stärker in Issuebearbeitung miteinbeziehen
+
+@Franky: Weiter Fokus auf Tätigkeiten bezüglich unseres Systems
+
+@Franky: Meeting bezüglich verschiedener Variablentypen vorbereiten

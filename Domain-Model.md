@@ -86,14 +86,14 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | expression | Mandatory, Max Length MEDIUM |
 | description | Max Length LARGE |
-| expressionLanguage | Mandatory, either "stata" or "spel" |
+| expressionLanguage | Mandatory, either "Stata" or "SpEL" |
 
 #### GenerationDetails
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | description | Max Length LARGE |
 | rule | Mandatory, if there is a ruleExpressionLanguage, max Length LARGE, either rule or description(.de or .en) must be set or all can be set |
-| ruleExpressionLanguage | Mandatory, if there is a rule, either "stata" or "r" |
+| ruleExpressionLanguage | Mandatory, if there is a rule, either "Stata" or "R" |
 
 #### Distribution
 | Attribute |      Validation Rules      |

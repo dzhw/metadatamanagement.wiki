@@ -120,7 +120,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 #### ValidResponse
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| label | Max Length MEDIUM |
+| label | Max Length LARGE |
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |

@@ -124,7 +124,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
-| value | Mandatory, Max Length SMALL, Have to numeric, if variable.scaleLevel=continuous |
+| value | Mandatory, Max Length SMALL, Have to numeric, if variable.dataType=numeric |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |

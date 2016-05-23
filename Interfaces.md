@@ -16,7 +16,7 @@ The zip structure is as follows:
 ```
 variables.zip
  |--variables.xlsx
- |--values
+ |--variables
          |--variableId.json
 ```
 

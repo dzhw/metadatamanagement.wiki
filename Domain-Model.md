@@ -1,5 +1,4 @@
 # Domain Model
-
 <!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Overview](#overview)
@@ -11,9 +10,11 @@
 	- [Variable](#variable)
 		- [FilterDetails](#filterdetails)
 		- [GenerationDetails](#generationdetails)
-		- [Statistics](#statistics)
-		- [Value](#value)
-		- [ValueSummary](#valuesummary)
+		- [Distribution](#distribution)
+			- [Statistics](#statistics)
+			- [Histogram](#histogram)
+			- [Missing](#missing)
+			- [ValidResponse](#validresponse)
 	- [AtomicQuestion](#atomicquestion)
 	- [Questionnaire](#questionnaire)
 	- [Concept](#concept)

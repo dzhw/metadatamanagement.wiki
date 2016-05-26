@@ -19,7 +19,7 @@
 	- [Questionnaire](#questionnaire)
 	- [Concept](#concept)
 	- [BibliographicalReference](#bibliographicalreference)
-- [DataAcquisitionProject Validation](#dataacquisitionproject-validation)
+- [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
 
 <!-- /TOC -->
 
@@ -30,7 +30,7 @@ The following picture models the relationships and attributes of the domain obje
 ## Validation
 Before saving an object of the domain model it is validated by our backend. This section describes the validation rules for each attribute of each object.
 
-In addition to the validation per object there will be a [DataAcquisitionProject Validation](#dataacquisitionproject-validation) which checks the consistency of the data of the entire project.
+In addition to the validation per object there will be a [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation) which checks the consistency of the data of the entire project.
 
 For Strings and I18nStrings the following abbreviations restrict the max length (number of characters):
 - **SMALL**: 32 characters
@@ -151,5 +151,5 @@ coming soon
 ### BibliographicalReference
 coming soon
 
-## DataAcquisitionProject Validation
+## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.

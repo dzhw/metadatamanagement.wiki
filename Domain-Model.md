@@ -102,13 +102,13 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | totalValidAbsoluteFrequency | Mandatory |
 | totalValidRelativeFrequency | Mandatory |
 
-#### Statistics
+##### Statistics
 No validation rules are applied apart from the fact that each attribute must be a number.
 
-#### Histogram
+##### Histogram
 No validation rules are applied apart from the fact that each attribute must be a number.
 
-#### Missing
+##### Missing
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | code | Mandatory, Unique within one variable |
@@ -117,14 +117,14 @@ No validation rules are applied apart from the fact that each attribute must be 
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
 
-#### ValidResponse
+##### ValidResponse
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | label | Max Length LARGE |
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
-| value | Mandatory, Max Length SMALL, Have to numeric, if variable.dataType=numeric, Check for date iso, if variable.dataType=date |
+| value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an ISO date, if variable.dataType=date |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |

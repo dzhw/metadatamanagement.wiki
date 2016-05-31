@@ -285,6 +285,6 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 
 @René: Material Design Experten finden
 
-@alle: Solofrickelzeit < 1 h und Anforderungen stärker hinterfragen
+@alle: Solofrickelzeit kleiner als eine Stunde halten und Anforderungen stärker hinterfragen
 
 @alle: Qualitätsminderung weiter beobachten und in 2 Wochen noch einmal anschauen

@@ -45,7 +45,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 20     || 03.05.2016 - 16.05.2016 || Introduce data package || Entwickler: 22, Domänenexperten: 3    ||style="text-align:right"| 83 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+20%22 32]
 |-
-|style="text-align:right"| 21     || 17.05.2016 - 30.05.2016 || Stop fumbling arround || Entwickler: 30, Domänenexperten: 6    ||style="text-align:right"| 91 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+21%22 ??]
+|style="text-align:right"| 21     || 17.05.2016 - 30.05.2016 || Stop fumbling arround || Entwickler: 30, Domänenexperten: 6    ||style="text-align:right"| 91 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+21%22 83]
+|-
+|style="text-align:right"| 22     || 31.05.2016 - 13.06.2016 || Public search again || Entwickler: 26, Domänenexperten: 3    ||style="text-align:right"| 112 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+22%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -270,3 +272,19 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @Franky: Weiter Fokus auf Tätigkeiten bezüglich unseres Systems
 
 @Franky: Meeting bezüglich verschiedener Variablentypen vorbereiten
+
+== Sprint 21 ==
+[[images/retros/Retro 21/IMG_1757.JPG]]
+@Karsten: Nach dem Urlaub mehr Fokus aufs Projekt
+
+@Karsten: Dafür sorgen, dass die Retro Pflicht ist.
+
+@alle: Produkt Vision festziehen durch Maskendesign
+
+@René: Aushalten, dass am Ende eines Sprints einzelne Issues offen sind.
+
+@René: Material Design Experten finden
+
+@alle: Solofrickelzeit < 1 h und Anforderungen stärker hinterfragen
+
+@alle: Qualitätsminderung weiter beobachten und in 2 Wochen noch einmal anschauen

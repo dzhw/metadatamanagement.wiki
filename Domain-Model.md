@@ -153,3 +153,26 @@ coming soon
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
+
+Post-Validation means the validation of foreign keys. The metadata management system works without relational databases but with NoSQL databases. The consequence is the possibility that a given reference id in a list of a domain object A has no valid related object in the database.
+
+These checks are implemented
+
+### Survey
+* survey.VariableIds: there must be a variable with that id
+* survey.QuestionnaireId: there must be a questionaire with that id
+* survey.DataSetId: there must be a dataset with that id
+
+### DataSet
+* dataSet.SurveyIds: there must be a survey with that id
+* dataSet.VariableIds: there must be a variable with that id
+
+### Variable
+* variable.SurveyId: there must be a survey with that id
+* variable.DataSetIds: there must be a dataset with that id
+* variable.SameVariablesInPanel: there must be a variable with that id
+* variable.atomicQuestionId: If there is no genereationDetail every variable needs a atomicQuestionId (and vice versa)
+
+### AtomicQuestion
+* atomicQuestion.VariableId: there must be a variable with that id
+* atomicQuestion.QuestionnaireId: there must be a questionaire with that id

@@ -171,7 +171,7 @@ These checks are implemented
 * variable.SurveyId: there must be a survey with that id
 * variable.DataSetIds: there must be a dataset with that id
 * variable.SameVariablesInPanel: there must be a variable with that id
-* variable.atomicQuestionId: If there is no genereationDetail every variable needs a atomicQuestionId (and vice versa)
+* variable.atomicQuestionId: there must be a AQ with that id
 
 ### AtomicQuestion
 * atomicQuestion.VariableId: there must be a variable with that id

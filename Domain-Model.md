@@ -125,7 +125,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
-| value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an ISO date, if variable.dataType=date |
+| value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601) (More Information at [LocalDateTime Java Api](https://docs.oracle.com/javase/8/docs/api/java/time/LocalDateTime.html) ), if variable.dataType=date |
 
 ### AtomicQuestion
 | Attribute |      Validation Rules      |

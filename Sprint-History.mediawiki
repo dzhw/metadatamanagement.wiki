@@ -47,7 +47,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 21     || 17.05.2016 - 30.05.2016 || Stop fumbling arround || Entwickler: 30, Domänenexperten: 6    ||style="text-align:right"| 91 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+21%22 83]
 |-
-|style="text-align:right"| 22     || 31.05.2016 - 13.06.2016 || Public search again || Entwickler: 26, Domänenexperten: 3    ||style="text-align:right"| 112 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+22%22 ??]
+|style="text-align:right"| 22     || 31.05.2016 - 13.06.2016 || Public search again || Entwickler: 26, Domänenexperten: 3    ||style="text-align:right"| 112 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+22%22 19]
+|-
+|style="text-align:right"| 23     || 14.06.2016 - 27.06.2016 || Public search again continued || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 103 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+23%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -288,3 +290,6 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 @alle: Solofrickelzeit kleiner als eine Stunde halten und Anforderungen stärker hinterfragen
 
 @alle: Qualitätsminderung weiter beobachten und in 2 Wochen noch einmal anschauen
+
+== Sprint 22 ==
+Die Ergebnisse dieser Retro bleiben unter Daniel und René ;-)

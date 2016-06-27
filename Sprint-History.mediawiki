@@ -49,7 +49,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 22     || 31.05.2016 - 13.06.2016 || Public search again || Entwickler: 26, Domänenexperten: 3    ||style="text-align:right"| 112 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+22%22 19]
 |-
-|style="text-align:right"| 23     || 14.06.2016 - 27.06.2016 || Public search again continued || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 103 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+23%22 ??]
+|style="text-align:right"| 23     || 14.06.2016 - 27.06.2016 || Public search again continued || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 103 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+23%22 47]
+|-
+|style="text-align:right"| 23     || 28.06.2016 - 11.07.2016 || ?? || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+24%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -293,3 +295,11 @@ Retrospektive des Sprint 11 ist wegen Weihnachten / Urlaubszeit entfallen.
 
 == Sprint 22 ==
 Die Ergebnisse dieser Retro bleiben unter Daniel und René ;-)
+
+== Sprint 23 ==
+[[images/retros/Retro 23/IMG_1778.JPG]]
+@alle: Nächsten Sprint als Design-Sprint planen.
+
+@René: Retros kreativer gestalten.
+
+@Franky: Darauf achten, dass nach dem Design-Sprint regelmäßig am Domänenmodell gearbeitet wird.

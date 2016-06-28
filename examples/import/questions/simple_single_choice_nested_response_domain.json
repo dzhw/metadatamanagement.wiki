@@ -1,0 +1,66 @@
+{
+  "id": "questionId",
+  "number": "6.1",
+  "questionText": "Mit welcher Studienberechtigung haben Sie ihr (erstes) Studium begonnen?",
+  "instruction": "Lorem ipsum...",
+  "type": {
+    "de": "einfach",
+    "en": "simple"
+  },
+  "questionnaireId": "abs2005_sy1",
+  "responseDomain": {
+    "type": {
+      "de": "single choice",
+      "en": "single choice"
+    },
+    "variableId": "abs2005_hurz1",
+    "responseOptions": [{
+      "code": 1,
+      "label": "allgemeine Hochschulreife",
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }, {
+      "code": 2,
+      "label": "fachgebundene Hochschulreife",
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }, {
+      "code": 3,
+      "label": "Fachhochschulreife",
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }, {
+      "code": 4,
+      "label": "ausländische Studienberechtigung",
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }, {
+      "code": 5,
+      "label": "andere",
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      },
+      "responseDomain": {
+        "type": {
+          "de": "offen",
+          "en": "open"
+        },
+        "responseOptions": [{
+          "label": {
+            "de": "und zwar"
+          },
+          "variableId": "abs2005_hurz2"
+        }]
+      }
+    }]
+  }
+}

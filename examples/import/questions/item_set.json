@@ -1,0 +1,146 @@
+{
+  "id": "questionId",
+  "number": "06",
+  "questionText": "Kein Mensch ist auf allen Gebieten gleich leistungsstark. In welchen der folgenden Bereiche liegen Ihre Stärken, in welchen Ihre Schwächen?",
+  "instruction": "Bitte den jeweils zutreffenden Skalenwert ankreuzen.",
+  "type": {
+    "de": "Itembatterie",
+    "en": "Item Set"
+  },
+  "questionnaireId": "sb2008_sy1",
+  "itemSets": [{
+    "items": [{
+      "itemText": {
+        "de": "im sozial-kommunikativen Bereich"
+      },
+      "responseDomain": {
+        "type": {
+          "de": "single choice",
+          "en": "single choice",
+        },
+        "variableId": "sb2008_hurz1",
+        "responseOptions": [{
+          "code": 1,
+          "label": "stark",
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 2,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 3,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 4,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 5,
+          "label": "schwach",
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }]
+      }
+    }, {
+      "itemText": {
+        "de": "im sprachlich-literarischen Bereich"
+      },
+      "responseDomain": {
+        "type": {
+          "de": "single choice",
+          "en": "single choice",
+        },
+        "variableId": "sb2008_hurz2",
+        "responseOptions": [{
+          "code": 1,
+          "label": "stark",
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 2,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 3,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 4,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 5,
+          "label": "schwach",
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }]
+      }
+    }, {
+      "itemText": {
+        "de": "im fremdsprachlichen Bereich"
+      },
+      "responseDomain": {
+        "type": {
+          "de": "single choice",
+          "en": "single choice",
+        },
+        "variableId": "sb2008_hurz3",
+        "responseOptions": [{
+          "code": 1,
+          "label": "stark",
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 2,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 3,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 4,
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }, {
+          "code": 5,
+          "label": "schwach",
+          "type": {
+            "de": "ankreuzen",
+            "en": "check"
+          }
+        }]
+      }
+    }]
+  }]
+}

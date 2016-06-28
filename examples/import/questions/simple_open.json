@@ -1,0 +1,24 @@
+{
+  "id": "questionId",
+  "number": "11",
+  "questionText": "Wenn Sie an die Zeit nach der Schule denken, welche Schritte werden Sie als nächstes tun?",
+  "instruction": "Lorem ipsum...",
+  "type": {
+    "de": "einfach",
+    "en": "simple"
+  },
+  "questionnaireId": "sb2008_sy1",
+  "responseDomain": {
+    "type": {
+      "de": "offen",
+      "en": "open"
+    },
+    "responseOptions": [{
+      "type": {
+        "de": "text",
+        "en": "text"
+      },
+      "variableId": "sb2008_hurz"
+    }]
+  }
+}

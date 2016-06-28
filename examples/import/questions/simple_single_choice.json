@@ -1,0 +1,43 @@
+{
+  "id": "questionId",
+  "number": "01.",
+  "questionText": "Ist ihr derzeitiges Studium ein Präsenzstudium, ein Fernstudium oder ein Duales Studium?",
+  "instruction": "Lorem ipsum...",
+  "type": {
+    "de": "einfach",
+    "en": "simple"
+  },
+  "questionnaireId": "se19_sy1",
+  "responseDomain": {
+    "type": {
+      "de": "single choice",
+      "en": "single choice"
+    },
+    "variableId": "se19_hurz",
+    "responseOptions": [{
+      "label": {
+        "de": "Präsenzstudium"
+      },
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }, {
+      "label": {
+        "de": "Fernstudium"
+      },
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }, {
+      "label": {
+        "de": "Duales Studium"
+      },
+      "type": {
+        "de": "ankreuzen",
+        "en": "check"
+      }
+    }],
+  }
+}

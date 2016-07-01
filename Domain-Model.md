@@ -81,6 +81,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | accessWays | Mandatory, Min Size 1, Must only contain "cuf", "suf" and "remote" |
 | surveyIds | Mandatory, Min Size 1  |
 | dataSetIds | Mandatory, Min Size 1  |
+| atomicQuestionText | Max Length LARGE |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |
@@ -126,21 +127,6 @@ No validation rules are applied apart from the fact that each attribute must be 
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
 | value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601) (More Information at [LocalDateTime Java Api](https://docs.oracle.com/javase/8/docs/api/java/time/LocalDateTime.html) ), if variable.dataType=date |
-
-### AtomicQuestion
-| Attribute |      Validation Rules      |
-|------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", starting with DataAcquisitionProjectId + "-", must be equal to variableId |
-| type | Mandatory, de = "offen" or "single choice", en = "open" or "single choice" |
-| name | Mandatory, Max Length SMALL, Unique within a questionnaire |
-| compositeQuestionName | Mandatory, Max Length SMALL |
-| footnote | Max Length LARGE |
-| questionText | Max Length LARGE |
-| instruction | Max Length LARGE |
-| introduction | Max Length LARGE |
-| sectionHeader | Max Length MEDIUM |
-| variableId | Mandatory |
-| questionnaireId | Mandatory |
 
 ### Questionnaire
 coming soon

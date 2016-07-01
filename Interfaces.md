@@ -20,8 +20,18 @@ variables.zip
          |--variableId.json
 ```
 
-## AtomicQuestion Import
-For a given DataAcquisitionProject all AtomicQuestions can be imported. The following example file shows the format of the **excel file** which is accepted as upload: [AtomicQuestion Import File](examples/import/atomicQuestions.xlsx)
+## Question Import
+For a given DataAcquisitionProject all Questions can be imported. The following example file shows the format of the **zip container** which is accepted as upload: [Question Import File](examples/import/questions.zip)
+
+For each Question there can be one image showing the question in its Questionnaire.
+
+The zip structure is as follows:
+```
+questions.zip
+ |--questions.json
+ |--images
+      |--questionId.(svg|png|jpg)
+```
 
 ## Concepts Import
 Concepts are independent of a DataAcquisitionProject The following example file shows the format of the **excel file** which is accepted as upload: [Concept Import File](examples/import/concepts.xlsx)

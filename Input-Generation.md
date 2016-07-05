@@ -1,9 +1,4 @@
 # Input Generation
-## Survey Import
-## DataSet Import
-## Variable Import
-## AtomicQuestion Import
-## ID generation logic
 
 ### Logic
 * DataAcquesitionProject -> ???

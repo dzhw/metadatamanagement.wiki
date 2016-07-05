@@ -28,9 +28,11 @@ For each Question there can be one image showing the question in its Questionnai
 The zip structure is as follows:
 ```
 questions.zip
- |--questions.json
+ |--questionId1.json
+ |--questionId2.json
  |--images
-      |--questionId.(svg|png|jpg)
+      |--questionId1.(svg|png|jpg)
+      |--questionId2.(svg|png|jpg)
 ```
 
 ## Concepts Import

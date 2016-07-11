@@ -51,7 +51,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 23     || 14.06.2016 - 27.06.2016 || Public search again continued || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 103 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+23%22 47]
 |-
-|style="text-align:right"| 23     || 28.06.2016 - 11.07.2016 || ?? || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+24%22 ??]
+|style="text-align:right"| 24     || 28.06.2016 - 11.07.2016 || Search Mania || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+24%22 ??]
+|-
+|style="text-align:right"| 25     || 12.07.2016 - 25.07.2016 || ?? || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+25%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -303,3 +305,17 @@ Die Ergebnisse dieser Retro bleiben unter Daniel und René ;-)
 @René: Retros kreativer gestalten.
 
 @Franky: Darauf achten, dass nach dem Design-Sprint regelmäßig am Domänenmodell gearbeitet wird.
+
+== Sprint 24 ==
+[[images/retros/Retro 24/IMG_1784.JPG]]
+@alle: Im Sprint Planning mehr Details in Backlog Items schreiben
+
+@alle: Rotieren bei der Domänenmodellierung
+
+@Amine: Spaß-Design beibehalten ;-)
+
+@Franky: Darauf achten, dass das Domänenmodell im nächsten Sprint vollständig wird.
+
+@Franky: Prozessbeschreibung (vor Import) in 3 Monaten machen, Verbesserungsvorschläge jetzt
+
+@René: Abwarten mit Code-Review, Entwickler in Ruhe lassen

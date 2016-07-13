@@ -12,6 +12,7 @@ The zip structure is as follows:
 TemplateExample.zip
  |--Introduction.tex
  |--Main.tex
+ |--References.bib
  |--variables
          |--variable.tex
 ```
@@ -55,3 +56,32 @@ The correct ref call for the references are:
 Important notice:
 
 Special signs like the underscore will not be escaped within the labels! A support for this sign is given by the underscore package.
+
+## Bibtex Support
+The Bibtex is fully supported by the template. It supported the APA - Style, which is need for the DZHW Style Guide. 
+
+1.) Add the Bibtex Elements to the References.bib (or replace it with your own References.bib file), like the standard.
+
+    @article{exampleRef,
+      title={ExampleTitle},
+      author={Mustermann, Max and Musterfrau, Marina},
+      journal={Example Jornal},
+      volume={1},
+      number={2},
+      pages={123--456},
+      year={2016},
+      publisher={Example Publisher}
+    }
+
+2.) In the tex Files you have to use: 
+
+    \parencite{exampleRef}
+
+3.) The compile command order has to be:
+
+     pdflatex Main.tex
+     biber Main
+     pdflatex Main.tex
+     pdflatex Main.tex
+
+4.) Have a look into the new compiled PDF File.

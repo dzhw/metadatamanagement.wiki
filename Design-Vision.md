@@ -1,5 +1,46 @@
 # Design Vision
-The following picture shows the Design Vision of our Metadatamanagement System.
-![Design Vision](images/design-vision.JPG)
+The following pictures show a draft of all views which we are going to implement. Currently these views have been discussed:
 
-By using Angular Material https://material.angularjs.org/latest/ we want to build an app which is usable on desktops as well as on mobile devices.
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Search](#search)
+- [Related Publication Details](#related-publication-details)
+- [Study Details](#study-details)
+- [Variable Details](#variable-details)
+- [Survey Details](#survey-details)
+- [Question Details](#question-details)
+- [Data Set Details](#data-set-details)
+- [Instrument Details](#instrument-details)
+- [Notepad Details](#notepad-details)
+
+<!-- /TOC -->
+
+The Search view is going to be the landing page and all detail views will be accessible from it. The Notepad Details are going to be accessible from the toolbar which is available in all views. The following picture gives a rough overview:
+![Site Map](images/site_map.JPG)
+
+## Search
+![Search View](images/views/search.JPG)
+
+## Related Publication Details
+![Related Publication Details View](images/views/Related_Publication_Details.jpg)
+
+## Study Details
+![Study Details View](images/views/Study_Details.JPG)
+
+## Variable Details
+![Variable Details View](images/views/Variable_Details.jpg)
+
+## Survey Details
+![Survey Details View](images/views/Survey_Details.JPG)
+
+## Question Details
+![Question Details View](images/views/Question_Details.JPG)
+
+## Data Set Details
+![Data Set Details View](images/views/DataSet_Details.JPG)
+
+## Instrument Details
+![Instrument Details View](images/views/Instrument_Details.jpg)
+
+## Notepad Details
+![Notepad Details View](images/views/Notepad_Details.JPG)

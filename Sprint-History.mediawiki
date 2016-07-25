@@ -53,7 +53,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 24     || 28.06.2016 - 11.07.2016 || Search Mania || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 102 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+24%22 41]
 |-
-|style="text-align:right"| 25     || 12.07.2016 - 25.07.2016 || ?? || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+25%22 ??]
+|style="text-align:right"| 25     || 12.07.2016 - 25.07.2016 || Design Sprint || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 141 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+25%22 109]
 |}
 
 = Sprint Retrospektiven =
@@ -319,3 +319,7 @@ Die Ergebnisse dieser Retro bleiben unter Daniel und René ;-)
 @Franky: Prozessbeschreibung (vor Import) in 3 Monaten machen, Verbesserungsvorschläge jetzt
 
 @René: Abwarten mit Code-Review, Entwickler in Ruhe lassen
+
+== Sprint 25 ==
+[[images/retros/Retro 25/IMG_1830.JPG]]
+@alle: Längere (Design-)Meetings besser vorbereiten/planen

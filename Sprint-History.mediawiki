@@ -54,6 +54,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 24     || 28.06.2016 - 11.07.2016 || Search Mania || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 102 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+24%22 41]
 |-
 |style="text-align:right"| 25     || 12.07.2016 - 25.07.2016 || Design Sprint || Entwickler: 18, Domänenexperten: 1,5 ||style="text-align:right"| 141 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+25%22 109]
+|-
+|style="text-align:right"| 26     || 26.07.2016 - 08.08.2016 || Start Modelling the World || Entwickler: 24, Domänenexperten: 3 ||style="text-align:right"| 85 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+26%22 ??]
 |}
 
 = Sprint Retrospektiven =

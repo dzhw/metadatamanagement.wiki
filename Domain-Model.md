@@ -150,10 +150,34 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### Instrument
 coming soon
 
-### Citations
-coming soon
+### Citation
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, no whitespace |
+| author     | Max Length LARGE |
+| bookTitle     | Max Length LARGE |
+| chapter     | Max Length LARGE |
+| edition     | Max Length LARGE |
+| editor     | Max Length LARGE |
+| institution     | Max Length LARGE |
+| journal     | Max Length LARGE |
+| publicationYear     | Max Length LARGE |
+| title     | Max Length LARGE |
+| series     | Max Length LARGE |
+| volume     | Max Length LARGE |
+| type     | Max Length LARGE |
+| pages     | Max Length LARGE |
+| publisher     | Max Length LARGE |
+| organization     | Max Length LARGE |
+| number     | Max Length LARGE |
+| school     | Max Length LARGE |
+| note     | Max Length LARGE |
+| howPublished     | Max Length LARGE |
+| citationString | Mandatory, Max Length MEDIUM |
+| sourceReference | Mandatory, Max Length LARGE |
 
 ### RelatedPublication
+coming soon
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.

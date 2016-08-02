@@ -34,3 +34,6 @@ questions.zip
       |--questionId1.png
       |--questionId2.png
 ```
+
+## Citation Import
+Globally (independent of any DataAcquisitionProject) it is possible to import citations from CITAVI by exporting an excel from CITAVI and importing it in our system. The following example file shows the format of the **excel file** which is accepted as upload: [Citation Import File](examples/import/citations.xls)

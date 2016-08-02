@@ -59,7 +59,11 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + Number)                          |
 | title | Max Length MEDIUM |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
+| population | Mandatory, Max Length LARGE |
+| sample | Mandatory, Max Length LARGE |
+| surveyMethod | Mandatory, Max Length MEDIUM |
 | dataSetIds | Mandatory, Min Size 1  |
+| instrumentIds | Mandatory, Min Size 1  |
 
 ### DataSet
 | Attribute |      Validation Rules      |
@@ -128,26 +132,41 @@ No validation rules are applied apart from the fact that each attribute must be 
 | validRelativeFrequency | Mandatory |
 | value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601) (More Information at [LocalDateTime Java Api](https://docs.oracle.com/javase/8/docs/api/java/time/LocalDateTime.html) ), if variable.dataType=date |
 
-### Questionnaire
+### Question
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (instrumentId + "-" + number)                          |
+| number | Mandatory, Max Length SMALL |
+| questionText | Mandatory, Max Length LARGE |
+| instruction | Max Length LARGE |
+| introduction | Max Length LARGE |
+| type | Mandatory,  de = "Single Choice" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
+| additionalQuestionText | Max Length X-LARGE |
+| imageType | Mandatory, must be "png"  |
+| technicalRepresentation | Max Length X-LARGE |
+| instrumentId | Mandatory |
+| surveyId | Mandatory |
+
+### Instrument
 coming soon
 
-### Concept
+### Citations
 coming soon
 
-### BibliographicalReference
-coming soon
+### RelatedPublication
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
 
-Post-Validation means the validation of foreign keys. The metadata management system works without relational databases but with NoSQL databases. The consequence is the possibility that a given reference id in a list of a domain object A has no valid related object in the database.
+Post-Validation performs checks which cannot be performed during the import of a single domain object.
 
-These checks are implemented
+The following checks are implemented.
 
 ### Survey
 * survey.VariableIds: there must be a variable with that id
 * survey.QuestionnaireId: there must be a questionaire with that id
-* survey.DataSetId: there must be a dataset with that id
+* survey.DataSetIds: there must be a dataset with that id
+* survey.InstrumentIds: there must be an instrument with that id
 
 ### DataSet
 * dataSet.SurveyIds: there must be a survey with that id
@@ -159,6 +178,7 @@ These checks are implemented
 * variable.SameVariablesInPanel: there must be a variable with that id
 * variable.atomicQuestionId: there must be a AQ with that id
 
-### AtomicQuestion
-* atomicQuestion.VariableId: there must be a variable with that id
-* atomicQuestion.QuestionnaireId: there must be a questionaire with that id
+### Question
+* question.VariableIds: there must be a variable with that id
+* question.InstrumentId: there must be an instrument with that id
+* question.SurveyId: there must be a survey with that id

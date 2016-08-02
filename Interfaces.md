@@ -31,9 +31,6 @@ questions.zip
  |--questionId1.json
  |--questionId2.json
  |--images
-      |--questionId1.(svg|png|jpg)
-      |--questionId2.(svg|png|jpg)
+      |--questionId1.png
+      |--questionId2.png
 ```
-
-## Concepts Import
-Concepts are independent of a DataAcquisitionProject The following example file shows the format of the **excel file** which is accepted as upload: [Concept Import File](examples/import/concepts.xlsx)

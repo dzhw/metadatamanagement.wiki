@@ -5,19 +5,19 @@
 * Survey -> DAP-id + "-" + "sy" + "number"
 * DataSet -> DAP-id + "-" + "ds" + "number"
 * Variable -> DAP-id + "-" + variable name
-* Questionare -> DAP-id + "-" + "qna" + "number"
-* Question -> Questionare -id + "-" + number of the question
-* BibliographicalReference -> bibtexkey
-* Concept -> ???
+* Instrument -> DAP-id + "-" + "ins" + "number"
+* Question -> Instrument-id + "-" + number of the question
+* citation -> bibtexkey
+* relatedPublication-> bibtexkey
 
 ### Examples 
 * DataAcquesitionProject -> abs2005
 * Survey -> abs2005-sy1
 * DataSet -> abs2005-ds1
 * Variable -> abs2005-MOPRENDE
-* Questionare -> abs2005-qna1
-* Question -> abs2005-qna1-1.1
-* BibliographicalReference -> bibtexkey
+* Instrument-> abs2005-ins1
+* Question -> abs2005-ins1-1.1
+* BibliographicalReference -> Meier.2010
 
 ### Genration rules
 * DataAcquesitionProject / Survey / DataSet / -> is created manually

@@ -57,7 +57,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 26     || 26.07.2016 - 08.08.2016 || Start Modelling the World || Entwickler: 20, Domänenexperten: 3 ||style="text-align:right"| 85 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+26%22 14]
 |-
-|style="text-align:right"| 27     || 09.08.2016 - 22.08.2016 || Start Modelling the World || Entwickler: 20, Domänenexperten: 3 ||style="text-align:right"| 85 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+26%22 ??]
+|style="text-align:right"| 27     || 09.08.2016 - 22.08.2016 || Start Modelling the World || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 99 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+26%22 ??]
 |}
 
 = Sprint Retrospektiven =

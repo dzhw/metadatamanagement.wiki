@@ -17,8 +17,8 @@
 			- [ValidResponse](#validresponse)
 	- [AtomicQuestion](#atomicquestion)
 	- [Questionnaire](#questionnaire)
-	- [Concept](#concept)
-	- [BibliographicalReference](#bibliographicalreference)
+ - [Citation](#citation)
+ - [RelatedPublication](#relatedPublication)
 - [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
 
 <!-- /TOC -->
@@ -177,7 +177,15 @@ coming soon
 | sourceReference | Mandatory, Max Length LARGE |
 
 ### RelatedPublication
-coming soon
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, no whitespace |
+| sourceReference | Mandatory, Max Length LARGE |
+| abstract | Max Length X-LARGE |
+| doi | Max Length MEDIUM |
+| sourceLink | valid url ([regex of URL](https://mathiasbynens.be/demo/url-regex)(@diegoperini)) |
+| title | Mandatory, Max Length MEDIUM |
+
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
@@ -206,3 +214,8 @@ The following checks are implemented.
 * question.VariableIds: there must be a variable with that id
 * question.InstrumentId: there must be an instrument with that id
 * question.SurveyId: there must be a survey with that id
+
+## Citation
+Coming soon
+## RelatedPublication
+Coming soon

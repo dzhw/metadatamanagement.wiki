@@ -12,5 +12,5 @@
 * [[Product Vision]]
 * [[Glossary]]
 * [[Interfaces]]
- * [[ID-Generation]]
+ * [[Input Generation]]
  * [[Report Generation]]

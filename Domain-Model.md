@@ -215,7 +215,7 @@ The following checks are implemented.
 * question.InstrumentId: there must be an instrument with that id
 * question.SurveyId: there must be a survey with that id
 
-## Citation
+### Citation
 Coming soon
-## RelatedPublication
+### RelatedPublication
 Coming soon

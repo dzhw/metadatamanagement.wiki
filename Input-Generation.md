@@ -1,6 +1,5 @@
-# Input Generation
-## ID-Generation
-### Logic
+# ID-Generation
+## Logic
 * DataAcquesitionProject -> ???
 * Survey -> DAP-id + "-" + "sy" + "number"
 * DataSet -> DAP-id + "-" + "ds" + "number"
@@ -10,7 +9,7 @@
 * citation -> bibtexkey
 * relatedPublication-> bibtexkey
 
-### Examples 
+## Examples 
 * DataAcquesitionProject -> abs2005
 * Survey -> abs2005-sy1
 * DataSet -> abs2005-ds1
@@ -19,7 +18,7 @@
 * Question -> abs2005-ins1-1.1
 * BibliographicalReference -> Meier.2010
 
-### Genration rules
+## Genration rules
 * DataAcquesitionProject / Survey / DataSet / -> is created manually
 * Variable -> is given by the name of the variable
 * Question -> is given by the id of the corresponding questionaire and the number of the question

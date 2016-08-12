@@ -154,25 +154,24 @@ coming soon
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, no whitespace |
-| author     | Max Length LARGE |
+| author     | Max Length MEDIUM |
 | bookTitle     | Max Length LARGE |
-| chapter     | Max Length LARGE |
-| edition     | Max Length LARGE |
-| editor     | Max Length LARGE |
-| institution     | Max Length LARGE |
-| journal     | Max Length LARGE |
-| publicationYear     | Max Length LARGE |
+| chapter     | Max Length MEDIUM|
+| edition     | Max Length MEDIUM |
+| editor     | Max Length MEDIUM |
+| institution     | Max Length MEDIUM |
+| journal     | Max Length MEDIUM |
 | title     | Max Length LARGE |
 | series     | Max Length LARGE |
-| volume     | Max Length LARGE |
-| type     | Max Length LARGE |
-| pages     | Max Length LARGE |
-| publisher     | Max Length LARGE |
-| organization     | Max Length LARGE |
-| number     | Max Length LARGE |
-| school     | Max Length LARGE |
+| volume     | Max Length SHORT |
+| type     | Max Length MEDIUM |
+| pages     | Max Length SHORT |
+| publisher     | Max Length MEDIUM |
+| organization     | Max Length MEDIUM |
+| number     | Max Length SHORT|
+| school     | Max Length MEDIUM |
 | note     | Max Length LARGE |
-| howPublished     | Max Length LARGE |
+| howPublished     | Max Length MEDIUM |
 | citationString | Mandatory, Max Length MEDIUM |
 | sourceReference | Mandatory, Max Length LARGE |
 

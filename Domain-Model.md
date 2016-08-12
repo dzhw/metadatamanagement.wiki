@@ -163,12 +163,12 @@ coming soon
 | journal     | Max Length MEDIUM |
 | title     | Max Length LARGE |
 | series     | Max Length LARGE |
-| volume     | Max Length SHORT |
+| volume     | Max Length SMALL |
 | type     | Max Length MEDIUM |
-| pages     | Max Length SHORT |
+| pages     | Max Length SMALL |
 | publisher     | Max Length MEDIUM |
 | organization     | Max Length MEDIUM |
-| number     | Max Length SHORT|
+| number     | Max Length SMALL|
 | school     | Max Length MEDIUM |
 | note     | Max Length LARGE |
 | howPublished     | Max Length MEDIUM |

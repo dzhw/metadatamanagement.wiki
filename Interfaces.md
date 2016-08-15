@@ -37,3 +37,6 @@ questions.zip
 
 ## Related Publication Import
 Globally (independent of any DataAcquisitionProject) it is possible to import Related Publication from CITAVI by exporting an excel (.xls) from CITAVI and importing it in our system. The following example file shows the format of the **excel file** (in the seconde line you will see the names of the fields from CITAVI) which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xls)
+
+## Citation
+Globally (independent of any DataAcquisitionProject) import citation from CITAVI by exporting an BibTex-file and parsing it to a json. The following example file shows the format of the **json file** which is accepted as upload: [Citation Import File](examples/import/citation.json)

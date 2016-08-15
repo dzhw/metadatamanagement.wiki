@@ -7,7 +7,7 @@
 		- [Release](#release)
 	- [Survey](#survey)
 	- [DataSet](#dataset)
-		- [SubDataSet](#subDataSet)
+		- [SubDataSet](#subdataset)
 	- [Variable](#variable)
 		- [FilterDetails](#filterdetails)
 		- [GenerationDetails](#generationdetails)

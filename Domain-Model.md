@@ -72,6 +72,15 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | description | Max Length LARGE |
 | variableIds | Mandatory, Min Size 1  |
 | surveyIds | Mandatory, Min Size 1  |
+| subDataSets | Mandatory, Min Size 1  |
+| type | Mandatory,  de = "Personendaten", "Episodendaten", en = "???", "???"|
+
+### SubDataSet
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| name | Mandatory, Max Length SMALL |
+| description | Mandatory, Max Length MEDIUM |
+| accessWays | Mandatory, Must only contain "cuf", "suf" and "remote" |
 
 ### Variable
 | Attribute |      Validation Rules      |

@@ -334,6 +334,6 @@ Die Ergebnisse dieser Retro bleiben unter Daniel und René ;-)
 Entfallen.
 
 == Sprint 27 ==
-[[images/retros/Retro 27/Bild2.JPG]]
+[[images/retros/Retro 27/Bild2.jpg]]
 @Entwickler: Mehr Sorgfalt
 @Franky: Ausführlichere Bugreports

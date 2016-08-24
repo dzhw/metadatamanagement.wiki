@@ -47,25 +47,22 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Study
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id | |
-| title | |
-| description | |
-| institution| |
+| id | ??? |
+| title | Mandatory, Max Length MEDIUM |
+| description | Mandatory, Max Length LARGE|
+| institution| Mandatory, Max Length SMALL|
 | surveySeries | Max Length MEDIUM |
-| sponsor| |
-| citationHint | |
-| authors | |
-| accessWays| |
-| releases | |
-| dataSetIds | |
-| surveyIds| |
-| relatedPublicationIds| |
-| instrumentIds | |
+| sponsor| Max Length MEDIUM |
+| citationHint | Max Length MEDIUM |
+| authors | Max Length MEDIUM |
+| accessWays| Mandatory, Must only contain "cuf", "suf" and "remote" |
+| releases | ??????????? |
+
 
 #### Release
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| version    | Mandatory, Max Length SMALL, Numeric + "."
+| version    | Mandatory, Max Length SMALL, Numeric + "." |
 | doi | Max Length MEDIUM |
 | date | Mandatory |
 | notes | Max Length LARGE |

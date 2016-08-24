@@ -56,6 +56,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | citationHint | |
 | authors | |
 | accessWays| |
+| release | |
 | dataSetIds | |
 | surveyIds| |
 | relatedPublicationIds| |

@@ -47,7 +47,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Study
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id | ??? |
+| id | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + title.en) |
 | title | Mandatory, Max Length MEDIUM |
 | description | Mandatory, Max Length LARGE|
 | institution| Mandatory, Max Length SMALL|
@@ -56,8 +56,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | citationHint | Max Length MEDIUM |
 | authors | Max Length MEDIUM |
 | accessWays| Mandatory, Must only contain "cuf", "suf" and "remote" |
-| releases | ??????????? |
-
 
 #### Release
 | Attribute |      Validation Rules      |

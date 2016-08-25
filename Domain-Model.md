@@ -42,7 +42,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
 | id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß)                           |
-| study| Mandatoy |
 
 ### Study
 | Attribute |      Validation Rules      |

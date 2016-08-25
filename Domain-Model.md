@@ -155,7 +155,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### Question
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (instrumentId + "-" + number)                          |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (instrumentId + "-" + number) The number can contain dots                         |
 | number | Mandatory, Max Length SMALL |
 | questionText | Mandatory, Max Length LARGE |
 | instruction | Max Length LARGE |

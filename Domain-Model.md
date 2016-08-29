@@ -234,6 +234,11 @@ The following checks are implemented.
 * question.InstrumentId: there must be an instrument with that id
 * question.SurveyId: there must be a survey with that id
 
+### Study
+* study.SurveyId: there must be a survey with that id
+* study.DataSetIds: there must be a dataset with that id
+* study.InstrumentId: there must be an instrument with that id
+
 ### Citation
 Coming soon
 ### RelatedPublication

@@ -238,6 +238,7 @@ The following checks are implemented.
 * study.SurveyId: there must be a survey with that id
 * study.DataSetIds: there must be a dataset with that id
 * study.InstrumentId: there must be an instrument with that id
+* study.RelatedPublicationId: there must be a related publication with that id
 
 ### Citation
 Coming soon

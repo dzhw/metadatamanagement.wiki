@@ -40,3 +40,12 @@ Globally (independent of any DataAcquisitionProject) it is possible to import Re
 
 ## Citation
 Globally (independent of any DataAcquisitionProject) import citation from CITAVI by exporting an BibTex-file and parsing it to a json. The following example file shows the format of the **json file** which is accepted as upload: [Citation Import File](examples/import/citation.json)
+
+## Study Import
+For a given DataAcquisitionProject the only one study can be imported. The following example file shows the format of the **zip container** which is accepted as upload: [Study Import File](examples/import/study.zip)
+
+The zip structure is as follows:
+```
+study.zip
+ |--study.xlsx
+ |--releases.xlsx

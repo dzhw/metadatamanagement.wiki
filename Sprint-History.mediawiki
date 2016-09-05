@@ -59,7 +59,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 27     || 09.08.2016 - 22.08.2016 || Fragen über Fragen || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 99 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+27%22 110]
 |-
-|style="text-align:right"| 28     || 23.08.2016 - 05.09.2016 || Study the Details || Entwickler: 17, Domänenexperten: 5 ||style="text-align:right"| 72 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+28%22 ??]
+|style="text-align:right"| 28     || 23.08.2016 - 05.09.2016 || Study the Details || Entwickler: 17, Domänenexperten: 5 ||style="text-align:right"| 72 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+28%22 52]
+|-
+|style="text-align:right"| 29     || 06.09.2016 - 19.09.2016 || ?? || Entwickler: 23, Domänenexperten: 3 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+29%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -337,3 +339,21 @@ Entfallen.
 [[images/retros/Retro 27/Bild2.jpg]]
 @Entwickler: Mehr Sorgfalt
 @Franky: Ausführlichere Bugreports
+
+== Sprint 28 ==
+[[images/retros/Retro 28/IMG_1986.JPG]]
+@alle: Momentan ist Funktionalität wichtiger als GUI-Design
+
+@Entwickler: Intensiver testen bevor das Item an den Reviewer gegeben wird.
+
+@alle: Aushalten, dass Menschen Urlaub machen ;-)
+
+@alle: Im Planning detailliertere Todo-Listen in die Backlog Items schreiben, um schlechten Schätzungen vorzubeugen.
+
+@alle:
+1. Technische Fragen sofort im Team klären.
+2. Fachliche Fragen als Issues werden von Franky beantwortet.
+
+@Karsten:
+1. Neue Backlog Items schreiben
+2. Backlog mit René aufräumen

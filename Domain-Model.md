@@ -41,12 +41,13 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### DataAcquisitionProject
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß)                           |
+| id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
 
 ### Study
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + title.en) |
+| id | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
+| dataAcquisitionProjectId | Mandatory, equal to id |
 | title | Mandatory, Max Length MEDIUM |
 | description | Mandatory, Max Length LARGE|
 | institution| Mandatory, Max Length SMALL|
@@ -73,8 +74,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | population | Mandatory, Max Length LARGE |
 | sample | Mandatory, Max Length LARGE |
 | surveyMethod | Mandatory, Max Length MEDIUM |
-| dataSetIds | Mandatory, Min Size 1  |
-| instrumentIds | Mandatory, Min Size 1  |
 
 ### DataSet
 | Attribute |      Validation Rules      |
@@ -86,7 +85,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | subDataSets | Mandatory, Min Size 1  |
 | type | Mandatory,  de = "Personendaten", "Episodendaten", en = "???", "???"|
 
-### SubDataSet
+#### SubDataSet
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | name | Mandatory, Max Length SMALL |
@@ -104,7 +103,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "cuf", "suf" and "remote" |
 | surveyIds | Mandatory, Min Size 1  |
-| dataSetIds | Mandatory, Min Size 1  |
 | atomicQuestionText | Max Length LARGE |
 
 #### FilterDetails
@@ -213,34 +211,21 @@ Post-Validation performs checks which cannot be performed during the import of a
 
 The following checks are implemented.
 
-### Survey
-* survey.VariableIds: there must be a variable with that id
-* survey.QuestionnaireId: there must be a questionaire with that id
-* survey.DataSetIds: there must be a dataset with that id
-* survey.InstrumentIds: there must be an instrument with that id
-
 ### DataSet
-* dataSet.SurveyIds: there must be a survey with that id
-* dataSet.VariableIds: there must be a variable with that id
+* dataSet.surveyIds: there must be a survey with that id
+* dataSet.variableIds: there must be a variable with that id
 
 ### Variable
-* variable.SurveyId: there must be a survey with that id
-* variable.DataSetIds: there must be a dataset with that id
-* variable.SameVariablesInPanel: there must be a variable with that id
-* variable.atomicQuestionId: there must be a AQ with that id
+* variable.surveyIds: there must be a survey with that id
+* variable.sameVariablesInPanel: there must be a variable with that id
+* variable.questionId: there must be a question with that id
 
 ### Question
-* question.VariableIds: there must be a variable with that id
-* question.InstrumentId: there must be an instrument with that id
-* question.SurveyId: there must be a survey with that id
-
-### Study
-* study.SurveyId: there must be a survey with that id
-* study.DataSetIds: there must be a dataset with that id
-* study.InstrumentId: there must be an instrument with that id
-* study.RelatedPublicationId: there must be a related publication with that id
+* question.instrumentId: there must be an instrument with that id
+* question.surveyId: there must be a survey with that id
 
 ### Citation
 Coming soon
+
 ### RelatedPublication
 Coming soon

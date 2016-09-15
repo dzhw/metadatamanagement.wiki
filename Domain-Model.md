@@ -50,10 +50,10 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | dataAcquisitionProjectId | Mandatory, equal to id |
 | title | Mandatory, Max Length MEDIUM |
 | description | Mandatory, Max Length LARGE|
-| institution| Mandatory, Max Length SMALL|
+| institution| Mandatory, Max Length MEDIUM|
 | surveySeries | Max Length MEDIUM |
 | sponsor| Max Length MEDIUM |
-| citationHint | Max Length MEDIUM |
+| citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
 | accessWays| Mandatory, Must only contain "cuf", "suf" and "remote" |
 

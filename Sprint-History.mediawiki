@@ -61,7 +61,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 28     || 23.08.2016 - 05.09.2016 || Study the Details || Entwickler: 17, Domänenexperten: 5 ||style="text-align:right"| 72 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+28%22 52]
 |-
-|style="text-align:right"| 29     || 06.09.2016 - 19.09.2016 || Hopefully finalize studies || Entwickler: 23, Domänenexperten: 3 ||style="text-align:right"| 57 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+29%22 ??]
+|style="text-align:right"| 29     || 06.09.2016 - 19.09.2016 || Hopefully finalize studies || Entwickler: 23, Domänenexperten: 3 ||style="text-align:right"| 57 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+29%22 30]
+|-
+|style="text-align:right"| 30     || 20.09.2016 - 03.10.2016 || ?? || Entwickler: 27, Domänenexperten: 3 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+30%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -357,3 +359,11 @@ Entfallen.
 @Karsten:
 1. Neue Backlog Items schreiben
 2. Backlog mit René aufräumen
+
+== Sprint 29 ==
+[[images/retros/Retro 29/IMG_1996.JPG]]
+@alle: Versionskontrollsystem nutzen, bevor Abwesende beschuldigt werden, etwas geändert zu haben.
+
+@Karsten: Administrivialitäten aushalten.
+
+@Entwickler: Komplexe Themen in neue Issues auslagern.

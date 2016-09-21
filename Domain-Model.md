@@ -103,7 +103,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "cuf", "suf" and "remote" |
 | surveyIds | Mandatory, Min Size 1  |
-| relatedQuestionTexts | Max Length LARGE |
+| relatedQuestionStrings | Max Length LARGE |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |

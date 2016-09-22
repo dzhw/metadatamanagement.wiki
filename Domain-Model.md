@@ -161,9 +161,15 @@ No validation rules are applied apart from the fact that each attribute must be 
 | type | Mandatory,  de = "Single Choice" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
 | additionalQuestionText | Max Length X-LARGE |
 | imageType | Mandatory, must be "png"  |
-| technicalRepresentation | Max Length X-LARGE |
 | instrumentId | Mandatory |
 | surveyId | Mandatory |
+
+### TechnicalRepresentation
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| type | Max Length SMALL |
+| language | Max Length SMALL |
+| source |  Max Length X-LARGE |
 
 ### Instrument
 coming soon

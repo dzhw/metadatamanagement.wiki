@@ -55,7 +55,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | sponsor| Max Length MEDIUM |
 | citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
-| accessWays| Mandatory, Must only contain "cuf", "suf" and "remote" |
+| accessWays| Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 
 #### Release
 | Attribute |      Validation Rules      |

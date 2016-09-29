@@ -77,11 +77,11 @@ The Bibtex is fully supported by the template. It supported the APA - Style, whi
 
     \parencite{exampleRef}
 
-3.) The compile command order has to be:
+3.) The compile command order has to be (Yes we are using lualatex!):
 
-     pdflatex Main.tex
+     lualatex Main.tex
      biber Main
-     pdflatex Main.tex
-     pdflatex Main.tex
+     lualatex Main.tex
+     lualatex Main.tex
 
 4.) Have a look into the new compiled PDF File.

@@ -63,7 +63,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 29     || 06.09.2016 - 19.09.2016 || Hopefully finalize studies || Entwickler: 23, Domänenexperten: 3 ||style="text-align:right"| 57 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+29%22 30]
 |-
-|style="text-align:right"| 30     || 20.09.2016 - 03.10.2016 || ?? || Entwickler: 27, Domänenexperten: 3 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+30%22 ??]
+|style="text-align:right"| 30     || 20.09.2016 - 03.10.2016 || ?? || Entwickler: 22, Domänenexperten: 3 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+30%22 59]
+|-
+|style="text-align:right"| 31     || 04.10.2016 - 17.10.2016 || ?? || Entwickler: 27, Domänenexperten: 3 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+31%22 ??]
 |}
 
 = Sprint Retrospektiven =

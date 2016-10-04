@@ -204,7 +204,7 @@ coming soon
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, no whitespace |
 | sourceReference | Mandatory, Max Length LARGE |
-| abstract | Max Length X-LARGE |
+| publicationAbstract | Max Length X-LARGE |
 | doi | Max Length MEDIUM |
 | sourceLink | valid url ([regex of URL](https://mathiasbynens.be/demo/url-regex)(@diegoperini)) |
 | title | Mandatory, Max Length MEDIUM |
@@ -231,7 +231,4 @@ The following checks are implemented.
 * question.surveyId: there must be a survey with that id
 
 ### Citation
-Coming soon
-
-### RelatedPublication
 Coming soon

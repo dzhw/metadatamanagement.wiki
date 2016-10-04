@@ -369,3 +369,9 @@ Entfallen.
 @Karsten: Administrivialitäten aushalten.
 
 @Entwickler: Komplexe Themen in neue Issues auslagern.
+
+== Sprint 30 ==
+[[images/retros/Retro 30/Bild2.jpg]]
+@Karsten: Teilnahmenotwendigkeit kommunizieren
+
+@Karsten: Überblick verschaffen; Struktur festlegen

@@ -232,3 +232,6 @@ The following checks are implemented.
 
 ### Citation
 Coming soon
+
+### Related Publications
+Coming soon

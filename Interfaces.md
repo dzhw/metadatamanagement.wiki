@@ -7,7 +7,15 @@ Notice: all upload files have to be encoded in UTF8.
 For a given DataAcquisitionProject all Surveys can be imported. The following example file shows the format of the **excel file** which is accepted as upload: [Survey Import File](examples/import/surveys.xlsx)
 
 ## DataSet Import
-For a given DataAcquisitionProject all DataSets can be imported. The following example file shows the format of the **excel file** which is accepted as upload: [DataSet Import File](examples/import/dataSets.xlsx)
+For a given DataAcquisitionProject all DataSets and SubDataSets can be imported. The following example file shows the format of the **zip container** which is accepted as upload: [DataSet Import File](examples/import/dataSets.zip)
+
+The zip structure is as follows:
+```
+dataSets.zip
+ |--dataSets.xlsx
+ |--subDataSets
+         |--subDataSet.xlsx
+```
 
 ## Variable Import
 For a given DataAcquisitionProject all Variables can be imported. The following example file shows the format of the **zip container** which is accepted as upload: [Variable Import File](examples/import/variables.zip)

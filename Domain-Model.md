@@ -90,7 +90,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | name | Mandatory, Max Length SMALL |
 | description | Mandatory, Max Length MEDIUM |
-| accessWays | Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible"|
+| accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf"|
 
 ### Variable
 | Attribute |      Validation Rules      |

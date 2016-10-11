@@ -14,7 +14,7 @@ The directory structure is as follows:
 dataSets
  |--dataSets.xlsx
  |--subDataSets
-         |--subDataSet.xlsx
+         |--dataSetId.xlsx
 ```
 
 ## Variable Import

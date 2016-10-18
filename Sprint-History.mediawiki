@@ -65,7 +65,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 30     || 20.09.2016 - 03.10.2016 || ?? || Entwickler: 22, Domänenexperten: 3 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+30%22 59]
 |-
-|style="text-align:right"| 31     || 04.10.2016 - 17.10.2016 || Loneliness || Entwickler: 11, Domänenexperten: 5 ||style="text-align:right"| 93 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+31%22 ??]
+|style="text-align:right"| 31     || 04.10.2016 - 17.10.2016 || Loneliness || Entwickler: 11, Domänenexperten: 5 ||style="text-align:right"| 93 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+31%22 40]
+|-
+|style="text-align:right"| 32     || 18.10.2016 - 31.10.2016 || Modelling more missing attributes || Entwickler: 23, Domänenexperten: 5 ||style="text-align:right"| 74 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+32%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -375,3 +377,21 @@ Entfallen.
 @Karsten: Teilnahmenotwendigkeit kommunizieren
 
 @Karsten: Überblick verschaffen; Struktur festlegen
+
+== Sprint 31 ==
+[[images/retros/Retro 31/IMG_2037.JPG]]
+@DevOps: 1. Früher fragen, 2. Mehr kleinere Issues anlegen
+
+@Amine: Issues an Kollegen abgeben, wenn Du zu viele hast.
+
+@Karsten, Franky: Mehr Details in Issues schreiben.
+
+@Entwickler: Vor Beginn der Implementierung mit zweiter Person Issue besprechen.
+
+@Karsten: Anforderungen und Liefertermin an Metadataten an Franky geben.
+
+@DevOps: Urlaubsübergabe in Issue dokumentieren '''und''' besprechen.
+
+@DevOps: Anweisungen an Tester aufschreiben bei Übergabe zum Test.
+
+@alle: Mehr Zeit nehmen für Anforderungsanalyse und -doku.

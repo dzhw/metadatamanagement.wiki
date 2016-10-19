@@ -206,7 +206,7 @@ coming soon
 | sourceReference | Mandatory, Max Length LARGE |
 | publicationAbstract | Max Length X-LARGE |
 | doi | Max Length MEDIUM |
-| sourceLink | valid url ([regex of URL](https://mathiasbynens.be/demo/url-regex)(@diegoperini)) |
+| sourceLink | valid url |
 | title | Mandatory, Max Length MEDIUM |
 
 

@@ -83,7 +83,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | variableIds | Mandatory, Min Size 1  |
 | surveyIds | Mandatory, Min Size 1  |
 | subDataSets | Mandatory, Min Size 1  |
-| type | Mandatory,  de = "Personendaten", "Episodendaten", en = "???", "???"|
+| type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
 
 #### SubDataSet
 | Attribute |      Validation Rules      |

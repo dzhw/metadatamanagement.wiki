@@ -167,9 +167,9 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### TechnicalRepresentation
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| type | Max Length SMALL |
-| language | Max Length SMALL |
-| source |  Max Length X-LARGE |
+| type | Mandatory, Max Length SMALL |
+| language | Mandatory, Max Length SMALL |
+| source |  Mandatory, Max Length X-LARGE |
 
 ### Instrument
 coming soon

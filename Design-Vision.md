@@ -32,6 +32,7 @@ The Search view is going to be the landing page and all detail views will be acc
 
 ## Survey Details
 ![Survey Details View](images/views/Survey_Details.JPG)
+Additional information can be found here: [Refined Design Vision](design-visions/SurveyDetails.pdf)
 
 ## Question Details
 ![Question Details View](images/views/Question_Details.JPG)
@@ -41,6 +42,7 @@ The Search view is going to be the landing page and all detail views will be acc
 
 ## Instrument Details
 ![Instrument Details View](images/views/Instrument_Details.jpg)
+Additional information can be found here: [Refined Design Vision](design-visions/InstrumentDetails.pdf)
 
 ## Notepad Details
 ![Notepad Details View](images/views/Notepad_Details.JPG)

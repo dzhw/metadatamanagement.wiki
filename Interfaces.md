@@ -1,7 +1,7 @@
 # Interfaces
 This page describes all interfaces of our platform.
 
-Notice: all upload files have to be encoded in UTF8.
+Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
 
 ## Survey Import
 For a given DataAcquisitionProject all Surveys can be imported. The following example file shows the format of the **excel file** which is accepted as upload: [Survey Import File](examples/import/surveys.xlsx)

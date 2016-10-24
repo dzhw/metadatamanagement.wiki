@@ -172,7 +172,19 @@ No validation rules are applied apart from the fact that each attribute must be 
 | source |  Mandatory, Max Length X-LARGE |
 
 ### Instrument
-coming soon
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ins" + Number) |
+| title | Mandatory, Max Length MEDIUM |
+| type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
+
+### InstrumentAttachmentMetadata
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| instrumentId | Mandatory |
+| dataAcquisitionProjectId | Mandatory |
+| type | Mandatory, valid values in german: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
+| title | Mandatory, Max Length MEDIUM |
 
 ### Citation
 | Attribute |      Validation Rules      |

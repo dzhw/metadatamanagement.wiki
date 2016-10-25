@@ -177,6 +177,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ins" + Number) |
 | title | Mandatory, Max Length MEDIUM |
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
+| surveyId | Mandatory |
 
 ### InstrumentAttachmentMetadata
 | Attribute |      Validation Rules      |

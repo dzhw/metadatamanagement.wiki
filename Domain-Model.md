@@ -56,7 +56,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
 | accessWays| Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
-| dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In Preparation", "Not available" |
+| dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
 
 #### Release

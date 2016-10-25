@@ -44,7 +44,7 @@ questions
 ```
 
 ## Related Publication Import
-Globally (independent of any DataAcquisitionProject) it is possible to import Related Publication from CITAVI by exporting an excel (.xls) from CITAVI and importing it in our system. The following example file shows the format of the **excel file** (in the seconde line you will see the names of the fields from CITAVI) which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xls)
+Globally (independent of any DataAcquisitionProject) it is possible to import Related Publication from CITAVI by exporting an excel (.xls) from CITAVI and importing it in our system. The following example file shows the format of the **excel file** (in the second line you will see the names of the fields from CITAVI) which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xls)
 
 ## Citation
 Globally (independent of any DataAcquisitionProject) import citation from CITAVI by exporting an BibTex-file and parsing it to a json. The following example file shows the format of the **json file** which is accepted as upload: [Citation Import File](examples/import/citation.json)
@@ -57,3 +57,17 @@ The directory structure is as follows:
 study
  |--study.xlsx
  |--releases.xlsx
+```
+
+ ## Instrument Import
+ For a given DataAcquisitionProject all Instruments with attachments can be imported. The following example file shows the format of the **directory** which is accepted as upload: [Instrument Import File](examples/import/instruments.zip)
+
+ The directory structure is as follows:
+ ```
+ instruments
+  |--instruments.xlsx
+  |--attachments
+       |--attachment1.pdf
+       |--attachment2.pdf
+ ```
+ The excel file `instruments.xlsx` must contain two sheets: instruments, attachments.

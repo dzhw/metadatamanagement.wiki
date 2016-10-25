@@ -56,6 +56,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
 | accessWays| Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
+| dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In Preparation", "Not available" |
+| surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
 
 #### Release
 | Attribute |      Validation Rules      |
@@ -74,6 +76,9 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | population | Mandatory, Max Length LARGE |
 | sample | Mandatory, Max Length LARGE |
 | surveyMethod | Mandatory, Max Length MEDIUM |
+| grossSampleSize| Mandatory |
+| sampleSize| Mandatory |
+| responseRate| Mandatory |
 
 ### DataSet
 | Attribute |      Validation Rules      |
@@ -163,6 +168,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | imageType | Mandatory, must be "png"  |
 | instrumentId | Mandatory |
 | surveyId | Mandatory |
+| topic | Max Length LARGE |
 
 ### TechnicalRepresentation
 | Attribute |      Validation Rules      |

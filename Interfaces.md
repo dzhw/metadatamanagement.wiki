@@ -4,7 +4,18 @@ This page describes all interfaces of our platform.
 Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
 
 ## Survey Import
-For a given DataAcquisitionProject all Surveys can be imported. The following example file shows the format of the **excel file** which is accepted as upload: [Survey Import File](examples/import/surveys.xlsx)
+For a given DataAcquisitionProject all Surveys can be imported. 
+
+The directory structure is as follows:
+```
+surveys
+ |--surveys.xlsx
+ |--images
+      |--{{SurveyId}}_responserate_de.png
+      |--{{SurveyId}}_responserate_en.png
+```
+
+The following example file shows the format of the **directory** which is accepted as upload: [Survey Import File](examples/import/surveys.zip)
 
 ## DataSet Import
 For a given DataAcquisitionProject all DataSets and SubDataSets can be imported. The following example file shows the format of the **directory** which is accepted as upload: [DataSet Import File](examples/import/dataSets.zip)

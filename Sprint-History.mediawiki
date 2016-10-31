@@ -395,3 +395,12 @@ Entfallen.
 @DevOps: Anweisungen an Tester aufschreiben bei Übergabe zum Test.
 
 @alle: Mehr Zeit nehmen für Anforderungsanalyse und -doku.
+
+== Sprint 32 ==
+[[images/retros/Retro 32/Retro32.jpg]]
+
+@Franky: Termin vereinbaren für Benutzerführungstreffen.
+
+@Karsten: Vorläufige DesignVision festhalten.
+
+@Karsten: Ausarbeiten von Strukturierungsideen der PBI-Erfassung für nächstes Refinement.

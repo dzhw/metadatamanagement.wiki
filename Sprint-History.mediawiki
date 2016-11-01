@@ -67,7 +67,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 31     || 04.10.2016 - 17.10.2016 || Loneliness || Entwickler: 11, Domänenexperten: 5 ||style="text-align:right"| 93 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+31%22 40]
 |-
-|style="text-align:right"| 32     || 18.10.2016 - 31.10.2016 || Modelling more missing attributes || Entwickler: 23, Domänenexperten: 5 ||style="text-align:right"| 74 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+32%22 ??]
+|style="text-align:right"| 32     || 18.10.2016 - 31.10.2016 || Modelling more missing attributes || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| 74 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+32%22 58]
+|-
+|style="text-align:right"| 33     || 01.11.2016 - 14.11.2016 || Refining details views || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 71 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+33%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -401,6 +403,6 @@ Entfallen.
 
 @Franky: Termin vereinbaren für Benutzerführungstreffen.
 
-@Karsten: Vorläufige DesignVision festhalten.
+@Karsten: Vorläufige Design-Vision festlegen.
 
 @Karsten: Ausarbeiten von Strukturierungsideen der PBI-Erfassung für nächstes Refinement.

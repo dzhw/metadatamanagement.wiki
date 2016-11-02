@@ -70,15 +70,15 @@ study
  |--releases.xlsx
 ```
 
- ## Instrument Import
- For a given DataAcquisitionProject all Instruments with attachments can be imported. The following example file shows the format of the **directory** which is accepted as upload: [Instrument Import File](examples/import/instruments.zip)
+## Instrument Import
+For a given DataAcquisitionProject all Instruments with attachments can be imported. The following example file shows the format of the **directory** which is accepted as upload: [Instrument Import File](examples/import/instruments.zip)
 
- The directory structure is as follows:
- ```
- instruments
-  |--instruments.xlsx
-  |--attachments
-       |--attachment1.pdf
-       |--attachment2.pdf
- ```
- The excel file `instruments.xlsx` must contain two sheets: instruments, attachments.
+The directory structure is as follows:
+```
+instruments
+ |--instruments.xlsx
+ |--attachments
+      |--attachment1.pdf
+      |--attachment2.pdf
+```
+The excel file `instruments.xlsx` must contain two sheets: instruments, attachments.

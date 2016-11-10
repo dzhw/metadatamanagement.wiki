@@ -113,7 +113,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
 | scaleLevel | Mandatory if dataType is numeric, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
 | name | Mandatory, Max Length SMALL, Unique within DataAcquisitionProject, Alphanumeric (english) + "_" and must not start with a number |
-| description | Max Length LARGE |
+| annotations | Max Length LARGE |
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | surveyIds | Mandatory, Min Size 1  |
@@ -254,6 +254,7 @@ The following checks are implemented.
 * variable.surveyIds: there must be a survey with that id
 * variable.sameVariablesInPanel: there must be a variable with that id
 * variable.questionId: there must be a question with that id
+* variable.relatedVariables: Check for variable ids 
 
 ### Question
 * question.instrumentId: there must be an instrument with that id

@@ -201,6 +201,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
 | title | Mandatory, Max Length MEDIUM |
+| fileName | Mandatory |
 
 ### Citation
 | Attribute |      Validation Rules      |

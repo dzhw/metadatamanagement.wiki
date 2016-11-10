@@ -253,7 +253,7 @@ The following checks are implemented.
 * variable.surveyIds: there must be a survey with that id
 * variable.sameVariablesInPanel: there must be a variable with that id
 * variable.questionId: there must be a question with that id
-* variable.relatedVariables: Check for variable ids (not yet implemented)
+* variable.relatedVariables: Check for variable ids 
 
 ### Question
 * question.instrumentId: there must be an instrument with that id

@@ -144,7 +144,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 No validation rules are applied apart from the fact that each attribute must be a number.
 
 ##### Histogram
-No validation rules are applied apart from the fact that each attribute must be a number.
+No validation rules are applied apart from the fact that each attribute must be a number (except mode).
 
 ##### Missing
 | Attribute |      Validation Rules      |
@@ -254,7 +254,7 @@ The following checks are implemented.
 * variable.surveyIds: there must be a survey with that id
 * variable.sameVariablesInPanel: there must be a variable with that id
 * variable.questionId: there must be a question with that id
-* variable.relatedVariables: Check for variable ids 
+* variable.relatedVariables: Check for variable ids
 
 ### Question
 * question.instrumentId: there must be an instrument with that id

@@ -69,7 +69,10 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 32     || 18.10.2016 - 31.10.2016 || Modelling more missing attributes || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| 74 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+32%22 58]
 |-
-|style="text-align:right"| 33     || 01.11.2016 - 14.11.2016 || Refining details views || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 71 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+33%22 ??]
+|style="text-align:right"| 33     || 01.11.2016 - 14.11.2016 || Refining details views || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 71 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+33%22 46]
+|-
+|style="text-align:right"| 34     || 15.11.2016 - 28.11.2016 || Fix the chaos || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+34%22 ??]
+
 |}
 
 = Sprint Retrospektiven =
@@ -400,9 +403,22 @@ Entfallen.
 
 == Sprint 32 ==
 [[images/retros/Retro 32/Retro32.jpg]]
-
 @Franky: Termin vereinbaren für Benutzerführungstreffen.
 
 @Karsten: Vorläufige Design-Vision festlegen.
 
 @Karsten: Ausarbeiten von Strukturierungsideen der PBI-Erfassung für nächstes Refinement.
+
+== Sprint 33 ==
+[[images/retros/Retro 33/IMG_2114.JPG]]
+@alle: Kleinere Issues machen!!!
+
+@alle: Auslagern in neue Issues, wenn Tätigkeiten notwendig werden, die nicht in die zugehörige Kategorie passen.
+
+@DevOps: Im nächsten Sprint Client Code konsolidieren und aufräumen.
+
+@DevOps: Während der Umsetzung neu entdeckte Aufwandsgräber mit allen diskutieren.
+
+@DevOps: Mehr Codekommentierung besonders im Client.
+
+@alle: Karsten bei Product-Backlog-Management unterstützen.

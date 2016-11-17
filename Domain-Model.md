@@ -193,6 +193,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | title | Mandatory, Max Length MEDIUM |
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
 | surveyId | Mandatory |
+| dataAcquisitionProjectId | Mandatory |
 
 ### InstrumentAttachmentMetadata
 | Attribute |      Validation Rules      |

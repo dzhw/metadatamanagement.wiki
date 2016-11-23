@@ -179,7 +179,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | surveyId | Mandatory |
 | topic | Max Length LARGE |
 
-### TechnicalRepresentation
+#### TechnicalRepresentation
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | type | Mandatory, Max Length SMALL |
@@ -195,7 +195,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | surveyId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 
-### InstrumentAttachmentMetadata
+#### InstrumentAttachmentMetadata
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | instrumentId | Mandatory |
@@ -238,7 +238,8 @@ No validation rules are applied apart from the fact that each attribute must be 
 | doi | Max Length MEDIUM |
 | sourceLink | valid url |
 | title | Mandatory, Max Length MEDIUM |
-
+| authors | Mandatory, Max Length LARGE |
+| year | Mandatory, 1960 < year <= current year |
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
@@ -260,9 +261,6 @@ The following checks are implemented.
 ### Question
 * question.instrumentId: there must be an instrument with that id
 * question.surveyId: there must be a survey with that id
-
-### Citation
-Coming soon
 
 ### Related Publications
 Coming soon

@@ -240,6 +240,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | title | Mandatory, Max Length MEDIUM |
 | authors | Mandatory, Max Length LARGE |
 | year | Mandatory, 1960 < year <= current year |
+| abstractSource | Max Length LARGE |
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.

@@ -71,7 +71,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 33     || 01.11.2016 - 14.11.2016 || Refining details views || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 71 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+33%22 46]
 |-
-|style="text-align:right"| 34     || 15.11.2016 - 28.11.2016 || Fix the chaos || Entwickler: 29, Domänenexperten: 4 ||style="text-align:right"| 65 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+34%22 ??]
+|style="text-align:right"| 34     || 15.11.2016 - 28.11.2016 || Fix the chaos || Entwickler: 29, Domänenexperten: 4 ||style="text-align:right"| 65 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+34%22 64]
+|-
+|style="text-align:right"| 35     || 29.11.2016 - 12.12.2016 || Fix the Domain Model || Entwickler: 29, Domänenexperten: 4 ||style="text-align:right"| 65 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+35%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -421,3 +423,19 @@ Entfallen.
 @DevOps: Mehr Codekommentierung besonders im Client.
 
 @alle: Karsten bei Product-Backlog-Management unterstützen.
+
+== Sprint 34 ==
+[[images/retros/Retro 34/IMG_2136.JPG]]
+@alle: Domänemodelländerungen detaillierter beschreiben
+
+@alle: Beim Planning Detaillierungsgrad überprüffentlichung
+
+@alle: Wenn nur "zwischenzeitlich", Chaos aushalten
+
+@Franky, René: Bei der Modellierung, Datengenerierung mitdenken
+
+@alle: Technisch neue Sachen, immer erst an einer Stelle einbauen.
+
+@alle: Issues für fehlende Validierungen schreiben.
+
+@Amine: Nicht für andere implementieren, sondern helfen.

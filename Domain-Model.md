@@ -249,9 +249,13 @@ Post-Validation performs checks which cannot be performed during the import of a
 
 The following checks are implemented.
 
+### Study
+* study.accessWays: Every accessWay must be used in a dataSet.subDataSets.accessWay
+
 ### DataSet
 * dataSet.surveyIds: there must be a survey with that id
 * dataSet.variableIds: there must be a variable with that id
+* dataset.subDataSets.accessWay: All accessWays of the SubDataSets have to be in the study.accessWays
 
 ### Variable
 * variable.surveyIds: there must be a survey with that id
@@ -262,6 +266,11 @@ The following checks are implemented.
 ### Question
 * question.instrumentId: there must be an instrument with that id
 * question.surveyId: there must be a survey with that id
+* question.successors: there must be a question with that id
+* Check for a depending question image
+
+### Instrument
+* instrument.surveyId: there must be a survey with that id
 
 ### Related Publications
 Coming soon

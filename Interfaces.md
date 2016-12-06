@@ -37,18 +37,21 @@ variables
 ```
 
 ## Question Import
-For a given DataAcquisitionProject all Questions can be imported. The following example file shows the format of the **directory** which is accepted as upload: [Question Import File](examples/import/questions.zip)
+For a given DataAcquisitionProject all Questions for all Instruments can be imported at once. The following example file shows the format of the **directory** which is accepted as upload: [Question Import File](examples/import/questions.zip)
 
 For each Question there can be one image showing the question in its Questionnaire.
 
 The directory structure is as follows:
 ```
 questions
- |--questionId1.json
- |--questionId2.json
- |--images
-      |--questionId1.png
-      |--questionId2.png
+|--ins1
+   |--1.json
+   |--images
+      |--1.png
+|--ins2
+   |--1.json
+   |--images
+      |--1.png
 ```
 
 ## Related Publication Import

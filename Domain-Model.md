@@ -181,17 +181,18 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### Question
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (instrumentId + "-" + number) The number can contain dots                         |
-| number | Mandatory, Max Length SMALL |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number) The number can contain dots                         |
+| number | Mandatory, Max Length SMALL, unique within instrument |
 | questionText | Mandatory, Max Length LARGE |
 | instruction | Max Length LARGE |
 | introduction | Max Length LARGE |
 | type | Mandatory,  de = "Single Choice" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
 | additionalQuestionText | Max Length X-LARGE |
 | imageType | Mandatory, must be "png"  |
-| instrumentId | Mandatory |
-| surveyId | Mandatory |
+| instrumentId | Mandatory, Pattern (dataAcquisitionProjectId + "-ins" + instrumentNumber) |
 | topic | Max Length LARGE |
+| instrumentNumber | Mandatory |
+| successors | Mandatory, size equal to successorNumbers.size, for each successor: Pattern (dataAcquisitionProjectId + "-" + "ins" + instrumentNumber + "-" + successorNumber |
 
 #### TechnicalRepresentation
 | Attribute |      Validation Rules      |
@@ -217,31 +218,6 @@ No validation rules are applied apart from the fact that each attribute must be 
 | type | Mandatory, valid values in german: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
 | title | Mandatory, Max Length MEDIUM |
 | fileName | Mandatory |
-
-### Citation
-| Attribute |      Validation Rules      |
-|------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, no whitespace |
-| author     | Max Length MEDIUM |
-| bookTitle     | Max Length LARGE |
-| chapter     | Max Length MEDIUM|
-| edition     | Max Length MEDIUM |
-| editor     | Max Length MEDIUM |
-| institution     | Max Length MEDIUM |
-| journal     | Max Length MEDIUM |
-| title     | Max Length LARGE |
-| series     | Max Length LARGE |
-| volume     | Max Length SMALL |
-| type     | Max Length MEDIUM |
-| pages     | Max Length SMALL |
-| publisher     | Max Length MEDIUM |
-| organization     | Max Length MEDIUM |
-| number     | Max Length SMALL|
-| school     | Max Length MEDIUM |
-| note     | Max Length LARGE |
-| howPublished     | Max Length MEDIUM |
-| citationString | Mandatory, Max Length MEDIUM |
-| sourceReference | Mandatory, Max Length LARGE |
 
 ### RelatedPublication
 | Attribute |      Validation Rules      |
@@ -278,7 +254,6 @@ The following checks are implemented.
 
 ### Question
 * question.instrumentId: there must be an instrument with that id
-* question.surveyId: there must be a survey with that id
 * question.successors: there must be a question with that id
 * Check for a depending question image
 

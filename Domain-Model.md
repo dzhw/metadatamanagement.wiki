@@ -92,10 +92,11 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### DataSet
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ds" + Number)                          |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-" + "ds" + dataSet.number) |
+| number | Mandatory, unique within dataAcquisitionProject |
 | description | Max Length LARGE |
-| variableIds | Mandatory, Min Size 1  |
-| surveyIds | Mandatory, Min Size 1  |
+| surveyIds | Mandatory, Min Size 1, for each surveyID: Pattern (DataAcquisitionProjectId + "-" + "sy" + surveyNumber |
+| surveyNumbers | Mandatory, Min Size 1  |
 | subDataSets | Mandatory, Min Size 1  |
 | type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
 
@@ -104,7 +105,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | name | Mandatory, Max Length SMALL |
 | description | Mandatory, Max Length MEDIUM |
-| accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf"|
+| accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", unique within dataSet |
 
 ### Variable
 | Attribute |      Validation Rules      |
@@ -266,7 +267,6 @@ The following checks are implemented.
 
 ### DataSet
 * dataSet.surveyIds: there must be a survey with that id
-* dataSet.variableIds: there must be a variable with that id
 * dataset.subDataSets.accessWay: All accessWays of the SubDataSets have to be in the study.accessWays
 
 ### Variable

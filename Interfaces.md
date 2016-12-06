@@ -4,7 +4,7 @@ This page describes all interfaces of our platform.
 Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
 
 ## Survey Import
-For a given DataAcquisitionProject all Surveys can be imported. 
+For a given DataAcquisitionProject all Surveys can be imported.
 
 The directory structure is as follows:
 ```
@@ -34,9 +34,14 @@ For a given DataAcquisitionProject all Variables can be imported. The following 
 The directory structure is as follows:
 ```
 variables
- |--variables.xlsx
- |--variables
-         |--variableId.json
+ |--ds1
+    |--variables.xlsx
+    |--variables
+       |--variableName.json
+ |--ds2
+    |--variables.xlsx
+    |--variables
+       |--variableName.json
 ```
 
 ## Question Import

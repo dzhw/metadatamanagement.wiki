@@ -112,12 +112,18 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + variable name)  |
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
 | scaleLevel | Mandatory if dataType is numeric, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
-| name | Mandatory, Max Length SMALL, Unique within DataAcquisitionProject, Alphanumeric (english) + "_" and must not start with a number |
+| name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
 | annotations | Max Length LARGE |
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
-| surveyIds | Mandatory, Min Size 1  |
+| surveyIds | Mandatory, Min Size 1, for each surveyID: Pattern (DataAcquisitionProjectId + "-" + "sy" + surveyNumber |
+| surveyNumbers | Mandatory, Min Size 1  |
 | relatedQuestionStrings | Max Length LARGE |
+| panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
+| indexInDataSet | Mandatory, unique within data set |
+| dataSetNumber | Mandatory |
+| dataSetId | Mandatory,  Pattern (dataAcquisitionProjectId + "-" + "ds" + dataSetNumber |
+| dataAcquisitionProjectId | Mandatory |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |
@@ -141,10 +147,16 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | totalValidRelativeFrequency | Mandatory |
 
 ##### Statistics
-No validation rules are applied apart from the fact that each attribute must be a number.
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| minimum | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
+| minimum | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
+| median | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
+| firstQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
+| thirdQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
 
 ##### Histogram
-No validation rules are applied apart from the fact that each attribute must be a number (except mode).
+No validation rules are applied apart from the fact that each attribute must be a number.
 
 ##### Missing
 | Attribute |      Validation Rules      |
@@ -162,7 +174,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | absoluteFrequency | Mandatory |
 | relativeFrequency | Mandatory |
 | validRelativeFrequency | Mandatory |
-| value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601) (More Information at [LocalDateTime Java Api](https://docs.oracle.com/javase/8/docs/api/java/time/LocalDateTime.html) ), if variable.dataType=date |
+| value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
 
 ### Question
 | Attribute |      Validation Rules      |
@@ -259,8 +271,8 @@ The following checks are implemented.
 
 ### Variable
 * variable.surveyIds: there must be a survey with that id
-* variable.sameVariablesInPanel: there must be a variable with that id
-* variable.questionId: there must be a question with that id
+* variable.questionIds: there must be a question with that id
+* variable.dataSetId: there must be a data set with that id
 * variable.relatedVariables: Check for variable ids
 
 ### Question

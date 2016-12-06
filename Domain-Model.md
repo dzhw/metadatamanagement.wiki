@@ -79,7 +79,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Survey
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + Number)                          |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + survey.number) |
+| number | Mandatory, unique within dataAcquisitionProject |                          |
 | title | Max Length MEDIUM |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
 | population | Mandatory, Max Length LARGE |

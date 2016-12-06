@@ -11,8 +11,8 @@ The directory structure is as follows:
 surveys
  |--surveys.xlsx
  |--images
-      |--{{SurveyId}}_responserate_de.svg
-      |--{{SurveyId}}_responserate_en.svg
+      |--{{SurveyNumber}}_responserate_de.svg
+      |--{{SurveyNumber}}_responserate_en.svg
 ```
 
 The following example file shows the format of the **directory** which is accepted as upload: [Survey Import File](examples/import/surveys.zip)

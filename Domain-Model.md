@@ -96,7 +96,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-" + "ds" + dataSet.number) |
 | number | Mandatory, unique within dataAcquisitionProject |
 | description | Max Length LARGE |
-| surveyIds | Mandatory, Min Size 1, for each surveyID: Pattern (DataAcquisitionProjectId + "-" + "sy" + surveyNumber |
+| surveyIds | Mandatory, Min Size 1, size equals surveyNumbers.size for each surveyID: Pattern (dataAcquisitionProjectId + "-" + "sy" + surveyNumber) |
 | surveyNumbers | Mandatory, Min Size 1  |
 | subDataSets | Mandatory, Min Size 1  |
 | type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
@@ -118,7 +118,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | annotations | Max Length LARGE |
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
-| surveyIds | Mandatory, Min Size 1, for each surveyID: Pattern (DataAcquisitionProjectId + "-" + "sy" + surveyNumber |
+| surveyIds | Mandatory, Min Size 1, size equals surveyNumbers.size, for each surveyID: Pattern (dataAcquisitionProjectId + "-" + "sy" + surveyNumber) |
 | surveyNumbers | Mandatory, Min Size 1  |
 | relatedQuestionStrings | Max Length LARGE |
 | panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
@@ -192,7 +192,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | instrumentId | Mandatory, Pattern (dataAcquisitionProjectId + "-ins" + instrumentNumber) |
 | topic | Max Length LARGE |
 | instrumentNumber | Mandatory |
-| successors | Mandatory, size equal to successorNumbers.size, for each successor: Pattern (dataAcquisitionProjectId + "-" + "ins" + instrumentNumber + "-" + successorNumber |
+| successors | Mandatory, size equal to successorNumbers.size, for each successor: Pattern (dataAcquisitionProjectId + "-" + "ins" + instrumentNumber + "-" + successorNumber) |
 
 #### TechnicalRepresentation
 | Attribute |      Validation Rules      |
@@ -204,16 +204,19 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### Instrument
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ins" + Number) |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ins" + number) |
+| number | Mandatory, unique within instrument |
 | title | Mandatory, Max Length MEDIUM |
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
-| surveyId | Mandatory |
+| surveyIds | Mandatory, Min size 1, size equals surveyNumbers.size, for each surveyId: Pattern (dataAcquisitionProjectId + "-" + "sy" + surveyNumber) |
+| surveyNumbers | Mandatory, Min size 1 |
 | dataAcquisitionProjectId | Mandatory |
 
 #### InstrumentAttachmentMetadata
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| instrumentId | Mandatory |
+| instrumentId | Mandatory, Pattern (DataAcquisitionProjectId + "-" + "ins" + instrumentNumber) |
+| instrumentNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
 | title | Mandatory, Max Length MEDIUM |
@@ -258,7 +261,7 @@ The following checks are implemented.
 * Check for a depending question image
 
 ### Instrument
-* instrument.surveyId: there must be a survey with that id
+* instrument.surveyIds: there must be a survey with that id
 
 ### Related Publications
 Coming soon

@@ -97,7 +97,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | number | Mandatory, unique within dataAcquisitionProject |
 | description | Max Length LARGE |
 | surveyNumbers | Mandatory, Min Size 1  |
-| subDataSets | Mandatory, Min Size 1  |
+| subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
 | type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
 
 #### SubDataSet
@@ -105,7 +105,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | name | Mandatory, Max Length SMALL |
 | description | Mandatory, Max Length MEDIUM |
-| accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", unique within dataSet |
+| accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf" |
 
 ### Variable
 | Attribute |      Validation Rules      |

@@ -75,7 +75,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 35     || 29.11.2016 - 12.12.2016 || Fix the Domain Model || Entwickler: 26, Domänenexperten: 3 ||style="text-align:right"| 65 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+35%22 53]
 |-
-|style="text-align:right"| 36     || 13.12.2016 - 09.01.2017 || X-Mas Sprint || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 125 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+36%22 ??]
+|style="text-align:right"| 36     || 13.12.2016 - 09.01.2017 || X-Mas Sprint || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 125 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+36%22 56]
+|-
+|style="text-align:right"| 37     || 10.01.2017 - 23.01.2017 || ?? || Entwickler: 25, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+37%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -461,3 +463,6 @@ Entfallen.
 @Karsten: Plan bis Mai allen erläutern, Plan darüber hinaus auch.
 
 @Karsten: Mehr Anforderungsmanagement betreiben.
+
+== Sprint 36 ==
+[[images/retros/Retro 36/2017-01-09_14-25-18_242.jpeg]]

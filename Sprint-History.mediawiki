@@ -77,7 +77,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 36     || 13.12.2016 - 09.01.2017 || X-Mas Sprint || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 125 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+36%22 56]
 |-
-|style="text-align:right"| 37     || 10.01.2017 - 23.01.2017 || ?? || Entwickler: 25, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+37%22 ??]
+|style="text-align:right"| 37     || 10.01.2017 - 23.01.2017 || Finally finalize the Domain Model || Entwickler: 25, Domänenexperten: 5 ||style="text-align:right"| 124 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+37%22 ??]
 |}
 
 = Sprint Retrospektiven =

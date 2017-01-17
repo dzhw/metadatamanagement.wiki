@@ -128,7 +128,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | instrumentNumber | Mandatory |
 | questionNumber | Mandatory, Max Length SMALL |
-| relatedQuestionString | Max Length LARGE |
+| relatedQuestionStrings | Max Length LARGE |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |

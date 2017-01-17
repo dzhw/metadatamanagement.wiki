@@ -118,7 +118,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | surveyNumbers | Mandatory, Min Size 1  |
-| relatedQuestionStrings | Max Length LARGE |
 | panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
 | indexInDataSet | Mandatory, unique within data set |
 | dataSetNumber | Mandatory |
@@ -129,6 +128,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | instrumentNumber | Mandatory |
 | questionNumber | Mandatory, Max Length SMALL |
+| relatedQuestionString | Max Length LARGE |
 
 #### FilterDetails
 | Attribute |      Validation Rules      |

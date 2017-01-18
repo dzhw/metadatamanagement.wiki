@@ -121,6 +121,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
 | indexInDataSet | Mandatory, unique within data set |
 | dataSetNumber | Mandatory |
+| dataSetId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 
 #### RelatedQuestion

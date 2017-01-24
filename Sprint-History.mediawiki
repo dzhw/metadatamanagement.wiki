@@ -77,7 +77,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 36     || 13.12.2016 - 09.01.2017 || X-Mas Sprint || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 125 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+36%22 56]
 |-
-|style="text-align:right"| 37     || 10.01.2017 - 23.01.2017 || Finally finalize the Domain Model || Entwickler: 25, Domänenexperten: 5 ||style="text-align:right"| 124 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+37%22 ??]
+|style="text-align:right"| 37     || 10.01.2017 - 23.01.2017 || Finally finalize the Domain Model || Entwickler: 25, Domänenexperten: 5 ||style="text-align:right"| 124 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+37%22 40]
+|-
+|style="text-align:right"| 38     || 24.01.2017 - 06.02.2017 || Reanimate the data set report || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 138 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+38%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -466,3 +468,17 @@ Entfallen.
 
 == Sprint 36 ==
 [[images/retros/Retro 36/2017-01-09_14-25-18_242.jpeg]]
+
+== Sprint 37 ==
+[[images/retros/Retro 37/2017-01-23_14-28-46_003.jpeg]]
+@Karsten: Mehr Zeit für Projekt und Issues nehmen
+
+@Karsten: Termin mit René für 2-3 Monatsplanung machen
+
+@Karsten: Datensatzreports bis Mai nicht vergessen
+
+@René: Bis Donnerstag aushalten, dass Barrierefreiheit unklar ist
+
+@René: Issue schreiben für automatische Prüfung auf fehlende I18nStrings
+
+@alle: Über eigene Ansprüche klar werden und melden

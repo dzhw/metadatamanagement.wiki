@@ -229,7 +229,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, no whitespace |
 | sourceReference | Mandatory, Max Length LARGE |
-| abstract | Max Length X-LARGE |
+| publicationAbstract | Max Length X-LARGE |
 | doi | Max Length MEDIUM |
 | sourceLink | valid url |
 | title | Mandatory, Max Length MEDIUM |

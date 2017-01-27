@@ -99,7 +99,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | surveyNumbers | Mandatory, Min Size 1  |
 | subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
 | type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
-| format | de = "Breit", "Lang", en = "Wide", "Long"|
+| format | de = "breit", "lang", en = "wide", "long"|
 
 #### SubDataSet
 | Attribute |      Validation Rules      |

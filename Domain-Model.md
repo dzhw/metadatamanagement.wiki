@@ -113,7 +113,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name)  |
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
-| scaleLevel | Mandatory if dataType is numeric, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
+| scaleLevel | Mandatory if dataType is numeric or date, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous" |
 | name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
 | annotations | Max Length LARGE |
 | label | Max Length Medium, either de or en must be present |

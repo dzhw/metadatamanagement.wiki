@@ -17,7 +17,6 @@ Our development environment which contains the latest features is currently acce
 
 ## User Docs
 * [[Product Vision]]
-* [[Glossary]]
 * [[Interfaces]]
  * [[ID-Generation]]
  * [[Report Generation]]

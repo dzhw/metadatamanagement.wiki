@@ -10,7 +10,6 @@
 
 **User Docs**
 * [[Product Vision]]
-* [[Glossary]]
 * [[Interfaces]]
  * [[ID-Generation]]
  * [[Report Generation]]

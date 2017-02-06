@@ -482,3 +482,11 @@ Entfallen.
 @René: Issue schreiben für automatische Prüfung auf fehlende I18nStrings
 
 @alle: Über eigene Ansprüche klar werden und melden
+
+== Sprint 38 ==
+[[images/retros/Retro 38/IMG_20170206_135931.jpg]]
+@alle: Im Refinement / Planing Issue spezifizieren, wenn es unklar ist
+
+@alle Auftragsvergabe feststellen bis zum nächsten Refinement
+
+@alle Sorgfältiger reviewen, testen, entwickeln; Unstimmigkeiten sofort melden.

@@ -11,6 +11,7 @@ Our development environment which contains the latest features is currently acce
 * [[Design Vision]]
 * [[System Architecture]]
 * [[Sprint History]]
+* [[Refinement]]
 * [[Definition of Done]]
 * [[CI Pipeline]]
 * [[Atom Packages]]

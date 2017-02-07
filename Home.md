@@ -3,7 +3,7 @@ Welcome to the Wiki of the MetadataManagement platform of our Research Data Cent
 
 This Wiki contains documentation for developers of the MetadataManagement platform as well as for users of the MetadataManagement platform.
 
-Our development environment which contains the latest features is currently accessible here: https://metadatamanagement.cfapps.io
+Our development environment which contains the latest features is currently accessible here: https://metadatamanagement-dev.cfapps.io
 
 ## Developer Docs
 * [[Domain Model]]

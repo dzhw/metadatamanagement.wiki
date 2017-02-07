@@ -6,8 +6,11 @@
 * [[Design Vision]]
 * [[System Architecture]]
 * [[Sprint History]]
+* [[Refinement]]
 * [[Definition of Done]]
 * [[CI Pipeline]]
+* [[Atom Packages]]
+* [[Tex Template]]
 
 **User Docs**
 * [[Product Vision]]

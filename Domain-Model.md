@@ -21,13 +21,11 @@
 	- [TechnicalRepresentation](#technicalrepresentation)
 	- [Instrument](#instrument)
 	- [InstrumentAttachmentMetadata](#instrumentattachmentmetadata)
-	- [Citation](#citation)
 	- [RelatedPublication](#relatedpublication)
 - [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
 	- [DataSet](#dataset)
 	- [Variable](#variable)
 	- [Question](#question)
-	- [Citation](#citation)
 	- [Related Publications](#related-publications)
 
 <!-- /TOC -->

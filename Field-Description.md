@@ -145,7 +145,10 @@
 | thirdQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
 
 ##### Histogram
-No validation rules are applied apart from the fact that each attribute must be a number.
+| Field |      Description      |
+|--------------|:--------------------------|
+| numberOfBins |   |
+| start        |   |
 
 ##### Missing
 | Field |      Description      |

@@ -32,12 +32,12 @@
 ### DataAcquisitionProject
 | Field |      Description      |
 |------------|:---------------------------|
-| id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
+| id         |  |
 
 ### Study
 | Field |      Description      |
 |------------|:---------------------------|
-| id | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
+| id | |
 | dataAcquisitionProjectId | Mandatory, equal to id |
 | title | Mandatory, Max Length LARGE |
 | description | Mandatory, Max Length LARGE|

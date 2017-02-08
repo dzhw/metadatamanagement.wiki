@@ -32,7 +32,7 @@
 ### DataAcquisitionProject
 | Field |      Description      |
 |------------|:---------------------------|
-| id         |  |
+| id         |  IDs der Study werden händisch vergeben und aus dieser [Tabelle](https://github.com/dzhw/metadatamanagement-io/wiki/unterlagen/study_ids.xlsx) entnommen|
 
 ### Study
 | Field |      Description      |

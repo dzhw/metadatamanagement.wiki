@@ -149,78 +149,79 @@
 ##### Histogram
 | Field |      Description      |
 |--------------|:--------------------------|
-| numberOfBins |   |
-| start        |   |
+| numberOfBins |  ?? |
+| start        |  ?? |
 
 ##### Missing
 | Field |      Description      |
 |------------|:--------------------------|
-| code | Mandatory, Unique within one variable |
-| label | Max Length MEDIUM |
-| absoluteFrequency | Mandatory |
-| relativeFrequency | Mandatory |
-| validRelativeFrequency | Mandatory |
+| code | ?? |
+| label | ?? |
+| absoluteFrequency |?? |
+| relativeFrequency | ?? |
+| validRelativeFrequency | ?? |
 
 ##### ValidResponse
 | Field |      Description      |
 |------------|:--------------------------|
-| label | Max Length LARGE |
-| absoluteFrequency | Mandatory |
-| relativeFrequency | Mandatory |
-| validRelativeFrequency | Mandatory |
-| value | Mandatory, Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
+| label | ?? |
+| absoluteFrequency | ?? |
+| relativeFrequency | ?? |
+| validRelativeFrequency | ?? |
+| value | ??|
 
 ### Question
 | Field |      Description      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number) The number can contain dots                         |
-| number | Mandatory, Max Length SMALL, unique within instrument |
-| questionText | Mandatory, Max Length LARGE |
-| instruction | Max Length LARGE |
-| introduction | Max Length LARGE |
-| type | Mandatory,  de = "Single Choice" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
-| additionalQuestionText | Max Length X-LARGE |
-| imageType | Mandatory, must be "png"  |
-| topic | Max Length LARGE |
-| instrumentNumber | Mandatory |
+| id         | DAP-id + "-" + Instrument-id + "-" + Nummer der Frage  |
+| number | Nummer der Frage |
+| questionText | "Übergreifender" Fragetext, bei Itembatterien oder komplexen Fragen der einleitende Fragetext. Bei "einfachen" Fragetypen der komplette Fragetext. |
+| instruction | Anweisungstext einer Frage |
+| introduction | Einleitungstext einer Frage |
+| type | DE: "Einfachnennung", "Offen", "Mehrfachnennung", "Itembatterie" oder "Matrix"; EN: "Single Choice", "Open", "Multiple Choice", "Item Set" oder "Grid" |
+| additionalQuestionText | 	Enthält alle Frage- und Antwortelemente, welche eine Frage umfasst. |
+| imageType | "png"  |
+| topic | Enthält den Themenblock in dem die Frage im Instrument eingeordnet ist (idealerweise direkt aus Instrument entnehmbar). |
+| instrumentNumber | Nummer, des zu der Frage zugehörigen Instrumentes |
+| successorNumbers | Nummern der nachfolgenden Fragen
 
 #### TechnicalRepresentation
 | Field |      Description      |
 |------------|:--------------------------|
-| type | Mandatory, Max Length SMALL |
-| language | Mandatory, Max Length SMALL |
-| source |  Mandatory, Max Length X-LARGE |
+| type | Herkunft des Codeschnipsels (z.B. "ZOFAR-Question Markup Language") |
+| language | technische Sprache des Codeschnipsels (z.B. XML) |
+| source |  Codeschnipsel um Frage technisch abbilden zu können (z.B. QML-Schnipsel). |
 
 ### Instrument
 | Field |      Description      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ins" + number) |
-| number | Mandatory, unique within dataAcquisitionProject |
-| title | Mandatory, Max Length MEDIUM |
-| description | Mandatory, Max Length MEDIUM |
-| type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
-| surveyNumbers | Mandatory, Min size 1 |
-| dataAcquisitionProjectId | Mandatory |
+| id         | DAP-id + "-" + "ins" + "Durchnummerierung" |
+| number | "Durchnummerierung" |
+| title | Titel des Instrumentes |
+| description | Beschreibung des Instrumentes  |
+| type | PAPI, CAPI, CATI oder CAWI |
+| surveyNumbers | Nummern, der zu den Instrumenten gehörenden Surveys |
+| dataAcquisitionProjectId | IDs der Study werden händisch vergeben und aus dieser [Tabelle](https://github.com/dzhw/metadatamanagement-io/wiki/unterlagen/study_ids.xlsx) entnommen|
 
 #### InstrumentAttachmentMetadata
 | Field |      Description      |
 |------------|:--------------------------|
-| instrumentId | Mandatory |
-| instrumentNumber | Mandatory |
-| dataAcquisitionProjectId | Mandatory |
-| type | Mandatory, valid values in german: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
-| title | Mandatory, Max Length MEDIUM |
-| fileName | Mandatory |
+| instrumentId | DAP-id + "-" + "ins" + "Durchnummerierung" |
+| instrumentNumber | "Durchnummerierung" |
+| dataAcquisitionProjectId | IDs der Study werden händisch vergeben und aus dieser [Tabelle](https://github.com/dzhw/metadatamanagement-io/wiki/unterlagen/study_ids.xlsx) entnommen |
+| type | DE: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige; EN: Questionnaire, Question Flow, Variable Questionnaire, Other |
+| title | ?? |
+| fileName | Name der Datei |
 
 ### RelatedPublication
 | Field |      Description      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, no whitespace |
-| sourceReference | Mandatory, Max Length LARGE |
-| publicationAbstract | Max Length X-LARGE |
-| doi | Max Length MEDIUM |
-| sourceLink | valid url |
-| title | Mandatory, Max Length MEDIUM |
-| authors | Mandatory, Max Length LARGE |
-| year | Mandatory, 1960 < year <= current year |
-| abstractSource | Max Length LARGE |
+| id         | Von Citavi erzeugter Bibtexkey |
+| sourceReference | Quellenangabe der Artikels |
+| publicationAbstract | Abstract wenn vorhanden |
+| doi | "Digital Object Identifier" des Artikels|
+| sourceLink | Link zu Quelle der Artikels, falls keine DOI vorhanden |
+| title | Titel des Artikels|
+| authors | Autor des Artikels |
+| year |Erscheinungsjahr |
+| abstractSource | ?? |

@@ -37,7 +37,7 @@
 ### Study
 | Field |      Description      |
 |------------|:---------------------------|
-| id | Ist die gleiche wie die des DataAcquesitionProject |
+| id | Ist die gleiche wie die des DataAcquesitionProject (DAP) |
 | dataAcquisitionProjectId | Ist die gleiche wie die der ID |
 | title | Titel der Studie |
 | description | Beschreibung der Studie|
@@ -53,35 +53,35 @@
 #### Release
 | Field |      Description      |
 |------------|:--------------------------|
-| version    | Mandatory, Max Length SMALL, Numeric + "." |
-| doi | Max Length MEDIUM |
-| date | Mandatory |
-| notes | Max Length LARGE |
+| version    | Hauptversionsnummer. Nebenversionsnummer. Revisionsnummer |
+| doi | 	Die aktuelle DOI dieser Studie |
+| date |Veröffentlichungsdatum in folgendem Format jjjj-mm-tt(z.B. 2011-12-23)|
+| notes | 	Notizen was sich verändert hat seit der letzten Version |
 
 ### Survey
 | Field |      Description      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + survey.number) |
-| number | Mandatory, unique within dataAcquisitionProject |                          |
-| title | Max Length MEDIUM |
-| fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
-| population | Mandatory, Max Length LARGE |
-| sample | Mandatory, Max Length LARGE |
-| surveyMethod | Mandatory, Max Length MEDIUM |
-| grossSampleSize| Mandatory |
-| sampleSize| Mandatory |
-| responseRate| Mandatory |
+| id         | DAP-id + "-" + "sy" + "Durchnummerierung" |
+| number | "Durchnummerierung" |                          |
+| title | Titel der Erhebung |
+| fieldPeriod | Start- und Endzeitpunkt der Erhebung in folgendem Format jjjj-mm-tt (z.B. 2011-12-23)|
+| population | Kurzbeschreibung der Grundgesamtheit |
+| sample | Kurzbeschreibung der Stichprobe |
+| surveyMethod | ?? |
+| grossSampleSize|Bruttostichprobengröße (ganzzahlig) |
+| sampleSize| Nettostichprobengröße (ganzzahlig)|
+| responseRate| ?? |
 
 ### DataSet
 | Field |      Description      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-" + "ds" + dataSet.number) |
-| number | Mandatory, unique within dataAcquisitionProject |
-| description | Max Length LARGE |
-| surveyNumbers | Mandatory, Min Size 1  |
+| id         | DAP-id + "-" + "ds" + "Durchnummerierung" |
+| number | "Durchnummerierung" |
+| description | Kurzebeschreibung des Datensatzes |
+| surveyNumbers | Nummern der zum Datensatz gehörenden Erhebungen  |
 | subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
-| type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
-| format | de = "breit", "lang", en = "wide", "long"|
+| type | DE: "Personendatensatz", "Episodendatensatz"; EN: "Personal Record", "Episode Record"|
+| format | DE: "breit", "lang"; EN: "wide", "long"|
 
 #### SubDataSet
 | Field |      Description      |

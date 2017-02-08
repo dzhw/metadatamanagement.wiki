@@ -37,18 +37,18 @@
 ### Study
 | Field |      Description      |
 |------------|:---------------------------|
-| id | |
-| dataAcquisitionProjectId | Mandatory, equal to id |
-| title | Mandatory, Max Length LARGE |
-| description | Mandatory, Max Length LARGE|
-| institution| Mandatory, Max Length MEDIUM|
-| surveySeries | Max Length MEDIUM |
-| sponsor| Max Length MEDIUM |
-| citationHint | Max Length LARGE |
-| authors | Max Length MEDIUM |
-| accessWays| Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
-| dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In preparation", "Not available" |
-| surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
+| id | Ist die gleiche wie die des DataAcquesitionProject |
+| dataAcquisitionProjectId | Ist die gleiche wie die der ID |
+| title | Titel der Studie |
+| description | Beschreibung der Studie|
+| institution| Wer hat die Studie durchgeführt?|
+| surveySeries | Zu welcher Erhebungsreihe gehört die Studie? |
+| sponsor| Wer hat die Studie finanziert? |
+| citationHint | Wie soll die Studie zitiert werden? |
+| authors | Wer sind die Autoren? |
+| accessWays| "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
+| dataAvailability | DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" ; EN: "Available", "In preparation", "Not available" |
+| surveyDesign | DE: "Querschnitt", "Panel" ; EN: "Cross-Section", "Panel" |
 
 #### Release
 | Field |      Description      |

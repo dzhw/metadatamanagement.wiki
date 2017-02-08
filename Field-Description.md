@@ -95,56 +95,56 @@
 ### Variable
 | Field |      Description      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name)  |
-| dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
-| scaleLevel | Mandatory if dataType is numeric or date, de = "nominal" or "ordinal" or "kontinuierlich", en = "nominal" or "ordinal" or "continous", must "ordinal" on a date data type |
-| name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
-| annotations | Max Length LARGE |
-| label | Max Length Medium, either de or en must be present |
-| accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
-| surveyNumbers | Mandatory, Min Size 1  |
-| panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
-| indexInDataSet | Mandatory, unique within data set |
-| dataSetNumber | Mandatory |
-| dataSetId | Mandatory |
-| dataAcquisitionProjectId | Mandatory |
+| id         | DAP-id + "-" + Name der Variable  |
+| dataType | DE: "string", "datum" oder"numerisch"; EN: "string", "date" oder "numeric" |
+| scaleLevel | wenn dataType numerisch oder string, DE: "nominal", "ordinal" oder "kontinuierlich", EN: "nominal", "ordinal" oder "continous"; "ordinal" wenn dataType datum ??? |
+| name | Name der Variable |
+| annotations | Anmerkungen zur Variablen |
+| label | Variablenlabel |
+| accessWays | "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
+| surveyNumbers | Nummern der zugehörigen Surveys |
+| panelIdentifier | ??|
+| indexInDataSet | ?? |
+| dataSetNumber | Nummern der zugehörigen Datensätze |
+| dataSetId | IDs der zugehörigen Datensätze |
+| dataAcquisitionProjectId | IDs der Study werden händisch vergeben und aus dieser [Tabelle](https://github.com/dzhw/metadatamanagement-io/wiki/unterlagen/study_ids.xlsx) entnommen |
 
 #### RelatedQuestion
 | Field |      Description      |
 |------------|:--------------------------|
-| instrumentNumber | Mandatory |
-| questionNumber | Mandatory, Max Length SMALL |
-| relatedQuestionStrings | Max Length LARGE |
+| instrumentNumber | Instrument Nummer, der zu der Variable gehörenden Frage.|
+| questionNumber | Nummer, der zu der Variable gehörenden Frage.  |
+| relatedQuestionStrings | Text der den Frageinhalt der Variable darstellt. Also Fragetext der dazugehörigen Frage plus evtl. weitere Ausführungen wie beispielsweise der Itemtext (bei Itembatterien) oder die Antworttext (bei Mehrfachnennungen). |
 
 #### FilterDetails
 | Field |      Description      |
 |------------|:--------------------------|
-| expression | Mandatory, Max Length MEDIUM |
-| description | Max Length LARGE |
-| expressionLanguage | Mandatory, either "Stata" or "SpEL" |
+| expression | Regel die in der angegeben "Sprache" (.expressionLanguage) beschreibt welche Teilpopulation zu dieser Variable hingefiltert wurde. Hierbei werden auch verschachtelte Filterführung beachtet, zumindest wenn es eine PAPI-befragung war. |
+| description | Verbalisierte Beschreibung des Variablenfilters |
+| expressionLanguage | "Stata" oder "SpEL" |
 
 #### GenerationDetails
 | Field |      Description      |
 |------------|:--------------------------|
-| description | Max Length X-LARGE |
-| rule | Mandatory, if there is a ruleExpressionLanguage, max Length LARGE, either rule or description(.de or .en) must be set or all can be set |
-| ruleExpressionLanguage | Mandatory, if there is a rule, either "Stata" or "R" |
+| description | Beschreibung wie die Variable erzeugt wurde, wenn sie nicht direkt aus dem Fragebogen abgelesen werde kann. Ausführlichere Details wie diese Beschreibung auszusehen hat, bitte hier nachschauen ??? |
+| rule | Regel die in der angegeben "Sprache" (.ruleExpressionLanguage) beschreibt wie die Variable erzeugt wurde.t |
+| ruleExpressionLanguage | "Stata" oder "R" |
 
 #### Distribution
 | Field |      Description      |
 |------------|:--------------------------|
-| totalAbsoluteFrequency | Mandatory |
-| totalValidAbsoluteFrequency | Mandatory |
-| totalValidRelativeFrequency | Mandatory |
+| totalAbsoluteFrequency | ?? |
+| totalValidAbsoluteFrequency | ?? |
+| totalValidRelativeFrequency | ?? |
 
 ##### Statistics
 | Field |      Description      |
 |------------|:--------------------------|
-| minimum | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
-| minimum | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
-| median | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
-| firstQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
-| thirdQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
+| minimum | ?? |
+| maximum | ?? |
+| median | ?? |
+| firstQuartile | ?? |
+| thirdQuartile | ?? |
 
 ##### Histogram
 | Field |      Description      |

@@ -13,14 +13,14 @@ This page contains definitions for the vocabulary used within our system.
 
 <!-- /TOC -->
 ## Atomic Question
-|field        |description             |
-
-* **type:** defines if the question is open or SingleChoice
-* **name:** number of the question in the questionnaire
-* **sectionHeader:** name of the topic/section in the questionnaire. Expressed in German and English.
-* **question text:**
-* **instruction:**
-* **introduction:**
+|field               |description             |
+|--------------------|------------------------|
+| **type**           |defines if the question is open or SingleChoice |
+| **name**           | number of the question in the questionnaire |
+| **sectionHeader**  | name of the topic/section in the questionnaire. Expressed in German and English. |
+| **question text**  |  |
+| **instruction**    |  |
+| **introduction**   |  |
 
 ## Bibliographical Reference
 

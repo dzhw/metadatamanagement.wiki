@@ -79,16 +79,18 @@
 | number | "Durchnummerierung" |
 | description | Kurzebeschreibung des Datensatzes |
 | surveyNumbers | Nummern der zum Datensatz gehörenden Erhebungen  |
-| subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
-| type | DE: "Personendatensatz", "Episodendatensatz"; EN: "Personal Record", "Episode Record"|
-| format | DE: "breit", "lang"; EN: "wide", "long"|
 
 #### SubDataSet
 | Field |      Description      |
 |------------|:--------------------------|
-| name | Mandatory, Max Length SMALL |
-| description | Mandatory, Max Length MEDIUM |
-| accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf" |
+| name | Dateiname des "physikalischen" Datensatzes ohne Dateikürzel |
+| description | Label des Datensatzes |
+| type | DE: "Personendatensatz", "Episodendatensatz"; EN: "Personal Record", "Episode Record"|
+| format | DE: "breit", "lang"; EN: "wide", "long"|
+| accessWay | "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf" |
+| numberOfObservations| ?? |
+| numberOfAnalyzedVariables| ?? |
+| dataSetNumber| Nummer des zugehöreigen Datensatzes |
 
 ### Variable
 | Field |      Description      |

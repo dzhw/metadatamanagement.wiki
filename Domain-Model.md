@@ -21,13 +21,11 @@
 	- [TechnicalRepresentation](#technicalrepresentation)
 	- [Instrument](#instrument)
 	- [InstrumentAttachmentMetadata](#instrumentattachmentmetadata)
-	- [Citation](#citation)
 	- [RelatedPublication](#relatedpublication)
 - [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
 	- [DataSet](#dataset)
 	- [Variable](#variable)
 	- [Question](#question)
-	- [Citation](#citation)
 	- [Related Publications](#related-publications)
 
 <!-- /TOC -->
@@ -89,6 +87,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | grossSampleSize| Mandatory |
 | sampleSize| Mandatory |
 | responseRate| Mandatory |
+| dataAcquisitionProjectId | Mandatory |
+| studyId | Mandatory |
 
 ### DataSet
 | Attribute |      Validation Rules      |
@@ -100,6 +100,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
 | type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
 | format | de = "breit", "lang", en = "wide", "long"|
+| dataAcquisitionProjectId | Mandatory |
+| studyId | Mandatory |
 
 #### SubDataSet
 | Attribute |      Validation Rules      |
@@ -119,11 +121,12 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | surveyNumbers | Mandatory, Min Size 1  |
-| panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
+| panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
 | indexInDataSet | Mandatory, unique within data set |
 | dataSetNumber | Mandatory |
 | dataSetId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
+| studyId | Mandatory |
 
 #### RelatedQuestion
 | Attribute |      Validation Rules      |
@@ -196,6 +199,8 @@ No validation rules are applied apart from the fact that each attribute must be 
 | imageType | Mandatory, must be "png"  |
 | topic | Max Length LARGE |
 | instrumentNumber | Mandatory |
+| dataAcquisitionProjectId | Mandatory |
+| studyId | Mandatory |
 
 #### TechnicalRepresentation
 | Attribute |      Validation Rules      |
@@ -214,6 +219,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
 | surveyNumbers | Mandatory, Min size 1 |
 | dataAcquisitionProjectId | Mandatory |
+| studyId | Mandatory |
 
 #### InstrumentAttachmentMetadata
 | Attribute |      Validation Rules      |

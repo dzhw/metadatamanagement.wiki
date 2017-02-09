@@ -1,4 +1,3 @@
-# Search
 This document describes which fields are indexed for our full text search. This means that the strings the user types into our search box are matched against the content of these fields.
 
 For each domain object all fields are indexed. In addition to the domain object itself the fields of related domain objects are indexed as sub documents.

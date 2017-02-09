@@ -4,7 +4,7 @@ This document describes which fields are indexed for our full text search. This 
 For each domain object all fields are indexed. In addition to the domain object itself the fields of related domain objects are indexed as sub documents.
 
 The following list describes all fields of the sub documents. The complete search documents follow after this list:
-1. Study Sub Document:
+- Study Sub Document:
   - id
   - title
   - institution
@@ -12,33 +12,33 @@ The following list describes all fields of the sub documents. The complete searc
   - sponsor
   - authors
   - description
-2. Data Set Sub Document:
+- Data Set Sub Document:
   - id
   - number
   - format
   - description
-3. Variable Sub Document:
+- Variable Sub Document:
   - id
   - name
   - label
   - annotations
-4. Instrument Sub Document:
+- Instrument Sub Document:
   - id
   - title
   - number
   - description
-5. Question Sub Document:
+- Question Sub Document:
   - id
   - number
   - questionText
   - topic
-6. Survey Sub Document:
+- Survey Sub Document:
   - id
   - title
   - population
   - number
   - surveyMethod
-7. Related Publication Sub Document:
+- Related Publication Sub Document:
   - id
   - doi
   - title

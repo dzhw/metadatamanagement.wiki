@@ -3,6 +3,7 @@
 **Developer Docs**
 * [[Domain Model]]
  * [[Field Description]]
+* [[Search]]
 * [[Design Vision]]
 * [[System Architecture]]
 * [[Sprint History]]

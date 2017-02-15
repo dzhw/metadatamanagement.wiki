@@ -1,7 +1,7 @@
 # ID-Generation
 ## Logic
 * DataAcquesitionProject (DAP-id) -> ???
-* Study -> "stu-" + DAP-id + survey.number + "!"
+* Study -> "stu-" + DAP-id + "!"
 * Survey -> "sur-" + DAP-id + "-" + "sy" + survey.number + "!"
 * DataSet -> "dat-" + DAP-id + "-" + "ds" + dataSet.number + "!"
 * Variable -> "var-" + DAP-id + "-" + variable.name + "!"

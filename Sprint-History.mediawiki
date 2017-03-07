@@ -85,7 +85,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 40     || 21.02.2017 - 06.03.2017 || Finishing Sprint 39 without Daniel :-( || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 125 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+40%22 79]
 |-
-|style="text-align:right"| 41     || 07.03.2017 - 20.03.2017 || ?? || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+41%22 ??]
+|style="text-align:right"| 41     || 07.03.2017 - 20.03.2017 || I18n, Releasemanagement,... || Entwickler: 39, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+41%22 111]
 |}
 
 = Sprint Retrospektiven =

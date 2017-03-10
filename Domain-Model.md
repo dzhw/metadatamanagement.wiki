@@ -7,6 +7,7 @@
 	- [Study](#study)
 		- [Release](#release)
 	- [Survey](#survey)
+	- [SurveyAttachmentMetadata](#SurveyAttachmentMetadata)
 	- [DataSet](#dataset)
 		- [SubDataSet](#subdataset)
 	- [Variable](#variable)
@@ -90,6 +91,17 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
 
+#### SurveyAttachmentMetadata
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| surveyId | Mandatory |
+| surveyNumber | Mandatory |
+| dataAcquisitionProjectId | Mandatory |
+| title | Mandatory, Max Length MEDIUM |
+| description | Mandatory, Max Length MEDIUM |
+| language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
+| fileName | Mandatory |
+
 ### DataSet
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
@@ -115,7 +127,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name)  |
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
-| scaleLevel | Mandatory, de = "nominal", "ordinal", "intervall" oder "verhältnis", en = "nominal", "ordinal", "interval" or "ratio" | 
+| scaleLevel | Mandatory, de = "nominal", "ordinal", "intervall" oder "verhältnis", en = "nominal", "ordinal", "interval" or "ratio" |
 | name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
 | annotations | Max Length LARGE |
 | label | Max Length Medium, either de or en must be present |

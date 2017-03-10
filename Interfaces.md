@@ -13,6 +13,9 @@ surveys
  |--images
       |--{{SurveyNumber}}_responserate_de.svg
       |--{{SurveyNumber}}_responserate_en.svg
+ |--attachments
+      |--attachment1.pdf
+      |--attachment2.pdf
 ```
 
 The following example file shows the format of the **directory** which is accepted as upload: [Survey Import File](examples/import/surveys.zip)

@@ -7,7 +7,7 @@
 	- [Study](#study)
 		- [Release](#release)
 	- [Survey](#survey)
-	- [SurveyAttachmentMetadata](#SurveyAttachmentMetadata)
+	- [SurveyAttachmentMetadata](#surveyAttachmentMetadata)
 	- [DataSet](#dataset)
 		- [SubDataSet](#subdataset)
 	- [Variable](#variable)

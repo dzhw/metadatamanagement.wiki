@@ -12,6 +12,10 @@ It is necessary that some required fields for an registration or update are give
 * Veröffentlichungsdatum
 * Verfügbarkeit (kontrolliert)
 
+[Minimum Registration Example (just required field)](examples/dara/registration_minimum.xml)
+
+[Registration Example](examples/dara/registration.xml)
+
 Take a look for more information here (Kurzbeschreibungen (pdf)): https://www.da-ra.de/de/technische-informationen/doi-registrierung/
 
 You can find the dara.xsd schema here: https://www.da-ra.de/de/technische-informationen/doi-registrierung/

@@ -4,13 +4,14 @@
 - [Overview](#overview)
 - [Validation](#validation)
 	- [DataAcquisitionProject](#dataacquisitionproject)
-	- [Study](#study)
 		- [Release](#release)
+	- [Study](#study)
 	- [Survey](#survey)
-	- [SurveyAttachmentMetadata](#surveyattachmentmetadata)
+		- [SurveyAttachmentMetadata](#surveyattachmentmetadata)
 	- [DataSet](#dataset)
 		- [SubDataSet](#subdataset)
 	- [Variable](#variable)
+		- [RelatedQuestion](#relatedquestion)
 		- [FilterDetails](#filterdetails)
 		- [GenerationDetails](#generationdetails)
 		- [Distribution](#distribution)
@@ -19,14 +20,16 @@
 			- [Missing](#missing)
 			- [ValidResponse](#validresponse)
 	- [Question](#question)
-	- [TechnicalRepresentation](#technicalrepresentation)
+		- [TechnicalRepresentation](#technicalrepresentation)
 	- [Instrument](#instrument)
-	- [InstrumentAttachmentMetadata](#instrumentattachmentmetadata)
+		- [InstrumentAttachmentMetadata](#instrumentattachmentmetadata)
 	- [RelatedPublication](#relatedpublication)
 - [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
+	- [Study](#study)
 	- [DataSet](#dataset)
 	- [Variable](#variable)
 	- [Question](#question)
+	- [Instrument](#instrument)
 	- [Related Publications](#related-publications)
 
 <!-- /TOC -->
@@ -51,6 +54,13 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:---------------------------|
 | id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
 
+#### Release
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| version    | Mandatory, Max Length SMALL, Numeric + "." |
+| date | Mandatory |
+| notes | Max Length LARGE |
+
 ### Study
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
@@ -66,14 +76,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | accessWays| Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
-
-#### Release
-| Attribute |      Validation Rules      |
-|------------|:--------------------------|
-| version    | Mandatory, Max Length SMALL, Numeric + "." |
-| doi | Max Length MEDIUM |
-| date | Mandatory |
-| notes | Max Length LARGE |
 
 ### Survey
 | Attribute |      Validation Rules      |

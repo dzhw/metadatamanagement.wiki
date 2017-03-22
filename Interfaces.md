@@ -68,7 +68,6 @@ The directory structure is as follows:
 ```
 study
  |--study.xlsx
- |--releases.xlsx
 ```
 
 ## Instrument Import

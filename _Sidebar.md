@@ -12,6 +12,7 @@
 * [[CI Pipeline]]
 * [[Atom Packages]]
 * [[Tex Template]]
+* [[Dara Doi]]
 
 **User Docs**
 * [[Product Vision]]

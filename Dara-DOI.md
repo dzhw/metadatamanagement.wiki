@@ -1,1 +1,1 @@
-(images/dara-registration.svg)
+![da|ra DOI Registration](images/dara-registration.svg)

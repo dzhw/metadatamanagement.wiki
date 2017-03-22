@@ -1,0 +1,39 @@
+## General Information about the da|ra DOI Registration
+
+The following image shows the process of a dara DOI Registration and how someone can access the doi metadata. For more detailed information take a look into the two pdf files in the section "da|ra Webservice (API)": https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c948
+
+![dara DOI Registration](images/dara-registration.png)
+
+Here is a XML example for a DOI registration:
+[Registration Example](examples/dara/registration.xml)
+
+## Required fields
+It is necessary that some required fields for an registration or update are given in the xml upload:
+* Genereller Ressourcentyp
+* Titel
+* Creator
+* Person
+* Institution
+* URL
+* Veröffentlichungsdatum
+* Verfügbarkeit (kontrolliert)
+
+Here is an XML for a DOI Registration with just the required field:
+[Minimum Registration Example (just required field)](examples/dara/registration_minimum.xml)
+
+## POST and GET Example
+
+### POST Example
+https://www.da-ra.de/dara/study/importXML?registration=true
+
+RequestHeader needs the UTF-8 Content-Type
+
+RequestBody needs the XML
+
+### GET Example
+DOI:10.4232/10.mdsdoc.3.1
+
+https://www.da-ra.de/dara/api/metadata?doi=10.4232/10.mdsdoc.3.1
+
+## Further Information
+You can find the dara.xsd schema and more information about the fields (Kurzbeschreibungen (pdf)) here: https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c879

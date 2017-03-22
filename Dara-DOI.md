@@ -21,5 +21,10 @@ It is necessary that some required fields for an registration or update are give
 Here is an XML for a DOI Registration with just the required field:
 [Minimum Registration Example (just required field)](examples/dara/registration_minimum.xml)
 
+## POST and GET Example
+
+### GET Example
+https://www.da-ra.de/dara/api/metadata?doi=10.4232/10.mdsdoc.3.1
+
 ## Further Information
 You can find the dara.xsd schema and more information about the fields (Kurzbeschreibungen (pdf)) here: https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c879

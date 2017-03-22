@@ -23,7 +23,13 @@ Here is an XML for a DOI Registration with just the required field:
 
 ## POST and GET Example
 
+### POST Example
+https://www.da-ra.de/dara/study/importXML?registration=true
+RequestHeader needs the UTF-8 Content-Type
+RequestBody needs the XML
+
 ### GET Example
+DOI:10.4232/10.mdsdoc.3.1
 https://www.da-ra.de/dara/api/metadata?doi=10.4232/10.mdsdoc.3.1
 
 ## Further Information

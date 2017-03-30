@@ -1,7 +1,7 @@
 # Interfaces
 This page describes all interfaces of our platform.
 
-Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
+Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome and Firefox to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
 
 ## Survey Import
 For a given DataAcquisitionProject all Surveys can be imported.
@@ -83,12 +83,26 @@ instruments
 ```
 The excel file `instruments.xlsx` must contain two sheets: instruments, attachments.
 
+## Coding Scheme Import
+As publisher coding schemes which can be referenced by variables can be imported.
+
+The directory structure is as follows:
+```
+codingSchemes
+ |--codingSchemes.xlsx
+ |--attachments
+      |--attachment1.pdf
+      |--attachment2.xml
+```
+
+The following example file shows the format of the **directory** which is accepted as upload: [Coding Scheme Import File](examples/import/codingSchemes.zip)
+
 ## Dataset Report
 
-## Tex Template Zip Structure
-A full functional example of the tex template can be found in the https://github.com/dzhw/metadatamanagement-io under datasetreport. 
+### Tex Template Zip Structure
+A full functional example of the tex template can be found in the https://github.com/dzhw/metadatamanagement-io under datasetreport.
 
-The templates are a combination of Latex and Freemarker. Freemarker scripts will be interpreted and replaced by the metadatamanagement backend server. 
+The templates are a combination of Latex and Freemarker. Freemarker scripts will be interpreted and replaced by the metadatamanagement backend server.
 
 The zip structure is as follows:
 ```

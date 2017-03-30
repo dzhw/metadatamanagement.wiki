@@ -260,6 +260,30 @@ No validation rules are applied apart from the fact that each attribute must be 
 | year | Mandatory, 1960 < year <= current year |
 | abstractSource | Max Length LARGE |
 
+### CodingScheme
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| id         | Mandatory, Max Length MEDIUM, Pattern ("cod-" + codingScheme.number + "!") |
+| number | Mandatory, unique |                          |
+| type | Max Length MEDIUM, Mandatory, valid values in german: ???. Valid values in english: ??? |
+| sourceUrl | Max Length MEDIUM, valid URL|
+| name | Mandatory, Max Length MEDIUM |
+| source | Mandatory, Max Length LARGE |
+| attribute | Mandatory, Max Length MEDIUM |
+| annotations | Max Length LARGE |
+| year | Mandatory, integer |
+| authors | Max Length MEDIUM |
+| institution | Mandatory, Max Length MEDIUM |
+
+#### CodingSchemeAttachmentMetadata
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| codingSchemeId | Mandatory |
+| codingSchemeNumber | Mandatory |
+| title | Mandatory, Max Length MEDIUM |
+| language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
+| fileName | Mandatory |
+
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
 

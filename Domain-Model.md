@@ -24,13 +24,14 @@
 	- [Instrument](#instrument)
 		- [InstrumentAttachmentMetadata](#instrumentattachmentmetadata)
 	- [RelatedPublication](#relatedpublication)
+	- [CodingScheme](#codingscheme)
+		- [CodingSchemeAttachmentMetadata](#codingschemeattachmentmetadata)
 - [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
 	- [Study](#study)
 	- [DataSet](#dataset)
 	- [Variable](#variable)
 	- [Question](#question)
 	- [Instrument](#instrument)
-	- [Related Publications](#related-publications)
 
 <!-- /TOC -->
 
@@ -64,7 +65,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Study
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
+| id | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß), Pattern ("stu-" + dataAcquisitionProjectId + "!") |
 | dataAcquisitionProjectId | Mandatory, equal to id |
 | title | Mandatory, Max Length LARGE |
 | description | Mandatory, Max Length LARGE|
@@ -80,7 +81,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Survey
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "sy" + survey.number) |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("sur-" + dataAcquisitionProjectId + "-" + "sy" + survey.number + "!") |
 | number | Mandatory, unique within dataAcquisitionProject |                          |
 | title | Max Length MEDIUM |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
@@ -107,7 +108,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### DataSet
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-" + "ds" + dataSet.number) |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("dat-" + dataAcquisitionProjectId + "-" + "ds" + dataSet.number + "!") |
 | number | Mandatory, unique within dataAcquisitionProject |
 | description | Max Length LARGE |
 | surveyNumbers | Mandatory, Min Size 1  |
@@ -127,7 +128,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Variable
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name)  |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern ("var-" + dataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name + "!")  |
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
 | scaleLevel | Mandatory, de = "nominal", "ordinal", "intervall" oder "verhältnis", en = "nominal", "ordinal", "interval" or "ratio" |
 | name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
@@ -203,7 +204,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### Question
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number) The number can contain dots                         |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("que-" + dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number + "!") The number can contain dots                         |
 | number | Mandatory, Max Length SMALL, unique within instrument |
 | questionText | Mandatory, Max Length LARGE |
 | instruction | Max Length LARGE |
@@ -226,7 +227,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### Instrument
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern (DataAcquisitionProjectId + "-" + "ins" + number) |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("ins-" + dataAcquisitionProjectId + "-" + "ins" + number + "!") |
 | number | Mandatory, unique within dataAcquisitionProject |
 | title | Mandatory, Max Length MEDIUM |
 | description | Mandatory, Max Length MEDIUM |
@@ -250,7 +251,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### RelatedPublication
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, no whitespace |
+| id         | Mandatory, Max Length MEDIUM, no whitespace, Pattern ("pub-" + citaviId +  "!")|
 | sourceReference | Mandatory, Max Length LARGE |
 | publicationAbstract | Max Length X-LARGE |
 | doi | Max Length MEDIUM |
@@ -263,8 +264,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 ### CodingScheme
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Pattern ("cod-" + codingScheme.number + "!") |
-| number | Mandatory, unique |                          |
+| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern ("cod-" + Alphanumeric String + "!") |                     |
 | type | Max Length MEDIUM, Mandatory, valid values in german: ???. Valid values in english: ??? |
 | sourceUrl | Max Length MEDIUM, valid URL|
 | name | Mandatory, Max Length MEDIUM |
@@ -279,7 +279,6 @@ No validation rules are applied apart from the fact that each attribute must be 
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | codingSchemeId | Mandatory |
-| codingSchemeNumber | Mandatory |
 | title | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
@@ -303,6 +302,7 @@ The following checks are implemented.
 * variable.relatedQuestions[*].questionId: there must be a question with that id
 * variable.dataSetId: there must be a data set with that id
 * variable.relatedVariables: Check for variable ids
+* variable.codingSchemeId: there must be a coding scheme with that id
 
 ### Question
 * question.instrumentId: there must be an instrument with that id
@@ -311,6 +311,3 @@ The following checks are implemented.
 
 ### Instrument
 * instrument.surveyIds: there must be a survey with that id
-
-### Related Publications
-Coming soon

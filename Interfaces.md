@@ -3,6 +3,21 @@ This page describes all interfaces of our platform.
 
 Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome and Firefox to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
 
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Survey Import](#survey-import)
+- [DataSet Import](#dataset-import)
+- [Variable Import](#variable-import)
+- [Question Import](#question-import)
+- [Related Publication Import](#related-publication-import)
+- [Study Import](#study-import)
+- [Instrument Import](#instrument-import)
+- [Coding Scheme Import](#coding-scheme-import)
+- [Dataset Report](#dataset-report)
+	- [Tex Template Zip Structure](#tex-template-zip-structure)
+
+<!-- /TOC -->
+
 ## Survey Import
 For a given DataAcquisitionProject all Surveys can be imported.
 

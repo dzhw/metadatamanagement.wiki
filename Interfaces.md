@@ -36,7 +36,14 @@ surveys
 The following example file shows the format of the **directory** which is accepted as upload: [Survey Import File](examples/import/surveys.zip)
 
 ## DataSet Import
-For a given DataAcquisitionProject all DataSets and SubDataSets can be imported as one excel file containing two sheets (dataSets and subDataSets): [DataSet Import File](examples/import/dataSets.xlsx)
+For a given DataAcquisitionProject all DataSets and SubDataSets can be imported as one excel file containing two sheets (dataSets and subDataSets). There is a third sheet for attachments, which references an attachment to a data set: [DataSet Import File](examples/import/dataSets.zip)
+```
+dataSets
+ |--dataSets.xlsx
+ |--attachments
+      |--attachment1.pdf
+      |--attachment2.pdf
+```
 
 ## Variable Import
 For a given DataAcquisitionProject all Variables can be imported. The following example file shows the format of the **directory** which is accepted as upload: [Variable Import File](examples/import/variables.zip)

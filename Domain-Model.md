@@ -265,7 +265,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern ("cod-" + Alphanumeric String + "!") |                     |
-| type | Max Length MEDIUM, Mandatory, valid values in german: ???. Valid values in english: ??? |
+| type | Max Length MEDIUM, Mandatory, valid values in german: "einfache Codierliste", "Referenzliste". Valid values in english: "simple coding scheme", "reference scheme" |
 | sourceUrl | Max Length MEDIUM, valid URL|
 | name | Mandatory, Max Length MEDIUM |
 | source | Mandatory, Max Length LARGE |

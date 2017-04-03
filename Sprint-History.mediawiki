@@ -87,7 +87,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 41     || 07.03.2017 - 20.03.2017 || I18n, Releasemanagement,... || Entwickler: 39, Domänenexperten: 5 ||style="text-align:right"| 111 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+41%22 40]
 |-
-|style="text-align:right"| 42     || 21.03.2017 - 03.04.2017 || Thinking about dara || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| 140 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+42%22 ??]
+|style="text-align:right"| 42     || 21.03.2017 - 03.04.2017 || Thinking about dara || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| 140 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+42%22 73]
+|-
+|style="text-align:right"| 43     || 04.04.2017 - 17.04.2017 || ?? || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+43%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -501,7 +503,7 @@ Entfallen.
 
 == Sprint 39 ==
 [[images/retros/Retro 39/2017-02-21_10-20-22_106.jpeg]]
-@René: Code für die Erzeugen des Datensatzreports reviewen
+@René: Code für die Erzeugung des Datensatzreports reviewen
 
 @Karsten: Mit Franky zusammen einen Nachfolger finden
 
@@ -510,3 +512,17 @@ Die Retro ist ausgefallen, da Karsten und ich alleine waren :-(
 
 == Sprint 41 ==
 Die Retro ist wieder ausgefallen :-(
+
+== Sprint 42 ==
+[[images/retros/Retro 42/2017-04-03_15-14-12_414.jpeg]]
+@Andy: Aufgaben priorisieren und Aufgabenteilung mit Maren organisieren
+
+@René: Einarbeitung von Kerstin übernehmen
+
+@Andy: Softis daraus hinweisen, wenn technische Dinge unklar sind
+
+@alle: "Seltsame" Fehlermeldungen sofort ansprechen
+
+@alle: Lösungsideen/-ansätze diskutieren
+
+@René: Aushalten, dass Nacharbeit bei Review notwendig sind

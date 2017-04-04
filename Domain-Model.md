@@ -260,6 +260,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | authors | Mandatory, Max Length LARGE |
 | year | Mandatory, 1960 < year <= current year |
 | abstractSource | Max Length LARGE |
+| language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 
 ### CodingScheme
 | Attribute |      Validation Rules      |

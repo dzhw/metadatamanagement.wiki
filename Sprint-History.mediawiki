@@ -89,7 +89,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 42     || 21.03.2017 - 03.04.2017 || Thinking about dara || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| 140 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+42%22 73]
 |-
-|style="text-align:right"| 43     || 04.04.2017 - 17.04.2017 || ?? || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+43%22 ??]
+|style="text-align:right"| 43     || 04.04.2017 - 17.04.2017 || 42 + 1 || Entwickler: 34, Domänenexperten: 5 ||style="text-align:right"| 136 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+43%22 ??]
 |}
 
 = Sprint Retrospektiven =

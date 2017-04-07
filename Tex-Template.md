@@ -7,7 +7,7 @@ A full functional example of the tex template can be found in the https://github
 
 The templates are a combination of Latex and Freemarker. Freemarker scripts will be interpreted and replaced by the metadatamanagement backend server. 
 
-The zip structure is as follows:
+The mandatory zip structure is as follows:
 ```
 TemplateExample.zip
  |--Main.tex

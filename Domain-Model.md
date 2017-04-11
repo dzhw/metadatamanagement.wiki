@@ -10,6 +10,7 @@
 		- [SurveyAttachmentMetadata](#surveyattachmentmetadata)
 	- [DataSet](#dataset)
 		- [SubDataSet](#subdataset)
+		- [DataSetAttachmentMetadata](#datasetattachmentmetadata)
 	- [Variable](#variable)
 		- [RelatedQuestion](#relatedquestion)
 		- [FilterDetails](#filterdetails)
@@ -124,6 +125,17 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | name | Mandatory, Max Length SMALL |
 | description | Mandatory, Max Length MEDIUM |
 | accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf" |
+
+#### DataSetAttachmentMetadata
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| dataSetId | Mandatory |
+| dataSetNumber | Mandatory |
+| dataAcquisitionProjectId | Mandatory |
+| title | Mandatory, Max Length MEDIUM |
+| description | Mandatory, Max Length MEDIUM |
+| language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
+| fileName | Mandatory |
 
 ### Variable
 | Attribute |      Validation Rules      |

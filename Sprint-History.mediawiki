@@ -85,11 +85,13 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 40     || 21.02.2017 - 06.03.2017 || Finishing Sprint 39 without Daniel :-( || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 125 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+40%22 79]
 |-
-|style="text-align:right"| 41     || 07.03.2017 - 20.03.2017 || I18n, Releasemanagement,... || Entwickler: 39, Domänenexperten: 5 ||style="text-align:right"| 111 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+41%22 40]
+|style="text-align:right"| 41     || 07.03.2017 - 20.03.2017 || I18n, Releasemanagement,... || Entwickler: 29, Domänenexperten: 5 ||style="text-align:right"| 111 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+41%22 40]
 |-
-|style="text-align:right"| 42     || 21.03.2017 - 03.04.2017 || Thinking about dara || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| 140 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+42%22 73]
+|style="text-align:right"| 42     || 21.03.2017 - 03.04.2017 || Thinking about dara || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 140 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+42%22 73]
 |-
-|style="text-align:right"| 43     || 04.04.2017 - 17.04.2017 || 42 + 1 || Entwickler: 34, Domänenexperten: 5 ||style="text-align:right"| 136 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+43%22 ??]
+|style="text-align:right"| 43     || 04.04.2017 - 17.04.2017 || 42 + 1 || Entwickler: 24, Domänenexperten: 5 ||style="text-align:right"| 136 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+43%22 32]
+|-
+|style="text-align:right"| 44     || 18.04.2017 - 01.05.2017 || The last complete one || Entwickler: 26, Domänenexperten: 5 ||style="text-align:right"| 147 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+44%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -526,3 +528,23 @@ Die Retro ist wieder ausgefallen :-(
 @alle: Lösungsideen/-ansätze diskutieren
 
 @René: Aushalten, dass Nacharbeit bei Review notwendig sind
+
+== Sprint 43 ==
+[[images/retros/Retro 43/2017-04-18_14-33-52_316.jpeg]]
+@Kerstin: Alles in Isues eintragen, ggf. Bug-Issue anlegen (wenn nicht relevant für aktuellen Test-Issue)
+
+@Andy: Zum Arzt gehen.
+
+@Softis: Für alles Issues anlegen und diese bepunkten.
+
+@René: First-Level-Support für Maren machen.
+
+@alle: Auf strukturelle Änderungen hinarbeiten.
+
+@Andy, Maren: Priorisierung im Lektoratsprojekt machen.
+
+@Andy: Sowi-First-Level-Support machen
+
+@Andy: Dokumentation Maren zeigen.
+
+@Karsten: Sowis darauf hinweisen, dass sie an der Review teilnehmen können.

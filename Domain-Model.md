@@ -254,7 +254,7 @@ No validation rules are applied apart from the fact that each attribute must be 
 | instrumentId | Mandatory |
 | instrumentNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
-| type | Mandatory, valid values in german: Fragebogen, Filterdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
+| type | Mandatory, valid values in german: Fragebogen, Filterführungsdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
 | title | Mandatory, Max Length MEDIUM |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |

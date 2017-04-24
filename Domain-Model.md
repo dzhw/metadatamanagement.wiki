@@ -75,9 +75,9 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | sponsor| Max Length MEDIUM |
 | citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
-| accessWays| Mandatory, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
+| doi | Mandatory, but will be generated during the import |
 
 ### Survey
 | Attribute |      Validation Rules      |
@@ -303,12 +303,8 @@ Post-Validation performs checks which cannot be performed during the import of a
 
 The following checks are implemented.
 
-### Study
-* study.accessWays: Every accessWay must be used in a dataSet.subDataSets.accessWay
-
 ### DataSet
 * dataSet.surveyIds: there must be a survey with that id
-* dataset.subDataSets.accessWay: All accessWays of the SubDataSets have to be in the study.accessWays
 
 ### Variable
 * variable.surveyIds: there must be a survey with that id

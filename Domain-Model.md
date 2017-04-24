@@ -307,7 +307,7 @@ The following checks are implemented.
 * dataSet.surveyIds: there must be a survey with that id
 
 ### Variable
-* variable.surveyIds: there must be a survey with that id
+* variable.surveyIds: there must be a survey with that id and the surveyIds must be a subset of the surveyIds of the corresponding dataSet
 * variable.relatedQuestions[*].questionId: there must be a question with that id
 * variable.dataSetId: there must be a data set with that id
 * variable.relatedVariables: Check for variable ids

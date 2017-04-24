@@ -255,7 +255,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | instrumentNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Fragebogen, Filterführungsdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
-| title | Mandatory, Max Length MEDIUM |
+| title | Max Length MEDIUM |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |

@@ -75,7 +75,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | sponsor| Max Length MEDIUM |
 | citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
-| dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht Verfügbar" and for EN: "Available", "In preparation", "Not available" |
+| dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
 | doi | Mandatory, but will be generated during the import |
 
@@ -105,6 +105,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
+| indexInSurvey | Mandatory |
 
 ### DataSet
 | Attribute |      Validation Rules      |
@@ -136,6 +137,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
+| indexInDataSet | Mandatory |
 
 ### Variable
 | Attribute |      Validation Rules      |
@@ -259,6 +261,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
+| indexInInstrument | Mandatory |
 
 ### RelatedPublication
 | Attribute |      Validation Rules      |
@@ -295,6 +298,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | title | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
+| indexInCodingScheme | Mandatory |
 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.

@@ -29,6 +29,7 @@
 		- [CodingSchemeAttachmentMetadata](#codingschemeattachmentmetadata)
 - [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation)
 	- [Study](#study)
+		- [StudyAttachmentMetadata](#studyattachmentmetadata)
 	- [DataSet](#dataset)
 	- [Variable](#variable)
 	- [Question](#question)
@@ -78,6 +79,18 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
 | doi | Mandatory, but will be generated during the import |
+
+#### StudyAttachmentMetadata
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| studyId | Mandatory |
+| dataAcquisitionProjectId | Mandatory |
+| type | Mandatory, valid values in german: Daten- und Methodenbericht, Sonstiges. Valid values in english: Method Report, Other |
+| title | Max Length MEDIUM |
+| description | Mandatory, Max Length MEDIUM |
+| language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
+| fileName | Mandatory |
+| indexInStudy | Mandatory |
 
 ### Survey
 | Attribute |      Validation Rules      |

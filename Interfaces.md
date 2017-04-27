@@ -84,7 +84,7 @@ Globally (independent of any DataAcquisitionProject) it is possible to import Re
 
 
 ## Study Import
-For a given DataAcquisitionProject one study can be imported. The following example file shows the format of the **directory** which is as one excel file containing three sheets (study and authors). There is a third sheet for attachments: [Study Import File](examples/import/study.zip)
+For a given DataAcquisitionProject one study can be imported. The following example file shows the format of the **directory** which is accepted as upload. It contains one excel file containing three sheets (study and authors and attachments): [Study Import File](examples/import/study.zip)
 
 The directory structure is as follows:
 ```

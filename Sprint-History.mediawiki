@@ -91,7 +91,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 43     || 04.04.2017 - 17.04.2017 || 42 + 1 || Entwickler: 24, Domänenexperten: 5 ||style="text-align:right"| 136 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+43%22 32]
 |-
-|style="text-align:right"| 44     || 18.04.2017 - 01.05.2017 || The last complete one || Entwickler: 26, Domänenexperten: 5 ||style="text-align:right"| 147 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+44%22 ??]
+|style="text-align:right"| 44     || 18.04.2017 - 01.05.2017 || The last complete one || Entwickler: 26, Domänenexperten: 5 ||style="text-align:right"| 147 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+44%22 92]
+|-
+|style="text-align:right"| 45     || 18.04.2017 - 01.05.2017 || Do you have an issue? Create one! || Entwickler: 15, Domänenexperten: 5 ||style="text-align:right"| 108 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+45%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -548,3 +550,19 @@ Die Retro ist wieder ausgefallen :-(
 @Andy: Dokumentation Maren zeigen.
 
 @Karsten: Sowis darauf hinweisen, dass sie an der Review teilnehmen können.
+
+
+== Sprint 44 ==
+[[images/retros/Retro 44/20170502_141440[1].jpg]]
+
+@Maren: Aushalten
+
+@Daniel: Aushalten
+
+@Karsten: Entscheidungen treffen
+
+@Enwickler: Karsten unterstützen durch Aufwände abschätzen und Alternativen aufzeigen
+
+@Karsten: Klausurtagung planen zur Schärfung der Vision des neuen Projektes
+
+@Alle: Bis Ende Mai aushalten

@@ -79,6 +79,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
 | doi | Mandatory, but will be generated during the import |
+| annotations | Max Length LARGE |
 
 #### StudyAttachmentMetadata
 | Attribute |      Validation Rules      |
@@ -105,6 +106,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | grossSampleSize| Mandatory |
 | sampleSize| Mandatory |
 | responseRate| Mandatory |
+| annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
 
@@ -130,6 +132,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
 | type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
 | format | de = "breit", "lang", en = "wide", "long"|
+| annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
 
@@ -240,6 +243,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | additionalQuestionText | Max Length X-LARGE |
 | imageType | Mandatory, must be "png"  |
 | topic | Max Length LARGE |
+| annotations | Max Length LARGE |
 | instrumentNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
@@ -259,6 +263,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | title | Mandatory, Max Length MEDIUM |
 | description | Mandatory, Max Length MEDIUM |
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
+| annotations | Max Length LARGE |
 | surveyNumbers | Mandatory, Min size 1 |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |

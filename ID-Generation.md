@@ -1,23 +1,23 @@
 # ID-Generation
 ## Logic
 * DataAcquesitionProject (DAP-id) -> ???
-* Study -> "stu-" + DAP-id + "!"
-* Survey -> "sur-" + DAP-id + "-" + "sy" + survey.number + "!"
-* DataSet -> "dat-" + DAP-id + "-" + "ds" + dataSet.number + "!"
-* Variable -> "var-" + DAP-id + "-" + "ds" + "-" + variable.name + "!"
-* Instrument -> "ins-" + DAP-id + "-" + "ins" + instrument.number + "!"
-* Question -> "que-" + DAP-id + "-" + "ins" + instrument.number + "-" + question.number + "!"
-* relatedPublication-> "pub" + bibtexkey + "!"
+* Study -> "stu-" + DAP-id + "$"
+* Survey -> "sur-" + DAP-id + "-" + "sy" + survey.number + "$"
+* DataSet -> "dat-" + DAP-id + "-" + "ds" + dataSet.number + "$"
+* Variable -> "var-" + DAP-id + "-" + "ds" + "-" + variable.name + "$"
+* Instrument -> "ins-" + DAP-id + "-" + "ins" + instrument.number + "$"
+* Question -> "que-" + DAP-id + "-" + "ins" + instrument.number + "-" + question.number + "$"
+* relatedPublication-> "pub" + bibtexkey + "$"
 
 ## Examples
 * DataAcquesitionProject -> abs2005
-* Study -> stu-abs2005!
-* Survey -> sur-abs2005-sy1!
-* DataSet -> dat-abs2005-ds1!
-* Variable -> var-abs2005-ds1-MOPRENDE!
-* Instrument-> ins-abs2005-ins1!
-* Question -> que-abs2005-ins1-1.1!
-* BibliographicalReference -> pub-Meier.2010!
+* Study -> stu-abs2005$
+* Survey -> sur-abs2005-sy1$
+* DataSet -> dat-abs2005-ds1$
+* Variable -> var-abs2005-ds1-MOPRENDE$
+* Instrument-> ins-abs2005-ins1$
+* Question -> que-abs2005-ins1-1.1$
+* BibliographicalReference -> pub-Meier.2010$
 
 ## Genration rules
 * DataAcquesitionProject / Survey / DataSet / -> is created manually

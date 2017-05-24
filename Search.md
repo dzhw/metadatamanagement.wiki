@@ -11,11 +11,13 @@ The following list describes all fields of the sub documents. The complete searc
   - sponsor
   - authors
   - description
+  - annotations
 - Data Set Sub Document:
   - id
   - number
   - format
   - description
+  - annotations
 - Variable Sub Document:
   - id
   - name
@@ -26,17 +28,20 @@ The following list describes all fields of the sub documents. The complete searc
   - title
   - number
   - description
+  - annotations
 - Question Sub Document:
   - id
   - number
   - questionText
   - topic
+  - annotations
 - Survey Sub Document:
   - id
   - title
   - population
   - number
   - surveyMethod
+  - annotations
 - Related Publication Sub Document:
   - id
   - doi

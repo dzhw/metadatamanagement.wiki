@@ -55,7 +55,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### DataAcquisitionProject
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id         | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß) |
+| id         | Mandatory, Max Length SMALL, Lowercase Alphanumeric (english) |
 
 #### Release
 | Attribute |      Validation Rules      |
@@ -289,7 +289,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | publicationAbstract | Max Length X-LARGE |
 | doi | Max Length MEDIUM |
 | sourceLink | valid url |
-| title | Mandatory, Max Length MEDIUM |
+| title | Mandatory, Max Length LARGE |
 | authors | Mandatory, Max Length LARGE |
 | year | Mandatory, 1960 < year <= current year |
 | abstractSource | Max Length LARGE |

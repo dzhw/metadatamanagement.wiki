@@ -69,7 +69,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:---------------------------|
 | id | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß), Pattern ("stu-" + dataAcquisitionProjectId + "$") |
 | dataAcquisitionProjectId | Mandatory, equal to id |
-| title | Mandatory, Max Length LARGE |
+| title | Mandatory (All languages), Max Length LARGE |
 | description | Mandatory, Max Length LARGE|
 | institution| Mandatory, Max Length MEDIUM|
 | surveySeries | Max Length MEDIUM |

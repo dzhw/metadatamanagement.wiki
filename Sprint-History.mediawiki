@@ -95,7 +95,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 45     || 02.04.2017 - 15.05.2017 || Do you have an issue? Create one! || Entwickler: 14, Domänenexperten: 5 ||style="text-align:right"| 108 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+45%22 51]
 |-
-|style="text-align:right"| 46     || 16.05.2017 - 29.05.2017 || Last man standing! || Entwickler: 22, Domänenexperten: 5 ||style="text-align:right"| 108 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+46%22 ??]
+|style="text-align:right"| 46     || 16.05.2017 - 29.05.2017 || Last man standing! || Entwickler: 22, Domänenexperten: 5 ||style="text-align:right"| 108 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+46%22 93]
+|-
+|style="text-align:right"| 47     || 30.05.2017 - 12.06.2017 || Version 1 || Entwickler: 18, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+47%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -568,3 +570,9 @@ Die Retro ist wieder ausgefallen :-(
 @Karsten: Klausurtagung planen zur Schärfung der Vision des neuen Projektes
 
 @Alle: Bis Ende Mai aushalten
+
+== Sprint 45 ==
+Retro ist leider ausgefallen
+
+== Sprint 46 ==
+Retro ist leider ausgefallen

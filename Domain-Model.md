@@ -103,9 +103,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | population | Mandatory, Max Length LARGE |
 | sample | Mandatory, Max Length LARGE |
 | surveyMethod | Mandatory, Max Length MEDIUM |
-| grossSampleSize| Mandatory |
 | sampleSize| Mandatory |
-| responseRate| Mandatory |
 | annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |

@@ -1,4 +1,4 @@
-This page describes the Release Management of the Metadata Management. We need the Release Management to deliver just new and tested features to a release of this product. The following image describe this process.
+This page describes the Release Management of the Metadata Management. We need the Release Management to deliver only new and tested features to a release of this product. The following image describe this process.
 
 ![Release Management](images/release_management.jpg)
 
@@ -12,7 +12,7 @@ We are using feature branches and some other permanent branches.
 
 **Development** The development branch is primary used as a basic branch for further feature branches or release branches. Smaller Updates or changed will be commited into this branch directly. The development branch will be pushed to the test server, unless the last 2,5 days of a sprint.
 
-**Feature Branch** We are using feature branches for develop bigger features/issues. The review happens in the feature branch. This branch will be merged into the development branch after a successfull review.
+**Feature Branches** We are using feature branches for develop bigger features/issues. The review happens in the feature branch. This branch will be merged into the development branch after a successfull review.
 
 For further and more detailed information, take a look into this article: http://nvie.com/posts/a-successful-git-branching-model/
 Please Notice: There are small differences between our Release Management and the article.

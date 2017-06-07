@@ -1,0 +1,1 @@
+![Release Management](images/release_management.jpg)

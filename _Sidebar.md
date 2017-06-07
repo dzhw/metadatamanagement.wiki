@@ -13,6 +13,7 @@
 * [[Atom Packages]]
 * [[Tex Template]]
 * [[Dara DOI]]
+* [[Release Management]]
 
 **User Docs**
 * [[Product Vision]]

@@ -3,6 +3,7 @@ This page describes the Release Management of the Metadata Management. We need t
 ![Release Management](images/release_management.jpg)
 
 We are using feature branches and some other permanent branches. 
+
 **Master** This branch is just for the production server and has just tagged releases.
 
 **Hotfix** This branch is only for hotfixes for the production server. The fixes has to merged into the Master and Development/Release branch.

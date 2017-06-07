@@ -17,6 +17,8 @@ Our development environment which contains the latest features is currently acce
 * [[CI Pipeline]]
 * [[Atom Packages]]
 * [[Tex Template]]
+* [[Dara DOI]]
+* [[Release Management]]
 
 ## User Docs
 * [[Product Vision]]

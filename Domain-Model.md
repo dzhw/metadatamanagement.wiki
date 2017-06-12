@@ -128,7 +128,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | description | Max Length LARGE |
 | surveyNumbers | Mandatory, Min Size 1  |
 | subDataSets | Mandatory, Min Size 1, subDataSets.accessway has to unique within dataSet  |
-| type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Personal Record", "Episode Record"|
+| type | Mandatory,  de = "Personendatensatz", "Episodendatensatz", en = "Individual Data", "Spell Data"|
 | format | de = "breit", "lang", en = "wide", "long"|
 | annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |

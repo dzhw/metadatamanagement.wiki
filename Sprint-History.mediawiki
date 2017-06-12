@@ -97,7 +97,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 46     || 16.05.2017 - 29.05.2017 || Last man standing! || Entwickler: 22, Domänenexperten: 5 ||style="text-align:right"| 108 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+46%22 93]
 |-
-|style="text-align:right"| 47     || 30.05.2017 - 12.06.2017 || Version 1 || Entwickler: 18, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+47%22 ??]
+|style="text-align:right"| 47     || 30.05.2017 - 12.06.2017 || Version 1 || Entwickler: 18, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+47%22 65]
+|-
+|style="text-align:right"| 48     || 13.06.2017 - 26.06.2017 || ?? || Entwickler: 18, Domänenexperten: 2,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+48%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -576,3 +578,29 @@ Retro ist leider ausgefallen
 
 == Sprint 46 ==
 Retro ist leider ausgefallen
+
+== Sprint 47 ==
+[[images/retros/Retro 47/20170612_132247.jpg]]
+@Karsten,Andy: Zeit für Review freimachen
+
+@Karsten,Andy: Starke Vision entwickeln
+
+@Karsten: s. Retro 44 (Klausurtagung planen zur Schärfung der Vision)
+
+@alle: Kollegenabgänge aushalten :-(
+
+@René: Verbal abrüsten
+
+@alle: 1 x pro Woche Mittagessen gehen
+
+@Daniel: Erledigte Aufgaben ohne Review in Test geben (im Juli)
+
+@Daniel: Datengenerierungsprozess mit Unterstützung von Sandra durchleuchten
+
+@Sandra: Hilfe von Maren annehmen
+
+@René: Testaufgaben von Sandra übernehmen
+
+@Karsten: SHKs einstellen (eine für Test + eine für Implementierung)
+
+@René: Nächstes Release ist v1.0.47

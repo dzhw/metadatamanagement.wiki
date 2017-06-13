@@ -259,6 +259,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("ins-" + dataAcquisitionProjectId + "-" + "ins" + number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |
 | title | Mandatory, Max Length MEDIUM |
+| subtitle| Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
 | annotations | Max Length LARGE |

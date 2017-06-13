@@ -99,7 +99,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 47     || 30.05.2017 - 12.06.2017 || Version 1 || Entwickler: 18, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+47%22 65]
 |-
-|style="text-align:right"| 48     || 13.06.2017 - 26.06.2017 || ?? || Entwickler: 18, Domänenexperten: 2,5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+48%22 ??]
+|style="text-align:right"| 48     || 13.06.2017 - 26.06.2017 || Remaster (Coffee) Filter || Entwickler: 16, Domänenexperten: 2,5 ||style="text-align:right"| 61 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+48%22 ??]
 |}
 
 = Sprint Retrospektiven =

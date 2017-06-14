@@ -87,7 +87,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | studyId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Daten- und Methodenbericht, Sonstiges. Valid values in english: Method Report, Other |
-| title | Max Length MEDIUM |
+| title | Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
@@ -98,7 +98,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("sur-" + dataAcquisitionProjectId + "-" + "sy" + survey.number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |                          |
-| title | Max Length MEDIUM |
+| title | Max Length LARGE |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
 | population | Mandatory, Max Length LARGE |
 | sample | Mandatory, Max Length LARGE |
@@ -114,7 +114,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | surveyId | Mandatory |
 | surveyNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
-| title | Mandatory, Max Length MEDIUM |
+| title | Mandatory, Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
@@ -147,7 +147,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | dataSetId | Mandatory |
 | dataSetNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
-| title | Mandatory, Max Length MEDIUM |
+| title | Mandatory, Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
@@ -258,7 +258,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("ins-" + dataAcquisitionProjectId + "-" + "ins" + number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |
-| title | Mandatory, Max Length MEDIUM |
+| title | Mandatory, Max Length LARGE |
 | subtitle| Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | type | Mandatory, one of the following: PAPI, CAPI, CATI, CAWI |
@@ -274,7 +274,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | instrumentNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Fragebogen, Filterführungsdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
-| title | Max Length MEDIUM |
+| title | Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
@@ -312,7 +312,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | codingSchemeId | Mandatory |
-| title | Mandatory, Max Length MEDIUM |
+| title | Mandatory, Max Length LARGE |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |
 | indexInCodingScheme | Mandatory |

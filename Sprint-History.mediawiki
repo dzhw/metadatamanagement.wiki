@@ -99,7 +99,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 47     || 30.05.2017 - 12.06.2017 || Version 1 || Entwickler: 18, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+47%22 65]
 |-
-|style="text-align:right"| 48     || 13.06.2017 - 26.06.2017 || Remaster (Coffee) Filter || Entwickler: 16, Domänenexperten: 2,5 ||style="text-align:right"| 61 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+48%22 ??]
+|style="text-align:right"| 48     || 13.06.2017 - 26.06.2017 || Remaster (Coffee) Filter || Entwickler: 16, Domänenexperten: 2,5 ||style="text-align:right"| 61 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+48%22 43]
+|-
+|style="text-align:right"| 49     || 27.06.2017 - 10.07.2017 || Filter continued || Entwickler: 13, Domänenexperten: 1 ||style="text-align:right"| 115 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+49%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -604,3 +606,29 @@ Retro ist leider ausgefallen
 @Karsten: SHKs einstellen (eine für Test + eine für Implementierung)
 
 @René: Nächstes Release ist v1.0.47
+
+== Sprint 48 ==
+[[images/retros/Retro 48/20170627_140600.jpg]]
+@Andy, Ute, Sandra: Sprecht miteinander über Aufgabenaufteilungen
+
+@René: Deployment v1.0.48 nachholen
+
+@Sandra, René: Bei Daniel nachfragen, warum kein Deployment gemacht wurde
+
+@alle: Spezifischere Issue-Titel schreiben
+
+@Andy: Aushalten, dass der Urlaub erst in 4 Wochen ist
+
+@René: Abwesenheiten an Karsten
+
+@Karsten: Bewerbungen lesen
+
+@Karsten: Um Software-SHK bemühen
+
+@Andy: Nochmal mit René Burger essen gehen
+
+@René: Aushalten, dass Implementierungen nicht fertiggestellt werden
+
+@Karsten: Katha-Nachfolge klären
+
+@René: Mit Daniel über Nacharbeiten sprechen

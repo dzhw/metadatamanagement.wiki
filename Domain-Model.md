@@ -107,6 +107,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
+| wave | Mandatory
 
 #### SurveyAttachmentMetadata
 | Attribute |      Validation Rules      |

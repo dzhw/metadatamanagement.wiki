@@ -101,7 +101,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 48     || 13.06.2017 - 26.06.2017 || Remaster (Coffee) Filter || Entwickler: 16, Domänenexperten: 2,5 ||style="text-align:right"| 61 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+48%22 43]
 |-
-|style="text-align:right"| 49     || 27.06.2017 - 10.07.2017 || Filter continued || Entwickler: 13, Domänenexperten: 1 ||style="text-align:right"| 115 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+49%22 ??]
+|style="text-align:right"| 49     || 27.06.2017 - 10.07.2017 || Filter continued || Entwickler: 13, Domänenexperten: 1 ||style="text-align:right"| 115 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+49%22 45]
+|-
+|style="text-align:right"| 50     || 11.07.2017 - 24.07.2017 || Looking for Searching || Entwickler: 10, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+50%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -632,3 +634,11 @@ Retro ist leider ausgefallen
 @Karsten: Katha-Nachfolge klären
 
 @René: Mit Daniel über Nacharbeiten sprechen
+
+== Sprint 49 ==
+
+@Alle
+* Priorisieren
+* Planning in anderen Teilprojekten einführen / durchführen
+* Realistische Selbsteinschätzung
+* Vollständige Aufgabenliste (große Arbeitspakete/unterer Eisberg) erstellen.

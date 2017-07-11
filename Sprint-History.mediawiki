@@ -636,6 +636,7 @@ Retro ist leider ausgefallen
 @René: Mit Daniel über Nacharbeiten sprechen
 
 == Sprint 49 ==
+[[images/retros/Retro 49/retroboard49.jpeg]]
 
 @Alle
 * Priorisieren

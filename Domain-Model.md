@@ -246,7 +246,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | instrumentNumber | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
-| indexInInstrument | Mandatory |
+| indexInStudy | Mandatory |
 
 #### TechnicalRepresentation
 | Attribute |      Validation Rules      |

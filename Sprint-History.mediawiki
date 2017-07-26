@@ -105,7 +105,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 50     || 11.07.2017 - 24.07.2017 || Looking for Searching || Entwickler: 10, Domänenexperten: 5 ||style="text-align:right"| 71 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+50%22 41]
 |-
-|style="text-align:right"| 51     || 25.07.2017 - 07.08.2017 || Looking for Searching || Entwickler: 5, Domänenexperten: 2,5 ||style="text-align:right"| 31 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+51%22 ??]
+|style="text-align:right"| 51     || 25.07.2017 - 07.08.2017 || Holiday for Everyone || Entwickler: 5, Domänenexperten: 2,5 ||style="text-align:right"| 31 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+51%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -645,3 +645,17 @@ Retro ist leider ausgefallen
 * Planning in anderen Teilprojekten einführen / durchführen
 * Realistische Selbsteinschätzung
 * Vollständige Aufgabenliste (große Arbeitspakete/unterer Eisberg) erstellen.
+
+== Sprint 49 ==
+[[images/retros/Retro 50/IMG_20170724_113418.jpg]]
+
+@Alle:
+Less...:
+* ... Tests auf einmal
+* ... Dienstleistungen außerhalb des Aufgabenspektrums
+* ... Unkoordinierte SHK-Stunden
+
+Add...:
+* ... Mehr Unterstützung im methodischen Bereich
+* ... Optimierung von Rekrutierungsstrategien im Sfti / Sowie Kontext
+* ... Rückmeldung externer Nutzerinnen 

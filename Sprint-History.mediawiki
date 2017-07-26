@@ -646,7 +646,7 @@ Retro ist leider ausgefallen
 * Realistische Selbsteinschätzung
 * Vollständige Aufgabenliste (große Arbeitspakete/unterer Eisberg) erstellen.
 
-== Sprint 49 ==
+== Sprint 50 ==
 [[images/retros/Retro 50/IMG_20170724_113418.jpg]]
 
 @Alle:

@@ -105,7 +105,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 50     || 11.07.2017 - 24.07.2017 || Looking for Searching || Entwickler: 10, Domänenexperten: 5 ||style="text-align:right"| 71 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+50%22 41]
 |-
-|style="text-align:right"| 51     || 25.07.2017 - 07.08.2017 || Holiday for Everyone || Entwickler: 5, Domänenexperten: 2,5 ||style="text-align:right"| 31 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+51%22 ??]
+|style="text-align:right"| 51     || 25.07.2017 - 07.08.2017 || Holiday for Everyone || Entwickler: 5, Domänenexperten: 2,5 ||style="text-align:right"| 31 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+51%22 15]
+|-
+|style="text-align:right"| 52     || 08.08.2017 - 21.08.2017 || Filter continued (II) || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+52%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -658,4 +660,7 @@ Less...:
 Add...:
 * ... Mehr Unterstützung im methodischen Bereich
 * ... Optimierung von Rekrutierungsstrategien im Sfti / Sowie Kontext
-* ... Rückmeldung externer Nutzerinnen 
+* ... Rückmeldung externer Nutzerinnen
+
+== Sprint 51 ==
+Die Retro ist der Urlaubszeit zum Opfer gefallen :-(

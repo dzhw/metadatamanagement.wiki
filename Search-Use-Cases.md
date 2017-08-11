@@ -15,4 +15,5 @@ Default Pattern for Use Case:
 |Flow||
 |Written on||
 |Last Update||
+|Link to issue||
 |Priority||

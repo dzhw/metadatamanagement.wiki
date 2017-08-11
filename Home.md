@@ -9,6 +9,7 @@ Our development environment which contains the latest features is currently acce
 * [[Domain Model]]
  * [[Field Description]]
 * [[Search]]
+* [[Search Use Cases]]
 * [[Design Vision]]
 * [[System Architecture]]
 * [[Sprint History]]

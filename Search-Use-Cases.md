@@ -14,7 +14,7 @@ A collection of Use Cases for the Search. It defines a collection of different r
 |Priority|Normal|
 
 
-Default Pattern for Use Case:
+Default Pattern for Search Use Cases:
 
 |Use Case Name||
 |------------|:---------------------------|

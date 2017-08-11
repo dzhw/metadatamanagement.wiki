@@ -12,7 +12,7 @@ Default Pattern for Use Case:
 |Actors (Roles)||
 |Domain Objects||
 |Preconditions||
-|Flow||
+|Expected Search Result||
 |Written on||
 |Last Update||
 |Link to Issue||

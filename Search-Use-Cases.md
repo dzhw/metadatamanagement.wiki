@@ -10,7 +10,7 @@ Default Pattern for Use Case:
 |Author||
 |Description||
 |Actors (Roles)||
-|Domain||
+|Domain Objects||
 |Preconditions||
 |Flow||
 |Written on||

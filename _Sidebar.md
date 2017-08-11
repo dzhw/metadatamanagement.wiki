@@ -4,6 +4,7 @@
 * [[Domain Model]]
  * [[Field Description]]
 * [[Search]]
+* [[Search Use Cases]]
 * [[Design Vision]]
 * [[System Architecture]]
 * [[Sprint History]]

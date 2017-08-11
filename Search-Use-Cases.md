@@ -9,5 +9,10 @@ Default Pattern for Use Case:
 |------------|:---------------------------|
 |Author||
 |Description||
-|Expectations||
-|Screenshots||
+|Actors (Roles)||
+|Domain||
+|Preconditions||
+|Flow||
+|Written on||
+|Last Update||
+|Priority||

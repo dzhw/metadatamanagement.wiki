@@ -4,6 +4,7 @@ A collection of Use Cases for the Search. It defines a collection of different r
 
 
 Default Pattern for Use Case:
+
 |Use Case Name||
 |------------|:---------------------------|
 |Author||

@@ -16,15 +16,5 @@ A collection of Use Cases for the Search. It defines a collection of different r
 
 Default Pattern for Search Use Cases:
 
-|Use Case Name||
-|------------|:---------------------------|
-|Author||
-|Description||
-|Actors (Roles)||
-|Domain Objects||
-|Preconditions||
-|Expected Search Result||
-|Written on||
-|Last Update||
-|Link to Issue||
-|Priority||
+|Use Case Name| Author | Description | Domain Objects | Expected Search Results | Last Valid Date | Link to Issue | Link to Search|
+|---|---|:---|---|---|---|---|---|

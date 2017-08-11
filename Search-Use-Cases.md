@@ -9,6 +9,5 @@ Default Pattern for Use Case:
 |------------|:---------------------------|
 |Author||
 |Description||
-|Requirement||
-|Expection||
-|Screenshot||
+|Expectations||
+|Screenshots||

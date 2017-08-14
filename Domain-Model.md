@@ -74,7 +74,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | institution| Mandatory, Max Length MEDIUM|
 | surveySeries | Max Length MEDIUM |
 | sponsor| Max Length MEDIUM |
-| citationHint | Max Length LARGE |
 | authors | Max Length MEDIUM |
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
@@ -141,6 +140,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | name | Mandatory, Max Length SMALL |
 | description | Mandatory, Max Length MEDIUM |
 | accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf" |
+| citationHint | Max Length LARGE |
 
 #### DataSetAttachmentMetadata
 | Attribute |      Validation Rules      |

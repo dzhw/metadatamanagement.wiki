@@ -238,7 +238,7 @@ The histogram is mandatory for all ratio scaled variables and each attribute mus
 | questionText | Mandatory, Max Length LARGE |
 | instruction | Max Length LARGE |
 | introduction | Max Length LARGE |
-| type | Mandatory,  de = "Single Choice" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
+| type | Mandatory,  de = "Einfachnennung" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
 | additionalQuestionText | Max Length X-LARGE |
 | imageType | Mandatory, must be "png"  |
 | topic | Max Length LARGE |

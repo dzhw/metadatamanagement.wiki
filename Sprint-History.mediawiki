@@ -107,7 +107,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 51     || 25.07.2017 - 07.08.2017 || Holiday for Everyone || Entwickler: 5, Domänenexperten: 2,5 ||style="text-align:right"| 31 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+51%22 15]
 |-
-|style="text-align:right"| 52     || 08.08.2017 - 21.08.2017 || Filter continued (II) || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+52%22 ??]
+|style="text-align:right"| 52     || 08.08.2017 - 21.08.2017 || Filter continued (II) || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+52%22 106]
+|-
+|style="text-align:right"| 53     || 22.08.2017 - 04.09.2017 || Improving search hopefully || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 63 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+53%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -664,3 +666,19 @@ Add...:
 
 == Sprint 51 ==
 Die Retro ist der Urlaubszeit zum Opfer gefallen :-(
+
+== Sprint 52 ==
+[[images/retros/Retro 52/20170821_161420.jpg]]
+@Daniel, René: Umsetzungsgeschwindigkeit im nächsten Sprint beobachten
+
+@Karsten, René: Stellenausschreibung modifizieren
+
+@Karsten: Stellenausschreibung in Unis aushängen
+
+@Karsten: SHK's ausschreiben
+
+@alle: Hoffen auf Verbesserung (bzgl. Verwaltungsarbeiten) durch neue Stelle
+
+@René: Ruhig bleiben bzgl. anstehender Aufgaben
+
+@alle: Review ist zukünftig auch in Abwesenheit eines Entwicklers Pflicht

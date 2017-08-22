@@ -166,6 +166,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | surveyNumbers | Mandatory, Min Size 1  |
 | panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
+| derivedVariablesIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
 | indexInDataSet | Mandatory (will be set automaticly by import) |
 | dataSetNumber | Mandatory |
 | dataSetId | Mandatory |

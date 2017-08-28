@@ -106,7 +106,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |
-| wave | Mandatory
+| wave | Mandatory |
+| dataType | Mandatory, de: Quanitative Daten or en: quantitative data , de: Qualitative Daten or en: qualitative data 
 
 #### SurveyAttachmentMetadata
 | Attribute |      Validation Rules      |

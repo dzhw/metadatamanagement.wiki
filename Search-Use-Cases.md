@@ -13,3 +13,5 @@ A collection of Use Cases for the Search. It defines a collection of different r
 |A user is not logged in, chose the ssy19 project on the study tab. The user clicked on the ssy19 details page on the related objects: Variables. The user is looking for the search term `Beruf Mutter`.| The user will find the variable par08_g1 "Beruf der Mutter" |-| [Search](https://metadata.fdz.dzhw.eu/#!/de/search?page=1&type=variables&query=beruf%20mutter&study=stu-ssy19$) |No|
 |A user is not logged in and looking for a study on the study details page with the search term `Querschnitt`.| The user will find all studies with the survey design `Querschnitt` |-|[Search](https://metadata.fdz.dzhw.eu/#!/de/search?page=1&type=studies&query=Querschnitt) |OK|
 |A user is not logged in and on the instrument search page. He is looking for the search term `CAWI`|The user will find every instrument of type `CAWI`|-|[Search](https://metadata.fdz.dzhw.eu/#!/de/search?page=1&type=instruments&query=CAWI)|OK|
+|A user |-|-|-|-|
+|- |-|-|-|-|

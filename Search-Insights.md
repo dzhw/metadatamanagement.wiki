@@ -1,4 +1,3 @@
-# Search Insights
 Elasticsearch which is the search engine empowering our metadata search distinguishes between finding the documents which **match** a given query and sorting them according to how good they match aka **scoring**.
 
 This document describes which fields of our domain model are used for **matching** and which fields are used for **scoring**.

@@ -1,107 +1,128 @@
-This document describes which fields are indexed for our full text search. This means that the strings the user types into our search box are matched against the content of these fields.
+# Search Insights
+Elasticsearch which is the search engine empowering our metadata search distinguishes between finding the documents which **match** a given query and sorting them according to how good they match aka **scoring**.
 
-For each domain object all fields are indexed. In addition to the domain object itself the fields of related domain objects are indexed as sub documents.
+This document describes which fields of our domain model are used for **matching** and which fields are used for **scoring**.
 
-The following list describes all fields of the sub documents. The complete search documents follow after this list:
+For each domain object all fields (german and english ones) plus some fields from related domain objects (see [Sub Documents](#sub-documents)) are used for **matching**. For our search the words the user types in have to match "exactly" (case insensitive) but not in order.
+
+## Sub Documents
+The following list describes all fields of all sub documents. These fields are used for **matching** in addition to the fields of the domain object itself. (e.g. When you search for variables and type 'dzhw' it will match many variables cause the institution of most Study Sub Documents is 'DZHW' and is copied into each Variable of the study).
+
 - Study Sub Document:
   - id
-  - title
+  - dataAcquisitionProjectId
   - institution
-  - surveySeries
   - sponsor
+  - surveySeries
+  - title
   - authors
-  - description
-  - annotations
-- Data Set Sub Document:
+  - doi
+  - surveyDesign
+- Survey Sub Document:
   - id
+  - dataAcquisitionProjectId
   - number
-  - format
-  - description
-  - annotations
-- Variable Sub Document:
-  - id
-  - name
-  - label
-  - annotations
+  - population **(only used for search of studies, no other objects)**
+  - surveyMethod
+  - title
+  - fieldPeriod
+  - sample
+  - wave
+  - dataType
 - Instrument Sub Document:
   - id
+  - dataAcquisitionProjectId
   - title
-  - number
+  - subtitle
   - description
-  - annotations
+  - number
+  - surveyIds
 - Question Sub Document:
   - id
+  - dataAcquisitionProjectId
+  - instrumentId
+  - instrumentNumber
   - number
   - questionText
   - topic
-  - annotations
-- Survey Sub Document:
+- Data Set Sub Document:
   - id
-  - title
-  - population
+  - dataAcquisitionProjectId
+  - description
+  - type
+  - format
   - number
-  - surveyMethod
-  - annotations
+  - subDataSets
+  - maxNumberOfObservations
+  - accessWays
+- Variable Sub Document:
+  - id
+  - dataAcquisitionProjectId
+  - name
+  - label
+  - dataSetId
+  - dataSetNumber
 - Related Publication Sub Document:
   - id
   - doi
   - title
   - authors
+  - language
 
-## Study Search Document
-All fields of the domain object Study are available in the search index. Additionally the following sub documents are available:
-- List of Data-Set-Sub-Documents of all data Sets available in this study
-- List of Variable-Sub-Documents of all variables available in this study
-- List of Related-Publication-Sub-Documents of all publications using this study
-- List of Survey-Sub-Documents of all surveys available in this study
-- List of Question-Sub-Documents of all questions available in this study
-- List of Instrument-Sub-Documents of all instruments available in this study
+## Scoring
+By now we have described how we find matches for the words the user typed into our searchbox. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for studies and types 'absolventen' then all Studies having 'absolventen' in the title reveive a reward (of one Point in this case).
 
-## Data Set Search Document
-All fields of the domain object DataSet are available in the search index. Additionally the following sub documents are available:
-- Study-Sub-Document of the study containing this data set
-- List of Variable-Sub-Documents of all variables available in this data set
-- List of Related-Publication-Sub-Documents of all publications using this data set
-- List of Survey-Sub-Documents of all surveys using this data set
+We have three levels of rewards:
+1. Super (10 Points): For fields like study.surveyDesign (search for 'dzhw querschnitt') which have to overtake other matches.
+2. Major (1 Point): For all fields used in the top section of our search result cards. These fields should be relevant to identify a domain object.
+3. Minor (0.1 Point): For all fields used in the lower section of our search result cards. These fields usually give further explanations.
 
-## Variable Search Document
-All fields of the domain object Variable are available in the search index. Additionally the following sub documents are available:
-- Data-Set-Sub-Document of the data set containing this variable
-- Study-Sub-Document of the study containing this variable
-- List of Related-Publication-Sub-Documents of all publications using this variable
-- List of Survey-Sub-Documents of all surveys using this variable
-- List of Instrument-Sub-Documents of all instruments using this variable
+Since we can find matches for english words even when the user is currently viewing the GUI in german and vice versa we have three additional levels for the language which is currently not used in the GUI: Super (0.01 Point), Major (0.001 Point) and Minor (0.0001 Point).
 
-## Survey Search Document
-All fields of the domain object Survey are available in the search index. Additionally the following sub documents are available:
-- Study-Sub-Document of the study containing this survey
-- List of Data-Set-Sub-Documents of all Data Sets available in for this survey
-- List of Variable-Sub-Documents of all Variables available for this survey
-- List of Related-Publication-Sub-Documents of all publications using this survey
-- List of Instrument-Sub-Documents of all instruments used by this survey
-- List of Question-Sub-Documents of all questions used by this survey
+To summarize: For each word which the user typed in and which is present in one of the fields described below the match receives a reward.
 
-## Instrument Search Document
-All fields of the domain object Instrument are available in the search index. Additionally the following sub documents are available:
-- Study-Sub-Document of the study containing this instrument
-- List of Survey-Sub-Documents of all surveys using this instrument
-- List of Question-Sub-Documents of all questions used by this instrument
-- List of Variable-Sub-Documents of all variables used by the questions of this instrument
-- List of Related-Publication-Sub-Documents of all publications using this instrument
-
-## Question Search Document
-All fields of the domain object Question are available in the search index. Additionally the following sub documents are available:
-- Study-Sub-Document of the study containing this question
-- Instrument-Sub-Document of the instrument containing this question
-- List of Survey-Sub-Documents of all surveys using the instrument which contains this question
-- List of Variable-Sub-Documents of all variables used by this questions
-- List of Related-Publication-Sub-Documents of all publications using this question
-
-## Related Publication Search Doument
-All fields of the domain object Related Publication are available in the search index. Additionally the following sub documents are available:
-- List of Study-Sub-Documents of all studies for which this publication was published
-- List of Question-Sub-Documents of all question for which this publication was published
-- List of Instrument-Sub-Documents of all instruments for which this publication was published
-- List of Survey-Sub-Documents of all surveys for which this publication was published
-- List of Data-Set-Sub-Documents of all data sets for which this publication was published
-- List of Variable-Sub-Documents of all variables for which this publication was published
+### Fields and Rewards for scoring
+- Study Search
+  - title (major)
+  - surveyDesign (super)
+  - surveyDataType (super)
+  - id (major)
+  - authors (major)
+  - description (minor)
+- Survey Search
+  - title (major)
+  - dataType (major)
+  - surveyMethod (major)
+  - id (major)
+  - population (minor)
+  - sample (minor)
+- Instrument Search
+  - description (major)
+  - id (major)
+  - type (major)
+  - title (minor)
+- Question Search
+  - instrument.description (major)
+  - id (major)
+  - number (super)
+  - type (major)
+  - questionText (minor)
+- Data Set Search
+  - description (major)
+  - id (major)
+  - type (major)
+  - surveys.title (minor)
+  - subDataSets.accessWays (minor)
+- Variable Search
+  - label (major)
+  - name (major)
+  - id (major)
+  - dataType (major)
+  - scaleLevel (major)
+  - surveys.title (minor)
+- Related Publication Search
+  - title (major)
+  - authors (major)
+  - id (major)
+  - year (super)
+  - publicationAbstract (minor)

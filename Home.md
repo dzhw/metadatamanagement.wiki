@@ -8,7 +8,7 @@ Our development environment which contains the latest features is currently acce
 ## Developer Docs
 * [[Domain Model]]
  * [[Field Description]]
-* [[Search]]
+* [[Search Insights]]
 * [[Search Use Cases]]
 * [[Design Vision]]
 * [[System Architecture]]

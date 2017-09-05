@@ -69,7 +69,7 @@ The following list describes all fields of all sub documents. These fields are u
   - language
 
 ## Scoring
-By now we have described how we find matches for the words the user typed into our searchbox. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for studies and types 'absolventen' then all Studies having 'absolventen' in the title reveive a reward (of one Point in this case).
+By now we have described how we find matches for the words the user typed into our search box. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for studies and types 'absolventen' then all Studies having 'absolventen' in the title receive a reward (of one Point in this case).
 
 We have three levels of rewards:
 1. Super (10 Points): For fields like study.surveyDesign (search for 'dzhw querschnitt') which have to overtake other matches.

@@ -6,7 +6,7 @@
 - 600.000 DOIs bisher vergeben
 - Version 3.1 von 2013 / 2014
 - Änderungen 4.0 basierend auf DataCite Änderungen und eigenen Erfahrungen
-- DataCite hat nun den Publisher hinzugefügt haben (Pflichtfeld), diese Änderung ist nun auch in da|ra 4.0 (kein Pflichtfeld) vorhanden
+- DataCite hat nun den Publisher hinzugefügt (Pflichtfeld), diese Änderung ist nun auch in da|ra 4.0 (kein Pflichtfeld) vorhanden
 - Version 4.0 soll ab dem 01. Dezember 2017 kommen
 - language Attribute, falls Sprachabhängige Informationen vorhanden sind
 - Freitext Felder (Erhebungsmodus)

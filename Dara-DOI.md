@@ -37,3 +37,6 @@ https://www.da-ra.de/dara/api/metadata?doi=10.4232/10.mdsdoc.3.1
 
 ## Further Information
 You can find the dara.xsd schema and more information about the fields (Kurzbeschreibungen (pdf)) here: https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c879
+
+## Notices and Information of the da|ra 4.0 Workshop
+[[dara 4.0 Workshop Notices and Information]]

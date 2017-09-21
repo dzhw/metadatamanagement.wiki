@@ -183,7 +183,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 #### FilterDetails
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| expression | Mandatory, Max Length MEDIUM |
+| expression | Mandatory, Max Length LARGE |
 | description | Max Length LARGE |
 | expressionLanguage | Mandatory, either "Stata" or "SpEL" |
 

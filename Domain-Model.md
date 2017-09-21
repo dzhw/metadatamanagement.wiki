@@ -86,7 +86,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | studyId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Daten- und Methodenbericht, Sonstiges. Valid values in english: Method Report, Other |
-| title | Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |

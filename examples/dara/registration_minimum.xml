@@ -1,33 +1,44 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.da-ra.de/fileadmin/media/da-ra.de/Technik/dara_v3.1_de_en_18112014.xsd">
-    <resourceType>2</resourceType>
-    <titles>
-        <title>
-            <language>de</language>
-            <titleName>Absolventen Studie 2025</titleName>
-        </title>
-        <title>
-            <language>en</language>
-            <titleName>Graduates Study 2025</titleName>
-        </title>
-    </titles>
-    <creators>
-        <creator>
-            <person>
-                <firstName>Max</firstName>
-                <lastName>Mustermann</lastName>
-            </person>
-        </creator>
-    </creators>
-    <dataURLs>
-        <dataURL>
-            http://metadata.fdz.dzhw.eu/#!/de/studies/stu-abs2025!
-        </dataURL>
-    </dataURLs>
-    <publicationDate>
-        <date>2026-01-21</date>
-    </publicationDate>
-    <availability>
-        <availabilityControlled>2</availabilityControlled>
-    </availability>
+<?xml version='1.0' encoding='UTF-8'?>
+<resource xmlns='http://da-ra.de/schema/kernel-4' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://da-ra.de/schema/kernel-4 http://www.da-ra.de/fileadmin/media/da-ra.de/Technik/4.0/dara.xsd'>
+  <resourceType>Dataset</resourceType>
+  <resourceIdentifier>
+    <identifier>dzhw:test50:1.0.0</identifier>
+    <currentVersion>1.0.0</currentVersion>
+  </resourceIdentifier>
+  <titles>
+    <title>
+      <language>de</language>
+      <titleName>DZHW-Testpanel 2020</titleName>
+    </title>
+    <title>
+      <language>en</language>
+      <titleName>DZHW Test Panel 2020</titleName>
+    </title>
+  </titles>
+  <creators>
+    <creator>
+      <person>
+        <firstName>Max</firstName>
+        <middleName></middleName>
+        <lastName>Mustermann</lastName>
+      </person>
+    </creator>
+    <creator>
+      <person>
+        <firstName>Mara</firstName>
+        <middleName></middleName>
+        <lastName>Mustermann</lastName>
+      </person>
+    </creator>
+  </creators>
+  <dataURLs>
+    <dataURL>https://metadata.fdz.dzhw.eu/#!/de/studies/stu-test50$</dataURL>
+  </dataURLs>
+  <doiProposal>10.1234/DZHW:test50:1.0.0</doiProposal>
+  <publicationDate>
+    <date>2035-10-19</date>
+  </publicationDate>
+  <availability>
+    <availabilityType>Delivery</availabilityType>
+  </availability>
 </resource>

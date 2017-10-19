@@ -33,7 +33,10 @@ DOI:10.4232/10.mdsdoc.3.1
 https://www.da-ra.de/dara/api/metadata?doi=10.4232/10.mdsdoc.3.1
 
 ## Further Information
-You can find the dara.xsd schema and more information about the fields (Kurzbeschreibungen (pdf)) here: https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c879
+You can find the dara.xsd schema and more information (Version 3.1) about the fields (Kurzbeschreibungen (pdf)) here: https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c879
+
+Take a look into the Beta documentation for Version 4.0 (last Update: 18. October 2017):
+https://www.da-ra.de/en/technical-information/test-dara-40/
 
 ## Notices and Information of the da|ra 4.0 Workshop
 [[dara 4.0 Workshop Notices and Information]]

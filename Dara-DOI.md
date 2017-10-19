@@ -4,9 +4,6 @@ The following image shows the process of a dara DOI Registration and how someone
 
 ![dara DOI Registration](images/dara-registration.png)
 
-Here is a XML example for a DOI registration:
-[Registration Example](examples/dara/registration.xml)
-
 ## Required fields
 It is necessary that some required fields for an registration or update are given in the xml upload:
 * Genereller Ressourcentyp

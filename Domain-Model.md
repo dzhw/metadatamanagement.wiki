@@ -159,6 +159,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern ("var-" + dataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name + "$")  |
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
+| storageType | Mandatory, valid storage types are: "logical", "integer", "double", "complex", "character", "raw", "list", "NULL", "closure", "special", "builtin", "environment", "S4", "symbol", "pairlist", "promise", "language", "char", "...", "any", "expression", "externalptr", "bytecode" and "weakref"
 | scaleLevel | Mandatory, de = "nominal", "ordinal", "intervall" oder "verhältnis", en = "nominal", "ordinal", "interval" or "ratio" |
 | name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
 | annotations | Max Length LARGE |

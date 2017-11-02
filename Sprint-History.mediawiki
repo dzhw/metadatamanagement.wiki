@@ -115,7 +115,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 55     || 19.09.2017 - 16.10.2017 || Further Search Improvements || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 48 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+55%22 56]
 |-
-|style="text-align:right"| 56     || 17.10.2017 - 30.10.2017 || Upgrading DARA || Entwickler: 18, Domänenexperten: 4 ||style="text-align:right"| 43 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+56%22 ??]
+|style="text-align:right"| 56     || 17.10.2017 - 30.10.2017 || Upgrading DARA || Entwickler: 18, Domänenexperten: 4 ||style="text-align:right"| 43 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+56%22 50]
+|-
+|style="text-align:right"| 57     || 31.10.2017 - 13.11.2017 || New Variable Import || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 47 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+57%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -738,3 +740,17 @@ Die Retro ist der Urlaubszeit zum Opfer gefallen :-(
 @Daniel, René: Scrum Master abwechselnd machen (sprintweise)
 
 @René: Alice schreiben wegen PostIts
+
+== Sprint 56 ==
+[[images/retros/Retro 56/20171101_135540.jpg]]
+@alle: Aushalten, dass Sandra nicht mehr dabei ist.
+
+@René: Retro-Foto an Sandra schicken.
+
+@Kim: Geh noch mal in Dich!
+
+@René, Karsten: Alle offenen Issues durchgehen.
+
+@Karsten: Issues schreiben.
+
+@Ute: Anfang machen mit Issues für das Projekt-Cockpit.

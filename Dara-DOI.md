@@ -19,9 +19,22 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 [Minimum Registration Example (just required field)](examples/dara/registration_minimum.xml)
 
 ## All fields
-|Dara sequence|dara Property|MDM Field|
-|:---|:---|:---|
-|1|Test|Test|
+|Dara sequence|dara Property|MDM Field|MDM derived from ... |dara Appendix|
+|:---|:---|:---|:---|:---|
+|1|resouceType|---|---|4.1.1|
+|3.1|resourceIdentifier|study.doi|---|---|
+|3.2|currentVersion|release.version|---|---|
+|4.1.1|language|---|Given by I18nString|---|---|
+|4.1.2|titleName|study.title|---|---|
+|7.1.1.1|firstName|study.authors.firstName|---|---|
+|7.1.1.2|middleName|study.authors.middleName|---|---|
+|7.1.1.3|lastName|study.authors.lastName|---|---|
+|7.1.2.1|institutionName|study.institution|---|---|
+|8.1.|dataUrl|---|Prod. URL + study.id|---|
+|9|doiProposal|study.doi|---|---|
+|10.1|date|release.date|---|---|
+|13.1|availabilityControlled|---|---|4.1.3|
+
 
 ## POST and GET Example
 

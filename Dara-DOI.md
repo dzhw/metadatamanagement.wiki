@@ -18,6 +18,11 @@ It is necessary that some required fields for an registration or update are give
 Here is an XML for a DOI Registration with just the required field for Version 4.0:
 [Minimum Registration Example (just required field)](examples/dara/registration_minimum.xml)
 
+## All fields
+|Dara sequence|dara Property|MDM Field|
+|:---|:---|:---|
+|1|Test|Test|
+
 ## POST and GET Example
 
 ### POST Example

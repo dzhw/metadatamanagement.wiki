@@ -6,19 +6,19 @@ The following image shows the process of a dara DOI Registration and how someone
 
 ## Required fields
 It is necessary that some required fields for an registration or update are given in the xml upload:
-* Genereller Ressourcentyp
-* Titel
-* Creator
-* Person
-* Institution
-* URL
-* Veröffentlichungsdatum
-* Verfügbarkeit (kontrolliert)
+  * Genereller Ressourcentyp
+  * Titel
+  * Creator
+  * Person
+  * Institution
+  * URL
+  * Veröffentlichungsdatum
+  * Verfügbarkeit (kontrolliert)
 
 Here is an XML for a DOI Registration with just the required field for Version 4.0:
 [Minimum Registration Example (just required field)](examples/dara/registration_minimum.xml)
 
-## All fields
+## All fields Mapping
 |Dara sequence|dara Property|MDM Field|MDM derived from ... |dara Appendix|
 |:---|:---|:---|:---|:---|
 |1|resouceType|---|---|4.1.1|
@@ -34,6 +34,21 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |9|doiProposal|study.doi|---|---|
 |10.1|date|release.date|---|---|
 |13.1|availabilityControlled|---|---|4.1.3|
+|20.1.1|language|---|Given by I18nString|---|
+|20.1.2|freetext|study/survey/dataSet.annotations|---|---|
+|20.1.3|type|!!!|!!!|!!!|
+|22.1.1|language|---|Given by I18nString|---|
+|22.1.2|sampled|survey.population|---|---|
+|23.1.1|language|---|Given by I18nString|---|
+|23.1.2|method|survey.sample|---|---|
+|24.1.1.1.1|date|survey.fieldPeriod.start|---|---|
+|24.1.1.2.1|date|survey.fieldPeriod.end|---|---|
+|27.1.2.1|institutionName|study.sponsor|---|---|
+|28.1.2.1.1|language|---|Given by I18nString|---|
+|28.1.2.1.2|freeText|survey.surveyMethod|---|---|
+|29.1.3|numberUnits|numberOfObservations|---|---|
+|29.1.4|numberVariables|---|Database Call|---|
+|32.1.2.1|freeText|publications.sourceReference|---|---|
 
 
 ## POST and GET Example

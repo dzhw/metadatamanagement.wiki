@@ -40,7 +40,7 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |22.1.1|language|---|Given by I18nString|---|
 |22.1.2|sampled|survey.population*|---|---|
 |23.1.1|language|---|Given by I18nString|---|
-|23.1.2|method|survey.sample|---|---|
+|23.1.2|method|survey.sample*|---|---|
 |24.1.1.1.1|date|survey.fieldPeriod.start|---|---|
 |24.1.1.2.1|date|survey.fieldPeriod.end|---|---|
 |27.1.2.1|institutionName|study.sponsor|---|---|

@@ -46,6 +46,7 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |27.1.2.1|institutionName|study.sponsor|---|---|
 |28.1.2.1.1|language|---|Given by I18nString|---|
 |28.1.2.1.2|freeText|survey.surveyMethod*|---|---|
+|29.1.2|unitType|---|---|4.1.8|
 |29.1.3|numberUnits|numberOfObservations|---|---|
 |29.1.4|numberVariables|---|Database Call|---|
 |32.1.2.1|freeText|publications.sourceReference|---|---|

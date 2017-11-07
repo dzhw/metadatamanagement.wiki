@@ -18,7 +18,6 @@
 		- [GenerationDetails](#generationdetails)
 		- [Distribution](#distribution)
 			- [Statistics](#statistics)
-			- [Histogram](#histogram)
 			- [Missing](#missing)
 			- [ValidResponse](#validresponse)
 	- [Question](#question)
@@ -168,7 +167,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | surveyNumbers | Mandatory, Min Size 1  |
 | panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
 | derivedVariablesIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
-| indexInDataSet | Mandatory (will be set automaticly by import) |
+| indexInDataSet | Mandatory |
 | dataSetNumber | Mandatory |
 | dataSetId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
@@ -210,9 +209,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | median | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
 | firstQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
 | thirdQuartile | Max Length SMALL, has to be numeric, if variable.dataType=numeric, has to be an [ISO 8601 Date](https://de.wikipedia.org/wiki/ISO_8601), if variable.dataType=date |
-
-##### Histogram
-The histogram is mandatory for all ratio scaled variables and each attribute must be a number.
 
 ##### Missing
 | Attribute |      Validation Rules      |

@@ -140,6 +140,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | description | Mandatory, Max Length MEDIUM |
 | accessWay | Mandatory, Must only contain one of "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf" |
 | citationHint | Max Length LARGE |
+| numberOfObservation | Mandatory |
 
 #### DataSetAttachmentMetadata
 | Attribute |      Validation Rules      |

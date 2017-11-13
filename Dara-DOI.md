@@ -35,7 +35,7 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |10.1|date|release.date|---|---|
 |13.1|availabilityControlled|---|---|4.1.3|
 |20.1.1|language|---|Given by I18nString|---|
-|20.1.2|freetext|study.annotations|---|---|
+|20.1.2|freetext|study.description|---|---|
 |20.1.3|type|---|---|4.1.4|
 |22.1.1|language|---|Given by I18nString|---|
 |22.1.2|sampled|survey.population*|---|---|

@@ -15,6 +15,7 @@
 * [[Tex Template]]
 * [[Dara DOI]]
 * [[Release Management]]
+* [[Impediments]]
 
 **User Docs**
 * [[Product Vision]]

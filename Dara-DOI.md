@@ -49,6 +49,7 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |29.1.2|unitType|---|---|4.1.8|
 |29.1.3|numberUnits|numberOfObservations|---|---|
 |29.1.4|numberVariables|---|Database Call|---|
+|29.1.6.1.1|name|subDataSet.name|---|---|
 |32.1.2.1|freeText|publications.sourceReference|---|---|
 
 * *Not working. Only unique Language Tags allowed

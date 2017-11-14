@@ -760,7 +760,7 @@ Die Retro ist der Urlaubszeit zum Opfer gefallen :-(
 
 == Sprint 57 ==
 [[images/retros/Retro 57/IMG_20171113_142006.jpg]]
-Folgende Punkte haben mir festgehalten:
+Folgende Punkte haben wir festgehalten:
 
 * Refinement vorerst wöchentlich
 * Themen für das Refinement müssen als Issue vorliegen und ein discussion-label hinarbeiten

@@ -756,3 +756,15 @@ Die Retro ist der Urlaubszeit zum Opfer gefallen :-(
 @Karsten: Issues schreiben.
 
 @Ute: Anfang machen mit Issues für das Projekt-Cockpit.
+
+
+== Sprint 57 ==
+[[images/retros/Retro 57/IMG_20171113_142006.jpg]]
+Folgende Punkte haben mir festgehalten:
+
+* Refinement vorerst wöchentlich
+* Themen für das Refinement müssen als Issue vorliegen und ein discussion-label hinarbeiten
+* Andi die Dinglichkeit des Dara Themas verdeutlichen
+* Wenn Versionsupdates nicht sofort funktionieren: Nicht so lange dran rum prökeln
+* 'Was behindert mich in meiner Arbeit' stärker reflektieren
+* Finanzplanung höhere Priorität zuweisen

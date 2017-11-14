@@ -117,7 +117,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 56     || 17.10.2017 - 30.10.2017 || Upgrading DARA || Entwickler: 18, Domänenexperten: 4 ||style="text-align:right"| 43 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+56%22 50]
 |-
-|style="text-align:right"| 57     || 31.10.2017 - 13.11.2017 || New Variable Import || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 47 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+57%22 ??]
+|style="text-align:right"| 57     || 31.10.2017 - 13.11.2017 || New Variable Import || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 47 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+57%22 45]
+|-
+|style="text-align:right"| 58     || 14.11.2017 - 27.11.2017 || ??? || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+58%22 ??]
 |}
 
 = Sprint Retrospektiven =

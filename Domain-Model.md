@@ -317,6 +317,13 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | fileName | Mandatory |
 | indexInCodingScheme | Mandatory |
 
+
+#### Resolution
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| widthX    | Mandatory |
+| heightY | Mandatory |
+
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
 

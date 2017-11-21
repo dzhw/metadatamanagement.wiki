@@ -239,7 +239,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | introduction | Max Length LARGE |
 | type | Mandatory,  de = "Einfachnennung" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
 | additionalQuestionText | Max Length X-LARGE |
-| imageType | Mandatory, must be "png"  |
+| questionImageMetadata | Mandatory, Min Size 1  |
 | topic | Max Length LARGE |
 | annotations | Max Length LARGE |
 | instrumentNumber | Mandatory |

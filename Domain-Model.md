@@ -251,8 +251,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | imageType | Mandatory, Must be 'PNG' |
-| language | Mandatory |
-| fileName | Mandatory|
+| language | Mandatory, Max Length SMALL|
+| fileName | Mandatory, MAX LENGTH MEDIUM|
 | containsAnnotations| Mandatory |
 
 #### TechnicalRepresentation

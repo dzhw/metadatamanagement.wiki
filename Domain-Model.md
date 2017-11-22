@@ -247,7 +247,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | studyId | Mandatory |
 | indexInInstrument | Mandatory |
 
-### QuestionImageMetadata
+#### QuestionImageMetadata
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
 | imageType | Mandatory, Must be 'PNG' |

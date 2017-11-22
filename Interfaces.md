@@ -64,20 +64,67 @@ variables
 ## Question Import
 For a given DataAcquisitionProject all Questions for all Instruments can be imported at once. The following example file shows the format of the **directory** which is accepted as upload: [Question Import File](examples/import/questions.zip)
 
-For each Question there can be one image showing the question in its Questionnaire.
+For each Question there can be many images showing the question in its Questionnaire.
 
 The directory structure is as follows:
+
 ```
 questions
 |--ins1
    |--1.json
    |--images
-      |--1.png
+  	  |--paper
+  				|--1
+  						|--annotations
+      						|--de
+  										|--1.png
+  								|--en
+  										|--1.png
+  						|--noannotations
+									|--de
+											|--1.png
+									|--en
+											|--1.png
 |--ins2
-   |--1.json
+   |--5.json
    |--images
-      |--1.png
+			 |--digital
+					 |--1
+							 |--annotations
+									 |--de
+											 |--5.png
+									 |--en
+											 |--5.png
+							 |--noannotations
+									 |--de
+											 |--5.png
+									 |--en
+											 |--5.png
+					 |--2
+				 			|--annotations
+				 					|--de
+				 							|--5.png
+				 					|--en
+				 							|--5.png
+				 			|--noannotations
+				 					|--de
+				 							|--5.png
+				 					|--en
+				 							|--5.png
 ```
+
+The general explanation of the folder structure is:
+```
+|--ins-{{instrument number}}
+   |--{{question number}}.json
+   |--images
+  	  |--{{display type}}
+  				|--{{increment number of different resolutions}}
+  						|--{{annotations [or noannotations]}}
+      						|--{{language within image}}
+  										|--{{question number}}.png
+```
+
 
 ## Related Publication Import
 Globally (independent of any DataAcquisitionProject) it is possible to import Related Publication from CITAVI by exporting an excel (.xls) from CITAVI and importing it in our system. The following example file shows the format of the **excel file** (in the second line you will see the names of the fields from CITAVI) which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xls)

@@ -73,57 +73,22 @@ questions
 |--ins1
    |--1.json
    |--images
-  	  |--paper
-  				|--1
-  						|--annotations
-      						|--de
-  										|--1.png
-  								|--en
-  										|--1.png
-  						|--noannotations
-									|--de
-											|--1.png
-									|--en
-											|--1.png
+				|--1
+						|--1.png
+						|--1.json
 |--ins2
    |--5.json
    |--images
-			 |--digital
-					 |--1
-							 |--annotations
-									 |--de
-											 |--5.png
-									 |--en
-											 |--5.png
-							 |--noannotations
-									 |--de
-											 |--5.png
-									 |--en
-											 |--5.png
-					 |--2
-				 			|--annotations
-				 					|--de
-				 							|--5.png
-				 					|--en
-				 							|--5.png
-				 			|--noannotations
-				 					|--de
-				 							|--5.png
-				 					|--en
-				 							|--5.png
+	 			|--5
+			 			|--5_1.png
+						|--5_1.json
+					 	|--5_2.png
+				 		|--5_2.json
+				 		|--5_3.png
+				 		|--5_3.json
 ```
 
-The general explanation of the folder structure is:
-```
-|--ins-{{instrument number}}
-   |--{{question number}}.json
-   |--images
-  	  |--{{display type}}
-  				|--{{increment number of different resolutions}}
-  						|--{{annotations [or noannotations]}}
-      						|--{{language within image}}
-  										|--{{question number}}.png
-```
+The ins 2 Folder has the question 5, where the question has multiple images with different resolutions.
 
 
 ## Related Publication Import

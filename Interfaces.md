@@ -73,19 +73,19 @@ questions
 |--ins1
    |--1.json
    |--images
-				|--1
-						|--1.png
-						|--1.json
+      |--1
+         |--1.png
+         |--1.json
 |--ins2
    |--5.json
    |--images
-	 			|--5
-			 			|--5_1.png
-						|--5_1.json
-					 	|--5_2.png
-				 		|--5_2.json
-				 		|--5_3.png
-				 		|--5_3.json
+      |--5
+         |--5_1.png
+         |--5_1.json
+         |--5_2.png
+         |--5_2.json
+         |--5_3.png
+         |--5_3.json
 ```
 
 The ins 2 Folder has the question 5, where the question has multiple images with different resolutions.

@@ -119,7 +119,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 57     || 31.10.2017 - 13.11.2017 || New Variable Import || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 47 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+57%22 45]
 |-
-|style="text-align:right"| 58     || 14.11.2017 - 27.11.2017 || Zofar Olé Olé || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 58 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+58%22 ??]
+|style="text-align:right"| 58     || 14.11.2017 - 27.11.2017 || Zofar Olé Olé || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 58 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+58%22 31]
 |}
 
 = Sprint Retrospektiven =
@@ -768,3 +768,13 @@ Folgende Punkte haben wir festgehalten:
 * Wenn Versionsupdates nicht sofort funktionieren: Nicht so lange dran rum prökeln
 * 'Was behindert mich in meiner Arbeit' stärker reflektieren
 * Finanzplanung höhere Priorität zuweisen
+
+== Sprint 58 ==
+[[images/retros/Retro 58/20171127_142320.jpg]]
+@Karsten: Zukunftsstrategie für Entwicklerkapazitäten entwickeln.
+
+@alle: Mehr Aufgabendetails in Issue schreiben und ggf. den Titel anpassen.
+
+@alle: Größere Änderungen nicht in einem Sprint designen und implementiern.
+
+@alle: Aushalten, dass wir weniger schaffen und wieder GUI-Mockups malen!

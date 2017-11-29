@@ -97,7 +97,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | number | Mandatory, unique within dataAcquisitionProject |                          |
 | title | Max Length LARGE |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
-| population | Mandatory, Max Length LARGE |
+| population | Mandatory |
 | sample | Mandatory, Max Length LARGE |
 | surveyMethod | Mandatory, Max Length MEDIUM |
 | sampleSize| Mandatory |
@@ -106,6 +106,12 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | studyId | Mandatory |
 | wave | Mandatory |
 | dataType | Mandatory, de: Quantitative Daten or en: Quantitative Data , de: Qualitative Daten or en: Qualitative Data
+
+#### Population
+| Attribute |      Validation Rules      |
+|------------|:--------------------------|
+| title | Mandatory Max Length LARGE |
+| description | Mandatory, Max Length LARGE |
 
 #### SurveyAttachmentMetadata
 | Attribute |      Validation Rules      |

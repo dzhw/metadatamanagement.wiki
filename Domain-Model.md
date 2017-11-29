@@ -110,7 +110,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 #### Population
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| title | Mandatory Max Length LARGE |
+| title | Mandatory Max Length MEDIUM |
 | description | Mandatory, Max Length LARGE |
 
 #### SurveyAttachmentMetadata

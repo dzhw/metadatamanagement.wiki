@@ -787,18 +787,30 @@ Folgende Punkte haben wir festgehalten:
 == Sprint 59 ==
 [[images/retros/Retro 59/IMG_20171212_115341.jpg]]
 Folgende Punkte haben wir für "Worst year"-Spiel festgehalten:
+
 @Alle: Sowis loben!
+
 @Sowis: Mehr Daten erzeugen
+
 @Softies: Prüfmechanismen beibehalten
+
 @Daniel B.: Finanzen prüfen für Projektassistenz
+
 @Karsten: - Offene Werbung für MDM / Kommunikation über die Wertigkeit
+
 @Karsten: - Bedenken zum MDMD ernst nehmen, falls sie kommunizieren
+
 @Karsten: - Öffentlichkeitsarbeit ausdehnen hinsichtlich des MDM
+
 @Karsten / @René / @Andi: Weiterbildungsmöglichkeiten schaffen, neue spannende Themen erarbeiten, Hausintern stark machen für attraktive Arbeitsbedingungen
 
 [[images/retros/Retro 59/IMG_20171212_115415.jpg]]
 Folgende Punkte haben wir für "Next year"-Spiel festgehalten:
+
 @alle: priorisieren
+
 @Karsten / @ Andi: Perspektiven schaffen, Anträge schreiben
+
 @Karsten: Erläutern, ÖÖffentlichkeitsarbeit
+
 @Softis: Mit Hilfe von Scrum beobachten

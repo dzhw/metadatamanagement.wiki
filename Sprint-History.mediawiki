@@ -123,7 +123,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 59     || 28.11.2017 - 11.12.2017 || Questions and Study Editing contd. || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 57 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+59%22 19]
 |-
-|style="text-align:right"| 60     || 12.12.2017 - 08.01.2018 || X-Mas Sprint 2017 || Entwickler: 6 , Domänenexperten: 3 ||style="text-align:right"| 52 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+60%22 ??]
+|style="text-align:right"| 60     || 12.12.2017 - 08.01.2018 || X-Mas Sprint 2017 || Entwickler: 6 , Domänenexperten: 3 ||style="text-align:right"| 52 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+60%22 8]
+|-
+|style="text-align:right"| 61     || 09.01.2018 - 22.01.2018 || Fixing various things || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+61%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -814,3 +816,6 @@ Folgende Punkte haben wir für "Next year"-Spiel festgehalten:
 @Karsten: Erläutern, ÖÖffentlichkeitsarbeit
 
 @Softis: Mit Hilfe von Scrum beobachten
+
+== Sprint 60 ==
+Diese Neujahrsretro ist ausgefallen :(

@@ -72,7 +72,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | description | Mandatory, Max Length LARGE|
 | institution| Mandatory, Max Length MEDIUM|
 | surveySeries | Max Length MEDIUM |
-| sponsor| Max Length MEDIUM |
+| sponsor| Mandatory, Max Length MEDIUM |
 | authors | Max Length MEDIUM |
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |

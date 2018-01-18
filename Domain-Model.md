@@ -74,7 +74,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | institution| Mandatory, Max Length MEDIUM|
 | surveySeries | Max Length MEDIUM |
 | sponsor| Mandatory, Max Length MEDIUM |
-| authors | Max Length MEDIUM |
+| authors | At least one author, each author must have a first name and a last name |
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
 | doi | Mandatory, but will be generated during the import |
@@ -86,6 +86,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | studyId | Mandatory |
 | dataAcquisitionProjectId | Mandatory |
 | type | Mandatory, valid values in german: Daten- und Methodenbericht, Sonstiges. Valid values in english: Method Report, Other |
+| title | Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
 | fileName | Mandatory |

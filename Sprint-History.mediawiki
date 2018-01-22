@@ -819,3 +819,17 @@ Folgende Punkte haben wir für "Next year"-Spiel festgehalten:
 
 == Sprint 60 ==
 Diese Neujahrsretro ist ausgefallen :(
+
+== Sprint 61 ==
+[[images/retros/Retro 61/IMG_20180122_151035.jpg]]
+
+Dislike:
+@alle: Beobachten! Sonst Thema nochmals besprechen! (Zu viele Aufgaben)
+@Karsten, René, Andi: Strukturelle Ausrichtung beschließen.
+
+Focus on...:
+@Karsten: Ziele realistisch halten
+@alle: Beibehalten! (Scrum)
+@alle: Einigkeit beibehalten! (Effi, Eingabemasken, Cockpit)
+@Andi: Projekt genehmigt? Klären. (Usability Studie)
+@Karsten: Mittel im Grundhaushalt prüfen (Usability Studie)

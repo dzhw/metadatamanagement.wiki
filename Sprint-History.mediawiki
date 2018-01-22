@@ -825,11 +825,16 @@ Diese Neujahrsretro ist ausgefallen :(
 
 Dislike:
 @alle: Beobachten! Sonst Thema nochmals besprechen! (Zu viele Aufgaben)
+
 @Karsten, René, Andi: Strukturelle Ausrichtung beschließen.
 
 Focus on...:
 @Karsten: Ziele realistisch halten
+
 @alle: Beibehalten! (Scrum)
+
 @alle: Einigkeit beibehalten! (Effi, Eingabemasken, Cockpit)
+
 @Andi: Projekt genehmigt? Klären. (Usability Studie)
+
 @Karsten: Mittel im Grundhaushalt prüfen (Usability Studie)

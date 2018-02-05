@@ -89,7 +89,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | title | Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
-| fileName | Mandatory |
+| fileName | Mandatory, Alphanumeric (with German Umlauts) with "_", "-" and "." |
 | indexInStudy | Mandatory |
 
 ### Survey
@@ -124,7 +124,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | title | Mandatory, Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
-| fileName | Mandatory |
+| fileName | Mandatory, Alphanumeric (with German Umlauts) with "_", "-" and "." |
 | indexInSurvey | Mandatory |
 
 ### DataSet
@@ -159,7 +159,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | title | Mandatory, Max Length LARGE |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
-| fileName | Mandatory |
+| fileName | Mandatory, Alphanumeric (with German Umlauts) with "_", "-" and "." |
 | indexInDataSet | Mandatory |
 
 ### Variable
@@ -296,7 +296,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | type | Mandatory, valid values in german: Fragebogen, Filterführungsdiagramm, Variablenfragebogen, Sonstige. Valid values in english: Questionnaire, Question Flow, Variable Questionnaire, Other |
 | description | Mandatory, Max Length MEDIUM |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
-| fileName | Mandatory |
+| fileName | Mandatory, Alphanumeric (with German Umlauts) with "_", "-" and "." |
 | indexInInstrument | Mandatory |
 
 ### RelatedPublication
@@ -333,7 +333,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | codingSchemeId | Mandatory |
 | title | Mandatory, Max Length LARGE |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
-| fileName | Mandatory |
+| fileName | Mandatory, Alphanumeric (with German Umlauts) with "_", "-" and "." |
 | indexInCodingScheme | Mandatory |
 
 

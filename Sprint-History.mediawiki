@@ -847,7 +847,7 @@ Focus on...:
 @Karsten: Mittel im Grundhaushalt prüfen (Usability Studie)
 
 == Sprint 62 ==
-[[images/retros/Retro 62/??.jpg]]
+[[images/retros/Retro 62/20180205_165415.jpg]]
 @Karsten, Andy: Prios sorgfältiger diskutieren
 
 @alle: Erste Aufwandsschätzungen in Refinement machen und Risiken abwägen

@@ -260,7 +260,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | imageType | Mandatory, Must be 'PNG' |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1)|
-| fileName | Mandatory, MAX LENGTH MEDIUM|
+| fileName | Mandatory, Alphanumeric (with German Umlauts) with "_", "-" and "."|
 | containsAnnotations| Mandatory |
 | indexInQuestion | Mandatory |
 | questionId | Mandatory |

@@ -62,7 +62,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | version    | Mandatory, Max Length SMALL, Numeric + "." |
 | date | Mandatory |
-| notes | Max Length LARGE |
 
 ### Study
 | Attribute |      Validation Rules      |

@@ -97,12 +97,13 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 |------------|:--------------------------|
 | id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("sur-" + dataAcquisitionProjectId + "-" + "sy" + survey.number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |                          |
-| title | Max Length LARGE |
+| title | Mandatory, Max Length LARGE |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
-| population | Mandatory |
 | sample | Mandatory, Max Length LARGE |
 | surveyMethod | Mandatory, Max Length MEDIUM |
-| sampleSize| Mandatory |
+| sampleSize | Mandatory, Minimum 0 |
+| grossSampleSize | Minimum 0 |
+| responseRate | Minimum 0, Maximum 100 |
 | annotations | Max Length LARGE |
 | dataAcquisitionProjectId | Mandatory |
 | studyId | Mandatory |

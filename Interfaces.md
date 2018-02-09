@@ -26,8 +26,8 @@ The directory structure is as follows:
 surveys
  |--surveys.xlsx
  |--images
-      |--{{SurveyNumber}}_responserate_de.svg
-      |--{{SurveyNumber}}_responserate_en.svg
+      |--{{SurveyNumber}}_responserate_de.{{svg|jpg|png}}
+      |--{{SurveyNumber}}_responserate_en.{{svg|jpg|png}}
  |--attachments
       |--attachment1.pdf
       |--attachment2.pdf

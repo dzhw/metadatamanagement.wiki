@@ -856,3 +856,9 @@ Focus on...:
 @alle: Dabei unterstützen
 
 @René: Fokus auf Review von erledigten Aufgaben und Verwaltungsthemen aushalten
+
+== Sprint 62 ==
+[[images/retros/Retro 63/IMG_20180219_142915.jpg]]
+@Karsten: Analysieren & Ändern
+@Alle: Aushalten
+@Daniel: Aushalten

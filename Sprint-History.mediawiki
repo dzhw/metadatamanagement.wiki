@@ -860,5 +860,7 @@ Focus on...:
 == Sprint 62 ==
 [[images/retros/Retro 63/IMG_20180219_142915.jpg]]
 @Karsten: Analysieren & Ändern
+
 @Alle: Aushalten
+
 @Daniel: Aushalten

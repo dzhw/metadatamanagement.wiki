@@ -131,7 +131,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 63     || 06.02.2018 - 19.02.2018 || Surveys and DOI Versioning || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 114 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+63%22 95]
 |-
-|style="text-align:right"| 64     || 20.02.2018 - 05.03.2018 || ?? || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 ??]
+|style="text-align:right"| 64     || 20.02.2018 - 05.03.2018 || Low hanging fruits || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 68 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 ??]
 |}
 
 = Sprint Retrospektiven =

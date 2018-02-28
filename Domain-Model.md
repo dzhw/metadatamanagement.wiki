@@ -48,7 +48,7 @@ In addition to the validation per object there will be a [DataAcquisitionProject
 
 For Strings and I18nStrings the following abbreviations restrict the max length (number of characters):
 - **SMALL**: 32 characters
-- **MEDIUM**: 128 characters
+- **MEDIUM**: 512 characters
 - **LARGE**: 2048 characters (2KB)
 - **X-LARGE**: 1 MB
 

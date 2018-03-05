@@ -869,7 +869,7 @@ Focus on...:
 
 == Sprint 64 ==
 [[images/retros/Retro 64/20180305_165730.jpg]]
-@alle: Aushalten, dass Daniel gemacht
+@alle: Aushalten, dass Daniel geht
 
 @Andy: Entwickler ausschreiben
 

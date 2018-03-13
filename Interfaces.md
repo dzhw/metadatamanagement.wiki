@@ -52,13 +52,9 @@ The directory structure is as follows:
 ```
 variables
  |--ds1
-    |--variables.xlsx
-    |--variables
-       |--variableName.json
+   |--variableName.json
  |--ds2
-    |--variables.xlsx
-    |--variables
-       |--variableName.json
+   |--variableName.json
 ```
 
 ## Question Import

@@ -76,7 +76,6 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | authors | At least one author, each author must have a first name and a last name |
 | dataAvailability | Mandatory, Must only contain DE: "Verfügbar", "In Aufbereitung", "Nicht verfügbar" and for EN: "Available", "In preparation", "Not available" |
 | surveyDesign | Mandatory, Must only contain DE: "Querschnitt", "Panel" and for EN: "Cross-Section", "Panel" |
-| doi | Mandatory, but will be generated during the import |
 | annotations | Max Length LARGE |
 
 #### StudyAttachmentMetadata

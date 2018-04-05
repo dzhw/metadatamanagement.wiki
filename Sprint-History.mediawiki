@@ -133,7 +133,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 64     || 20.02.2018 - 05.03.2018 || Low hanging fruits || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 68 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 11]
 |-
-|style="text-align:right"| 65     || 06.03.2018 - 02.04.2018 || Last coder standing || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 100 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 ??]
+|style="text-align:right"| 65     || 06.03.2018 - 02.04.2018 || Last coder standing || Entwickler: 10, Domänenexperten: 10 ||style="text-align:right"| 100 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 44]
 |}
 
 = Sprint Retrospektiven =
@@ -886,3 +886,21 @@ Focus on...:
 @Karsten, René: Bitte beim DLP unterstützen
 
 @Ute: Termin mit Karsten und Andy machen
+
+== Sprint 65 ==
+[[images/retros/Retro 65/20180405_092920.jpg]]
+@alle: Strukturelle Probleme in Workshops ansprechen und mit GF besprechen
+
+@alle: Verständnis zeigen bei privaten Belastungen
+
+@René: Petra fragen, wegen Freisprechmikrofon
+
+@René, Andy: Viele unterschiedliche Themen aushalten
+
+@alle: Aushalten, dass Kim geht
+
+@alle: Selbst organisieren, dass Vormittage frei bleiben
+
+@Robert: IT-Support-Probleme aushalten und alle fragen
+
+@Karsten: Mit Andrea und Christian sprechen, wegen Zeitplan für Fragenexport

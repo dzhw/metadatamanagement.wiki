@@ -60,7 +60,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 #### Release
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| version    | Mandatory, Max Length SMALL, Numeric + "." |
+| version    | Mandatory, Max Length SMALL, valid ("major.minor.patch" e.g. "1.0.0"), greater than or equal to previous version |
 | date | Mandatory |
 
 ### Study

@@ -133,7 +133,11 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 64     || 20.02.2018 - 05.03.2018 || Low hanging fruits || Entwickler: 20, Domänenexperten: 5 ||style="text-align:right"| 68 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 11]
 |-
-|style="text-align:right"| 65     || 06.03.2018 - 02.04.2018 || Last coder standing || Entwickler: 10, Domänenexperten: 10 ||style="text-align:right"| 100 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+64%22 44]
+|style="text-align:right"| 65     || 06.03.2018 - 02.04.2018 || Last coder standing || Entwickler: 10, Domänenexperten: 10 ||style="text-align:right"| 100 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+65%22 44]
+|-
+|style="text-align:right"| 66     || 03.04.2018 - 30.04.2018 || Last coder standing II || Entwickler: 18, Domänenexperten: 10 ||style="text-align:right"| 60 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+66%22 29]
+|-
+|style="text-align:right"| 67     || 01.05.2018 - 28.05.2018 || Improving E2E tests || Entwickler: 18, Domänenexperten: 10 ||style="text-align:right"| 109 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+67%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -904,3 +908,33 @@ Focus on...:
 @Robert: IT-Support-Probleme aushalten und alle fragen
 
 @Karsten: Mit Andrea und Christian sprechen, wegen Zeitplan für Fragenexport
+
+== Sprint 66 ==
+[[images/retros/Retro 66/20180502_172324.jpg]]
+@René: Robert als Scrum Master bei Aufgaben unterstützen
+
+@Ute: Überleg Issues und Assignments mehr zu nutzen
+
+@Karsten: Release Button umbauen
+
+@Robert: Karsten beim Release Button beraten
+
+@Karsten, René: Thema Entwicklerrekrutierung an GF berichten
+
+@Ute, René: Projekt Cockpit verhandeln
+
+@Robert: Eigene Aufgaben mit Hilfe des Scrum Teams priorisieren
+
+@Ute: Bei Bedarf bezüglich DLP an Karsten wenden
+
+@Karsten: Mit Ute und Daniel priorisieren
+
+@Robert: Dokument von Anne G. lesen und Tests für Data Provider und Publisher implementieren
+
+@Robert: Dissprobleme lösen
+
+@René: Issue für includer schreiben
+
+@René: Aushalten, dass momentan keine inhaltlichen Issues geschafft werden
+
+@René: Meeting als Scrum Master straffer moderieren

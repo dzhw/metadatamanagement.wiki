@@ -66,7 +66,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Study
 | Attribute |      Validation Rules      |
 |------------|:---------------------------|
-| id | Mandatory, Max Length SMALL, Alphanumeric (with German Umlauts and ß), Pattern ("stu-" + dataAcquisitionProjectId + "$") |
+| id | Mandatory, Max Length SMALL, Lowercase alphanumeric (with German Umlauts and ß), Pattern ("stu-" + dataAcquisitionProjectId + "$") |
 | dataAcquisitionProjectId | Mandatory, equal to id |
 | title | Mandatory (All languages), Max Length LARGE |
 | description | Mandatory, Max Length LARGE|
@@ -93,7 +93,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Survey
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("sur-" + dataAcquisitionProjectId + "-" + "sy" + survey.number + "$") |
+| id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-", Pattern ("sur-" + dataAcquisitionProjectId + "-" + "sy" + survey.number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |                          |
 | title | Mandatory, Max Length LARGE |
 | fieldPeriod | Mandatory, start before end, Date Format is yyyy-MM-dd (e.g. 2011-12-23)|
@@ -129,7 +129,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### DataSet
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("dat-" + dataAcquisitionProjectId + "-" + "ds" + dataSet.number + "$") |
+| id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-", Pattern ("dat-" + dataAcquisitionProjectId + "-" + "ds" + dataSet.number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |
 | description | Max Length LARGE |
 | surveyNumbers | Mandatory, Min Size 1  |
@@ -164,17 +164,17 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Variable
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern ("var-" + dataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name + "$")  |
+| id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern ("var-" + dataAcquisitionProjectId + "-" + "ds" + variable.dataSetNumber + "-" + variable name + "$")  |
 | dataType | Mandatory, de = "string", "datum" or "numerisch", en = "string", "date" or "numeric" |
 | storageType | Mandatory, valid storage types are: "logical", "integer", "double", "complex", "character", "raw", "list", "NULL", "closure", "special", "builtin", "environment", "S4", "symbol", "pairlist", "promise", "language", "char", "...", "any", "expression", "externalptr", "bytecode" and "weakref"
 | scaleLevel | Mandatory, de = "nominal", "ordinal", "intervall" oder "verhältnis", en = "nominal", "ordinal", "interval" or "ratio" |
-| name | Mandatory, Max Length SMALL, Unique within data set, Alphanumeric (english) + "_" and must not start with a number |
+| name | Mandatory, Max Length SMALL, Unique within data set, Lowercase alphanumeric (english) + "_" and must not start with a number |
 | annotations | Max Length LARGE |
 | label | Max Length Medium, either de or en must be present |
 | accessWays | Mandatory, Min Size 1, Must only contain "download-cuf", "download-suf", "remote-desktop-suf", "onsite-suf", "not-accessible" |
 | surveyNumbers | Mandatory, Min Size 1  |
-| panelIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
-| derivedVariablesIdentifier | Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
+| panelIdentifier | Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
+| derivedVariablesIdentifier | Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-" + "_", Pattern (DataAcquisitionProjectId + "-" + "ds" + "dataSetNumber" + "-" + string) |
 | indexInDataSet | Mandatory |
 | dataSetNumber | Mandatory |
 | dataSetId | Mandatory |
@@ -239,7 +239,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Question
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("que-" + dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number + "$") The number can contain dots                         |
+| id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-", Pattern ("que-" + dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number + "$") The number can contain dots                         |
 | number | Mandatory, Max Length SMALL, unique within instrument |
 | questionText | Mandatory, Max Length LARGE |
 | instruction | Max Length LARGE |
@@ -275,7 +275,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### Instrument
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß) + "-", Pattern ("ins-" + dataAcquisitionProjectId + "-" + "ins" + number + "$") |
+| id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-", Pattern ("ins-" + dataAcquisitionProjectId + "-" + "ins" + number + "$") |
 | number | Mandatory, unique within dataAcquisitionProject |
 | title | Mandatory, Max Length LARGE |
 | subtitle| Max Length LARGE |
@@ -315,7 +315,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ### CodingScheme
 | Attribute |      Validation Rules      |
 |------------|:--------------------------|
-| id         | Mandatory, Max Length MEDIUM, Alphanumeric (with German Umlauts and ß), Pattern ("cod-" + Alphanumeric String + "$") |                     |
+| id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß), Pattern ("cod-" + Alphanumeric String + "$") |                     |
 | type | Max Length MEDIUM, Mandatory, valid values in german: "einfache Codierliste", "Referenzliste". Valid values in english: "simple coding scheme", "reference scheme" |
 | sourceUrl | Max Length MEDIUM, valid URL|
 | name | Mandatory, Max Length MEDIUM |

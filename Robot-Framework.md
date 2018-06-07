@@ -26,7 +26,7 @@ Several tests do not work on their own and depend on several conditions which th
 
 - Public user tests all need the project gra2005 with all the content the graduate panel of 2005 comprises.
 - Data driven create survey test requires the project robotproject (without "s" between "robot" and "project"). The project itself does not need to contain anything.
-- Survey edit tests upload_file, check_versioning and check_attachment_versioning all require the fileuploadproject. The project needs to contain a survey which is validly filled with every necessary input.
+- Survey edit tests upload_file, check_versioning and check_attachment_versioning all require the fileuploadproject. The project needs to contain a survey which is validly filled with every necessary input. Additionaly it has to have exactly one attachment.
 
 # Special Keywords
 There are several keywords that we built and use differently than the standard keywords.

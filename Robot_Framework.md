@@ -1,14 +1,14 @@
-#Introduction
+# Introduction
 We use Robot Framework as a tool to test the metadatamanagement. Currently the test object is the dev-system https://metadatamanagement-dev.cfapps.io/
 
-#Browser
+# Browser
 The web application is tested in the following browsers:
 - Chrome
 - Mozilla Firefox
 - Internet Explorer 11
 - Microsoft Edge
 
-#Tags
+# Tags
 Tags are used to define when and by which browser they are executed.
 
 Used tags:
@@ -21,14 +21,14 @@ Tests, which are very long, but follow important workflows. Used only in Chrome,
 - noslowpoke
 Tests, which are part of the smoketests, but would take too much time in [slowpoke](http://i0.kym-cdn.com/entries/icons/original/000/000/128/slowpoke.jpg) browsers IE and edge. 
 
-#Dependencies
+# Dependencies
 Several tests do not work on their own and depend on several conditions which the metadatamanagement must meet.
 
 - Public user tests all need the project gra2005 with all the content the graduate panel of 2005 comprises.
 - Data driven create survey test requires the project robotproject (without "s" between "robot" and "project"). The project itself does not need to contain anything.
 - Survey edit tests upload_file, check_versioning and check_attachment_versioning all require the fileuploadproject. The project needs to contain a survey which is validly filled with every necessary input.
 
-#Special Keywords
+# Special Keywords
 There are several keywords that we built and use differently than the standard keywords.
 
 - Click Element Through Tooltips

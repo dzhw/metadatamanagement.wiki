@@ -12,13 +12,13 @@ The web application is tested in the following browsers:
 Tags are used to define when and by which browser they are executed.
 
 Used tags:
-- smoketest
+- smoketest</br>
 Tests, which are short and follow important workflows. Used in tests which are run everytime a commit is done.
-- chromeonly
+- chromeonly</br>
 Tests, which are longer, but still follow important workflows. Used only in chrome tests which are run everytime a commit is done.
-- long
+- long</br>
 Tests, which are very long, but follow important workflows. Used only in Chrome, Edge and Firefox (IE not able to edit studies or surveys) and not in regular tests after every commit-
-- noslowpoke
+- noslowpoke</br>
 Tests, which are part of the smoketests, but would take too much time in [slowpoke](http://i0.kym-cdn.com/entries/icons/original/000/000/128/slowpoke.jpg) browsers IE and edge. 
 
 # Dependencies
@@ -31,5 +31,5 @@ Several tests do not work on their own and depend on several conditions which th
 # Special Keywords
 There are several keywords that we built and use differently than the standard keywords.
 
-- Click Element Through Tooltips
+- Click Element Through Tooltips</br>
 Firefox had several problems with tooltips as it can't execute properly the keywords Mouse Over and Focus, so there was no possible way to get a tooltip to vanish and make the hidden button available. So a JavaScript-code was written, which is executed. We use them also in Chrome and Edge due to the speed of the keyword in comparison with the standard way.

@@ -16,7 +16,7 @@
 * [[Dara DOI]]
 * [[Release Management]]
 * [[Impediments]]
-* [[Robot_Framework]]
+* [[Robot Framework]]
 
 **User Docs**
 * [[Product Vision]]

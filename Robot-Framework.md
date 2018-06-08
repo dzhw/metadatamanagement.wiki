@@ -7,7 +7,7 @@ The web app is tested in the following browsers:
 [![Sauce Build Matrix](https://saucelabs.com/browser-matrix/rreitmann.svg)](https://saucelabs.com/u/rreitmann)
 
 # Tags
-Tags are used to define when and by which browser they are executed.
+[Tags](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#test-case-tags) are used to define when and by which browser they are executed.
 
 Used tags:
 - smoketest
@@ -25,8 +25,19 @@ Several tests do not work on their own and depend on several conditions which th
 - Tests which create surveys require the project robotproject (without "s" between "robot" and "project"). The project itself must not contain anything.
 - The following survey edit tests require the fileuploadproject: upload_file, check_versioning and check_attachment_versioning. The project needs to contain a survey which is validly filled with every necessary input. Additionaly it has to have exactly one attachment.
 
+# Keyword libraries
+The following libraries are used:
+- [BuiltIn](http://robotframework.org/robotframework/latest/libraries/BuiltIn.html)
+- [String](http://robotframework.org/robotframework/latest/libraries/String.html)
+- [ExtendedSelenium2Library](https://rickypc.github.io/robotframework-extendedselenium2library/doc/ExtendedSelenium2Library.html)
+
 # Special Keywords
 There are several keywords that we built and use differently than the standard keywords.
 
 - Click Element Through Tooltips</br>
 Firefox had several problems with tooltips as it can't execute properly the keywords Mouse Over and Focus, so there was no possible way to get a tooltip to vanish and make the hidden button available. So a JavaScript-code was written, which is executed. We use them also in Chrome and Edge due to the speed of the keyword in comparison with the standard way.
+
+# Useful links
+Robot Framework information every tester should read:
+- [Robot Framework User Guide](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
+- [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)

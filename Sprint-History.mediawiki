@@ -139,7 +139,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 67     || 01.05.2018 - 28.05.2018 || Improving E2E tests || Entwickler: 18, Domänenexperten: 10 ||style="text-align:right"| 109 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+67%22 37]
 |-
-|style="text-align:right"| 68     || 29.05.2018 - 25.06.2018 || Improving the domain docs || Entwickler: 10, Domänenexperten: 10 ||style="text-align:right"| 118 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+68%22 ??]
+|style="text-align:right"| 68     || 29.05.2018 - 25.06.2018 || Improving the domain docs || Entwickler: 10, Domänenexperten: 10 ||style="text-align:right"| 118 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+68%22 42]
+|-
+|style="text-align:right"| 69     || 26.06.2018 - 23.07.2018 || Improving the domain docs (contd.) || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 84 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+69%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -952,3 +954,15 @@ Focus on...:
 @Karsten: Ändern (zu viele Aufgaben)
 
 @René: MDM Nachhilfe einplanen
+
+== Sprint 68 ==
+[[images/retros/Retro 68/20180626_121019.jpg]]
+@Karsten: Termin mit GF machen wegen Personalressourcen
+
+@Ute: DLP Ausschreibung "Lessons-Learned" anfangen
+
+@alle: Aushalten, dass im Dauerbetrieb ein Umbruch stattfindet
+
+@Karsten: Jahresgespräche starten, Anträge schreiben organisieren
+
+@Robert, René: 1. Schnelle Lösung finden 2. Konzeptionelle Lösung suchen/diskutieren

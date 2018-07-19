@@ -5,25 +5,37 @@ This Wiki contains documentation for developers of the MetadataManagement platfo
 
 Our development environment which contains the latest features is currently accessible here: https://metadatamanagement-dev.cfapps.io
 
-## Developer Docs
-* [[Domain Model]]
- * [[Field Description]]
-* [[Search Insights]]
-* [[Search Use Cases]]
-* [[Design Vision]]
-* [[System Architecture]]
-* [[Sprint History]]
-* [[Refinement]]
-* [[Definition of Done]]
-* [[CI Pipeline]]
-* [[Atom Packages]]
-* [[Tex Template]]
-* [[Dara DOI]]
-* [[Release Management]]
-* [[Robot Framework]]
-
-## User Docs
-* [[Product Vision]]
+***
+[[Product Vision]]
+***
+* Developer Docs
+  * Scrum Artifacts
+    * [Product Backlog](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22)
+    * [[Sprint History]]
+    * [[Definition of Done]]
+    * [[Impediments]]
+  * Architecture
+    * [[Context Diagram]]
+    * [[System Architecture]]
+  * Domain
+    * [[Domain Model]]
+    * [[Field Description]]
+  * Search
+    * [[Search Use Cases]]
+    * [[Search Insights]]
+  * UI
+    * [[Design Vision]]
+  * DevOps Process
+    * [[CI Pipeline]]
+    * [[Release Management]]
+    * [[Robot Framework]]
+    * [[Atom Packages]]
+***
+**User Docs**
+* [[ID-Generation]]
 * [[Interfaces]]
- * [[ID-Generation]]
- * [[Report Generation]]
+* [[Dara DOI]]
+* Variable (Data Set) Reports
+  * [[Report Generation]]
+  * [[Tex Template]]
+***

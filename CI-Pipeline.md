@@ -7,4 +7,4 @@ Currently we use the following services for [Continous Integration](https://en.w
 * [Pivotal Web Services](https://console.run.pivotal.io/organizations/0c7fb2aa-17e1-4d57-824c-2a6d3dbc335b)
 
 Our development system currently runs on Pivotal Web Service (a CloudFoundry instance) and can be found here:
-[[https://metadatamanagement.cfapps.io]]
+[[https://metadatamanagement-dev.cfapps.io]]

@@ -4,6 +4,11 @@
 [[Product Vision]]
 ***
 * Developer Docs
+  * Scrum Artifacts
+    * [Product Backlog](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22)
+    * [[Sprint History]]
+    * [[Definition of Done]]
+    * [[Impediments]]
   * Architecture
     * [[Context Diagram]]
     * [[System Architecture]]
@@ -13,10 +18,6 @@
   * Search
     * [[Search Use Cases]]
     * [[Search Insights]]
-  * Scrum Artifacts
-    * [Product Backlog](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22)
-    * [[Sprint History]]
-    * [[Definition of Done]]
   * UI
     * [[Design Vision]]
   * DevOps Process
@@ -24,7 +25,6 @@
     * [[Release Management]]    
     * [[Robot Framework]]
     * [[Atom Packages]]
-    * [[Impediments]]
 ***
 **User Docs**
 * [[ID-Generation]]

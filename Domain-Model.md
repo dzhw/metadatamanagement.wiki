@@ -242,7 +242,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | id         | Mandatory, Max Length MEDIUM, Lowercase alphanumeric (with German Umlauts and ß) + "-", Pattern ("que-" + dataAcquisitionProjectId + "-ins" + instrumentNumber + "-" + number + "$") The number can contain dots                         |
 | number | Mandatory, Max Length SMALL, unique within instrument |
 | questionText | Mandatory, Max Length LARGE |
-| instruction | Max Length LARGE |
+| instruction | Max Length X-LARGE |
 | introduction | Max Length LARGE |
 | type | Mandatory,  de = "Einfachnennung" or "Offen" or "Mehrfachnennung" or "Itembatterie" or "Matrix", en = "Single Choice" or "Open" or "Multiple Choice" or "Item Set" or "Grid" |
 | additionalQuestionText | Max Length X-LARGE |

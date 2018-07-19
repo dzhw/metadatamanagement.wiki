@@ -1,25 +1,34 @@
 [Wiki Home](Home)
 
+[[Product Vision]]
+
 **Developer Docs**
-* [[Domain Model]]
- * [[Field Description]]
-* [[Search Insights]]
-* [[Search Use Cases]]
-* [[Design Vision]]
-* [[System Architecture]]
-* [[Sprint History]]
-* [[Refinement]]
-* [[Definition of Done]]
-* [[CI Pipeline]]
-* [[Atom Packages]]
-* [[Tex Template]]
-* [[Dara DOI]]
-* [[Release Management]]
-* [[Impediments]]
-* [[Robot Framework]]
+* Architecture
+** [[Context Diagram]]
+** [[System Architecture]]
+* Domain
+** [[Domain Model]]
+** [[Field Description]]
+* Search
+** [[Search Use Cases]]
+** [[Search Insights]]
+* Scrum Artifacts
+** [[Product Backlog]]
+** [[Sprint History]]
+** [[Definition of Done]]
+* UI
+** [[Design Vision]]
+* Dev Process
+** [[Release Management]]
+** [[CI Pipeline]]
+** [[Robot Framework]]
+** [[Atom Packages]]
+** [[Impediments]]
 
 **User Docs**
-* [[Product Vision]]
+* [[ID-Generation]]
 * [[Interfaces]]
- * [[ID-Generation]]
- * [[Report Generation]]
+* [[Dara DOI]]
+* Variable (Data Set) Reports
+** [[Report Generation]]
+** [[Tex Template]]

@@ -2,7 +2,7 @@ This page describes the Release Management of our Metadata Management Aplication
 
 ![Release Management](images/release_management.jpg)
 
-We are using feature branches and some other permanent branches. 
+We are using feature branches and some other permanent branches.
 
 **Master** This branch is only for the production server and contains only tagged releases.
 
@@ -14,5 +14,6 @@ We are using feature branches and some other permanent branches.
 
 **Feature Branches** We are using feature branches for developing bigger features/issues. The review happens in the feature branch. This branch will be merged into the development branch after a successfull review.
 
-For further and more detailed information, take a look into this article: http://nvie.com/posts/a-successful-git-branching-model/
-Please Notice: There are small differences between our Release Management and the article.
+For further and more detailed information, take a look into this blog post: https://t3n.de/news/git-workflows-zusammenarbeit-1095433
+
+Please Notice: There might be small differences between our Release Management and the blog post.

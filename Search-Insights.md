@@ -124,4 +124,4 @@ To summarize: For each word which the user typed in and which is present in one 
   - authors (major)
   - id (major)
   - year (super)
-  - publicationAbstract (minor)
+  - sourceReference (minor)

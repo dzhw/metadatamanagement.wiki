@@ -311,6 +311,13 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | year | Mandatory, 1960 < year <= current year |
 | abstractSource | Max Length LARGE |
 | language | Mandatory, Valid [ISO 639-1](https://de.wikipedia.org/wiki/ISO_639#ISO_639-1) |
+| studyIds | If present must exists, either one studyId or one studySeries must be present |
+| studySerieses | If present must exists, either one studyId or one studySeries must be present |
+| surveyIds | If present must exists, if present corresponding studyId must be present as well |
+| instrumentIds | If present must exists, if present corresponding studyId must be present as well |
+| questionIds | If present must exists, if present corresponding studyId must be present as well |
+| dataSetIds | If present must exists, if present corresponding studyId must be present as well |
+| variableIds | If present must exists, if present corresponding studyId must be present as well |
 
 ### CodingScheme
 | Attribute |      Validation Rules      |
@@ -345,7 +352,7 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 ## DataAcquisitionProject (Post-)Validation
 This section describes the validation rules which are applied in order to ensure consistency of the entire DataAcquisitionProject.
 
-Post-Validation performs checks which cannot be performed during the import of a single domain object.
+Post-Validation performs checks which cannot be performed during the import of a single domain object. These checks are automatically executed before a project will be released.
 
 The following checks are implemented.
 

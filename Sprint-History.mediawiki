@@ -143,7 +143,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 69     || 26.06.2018 - 23.07.2018 || Improving the domain docs (contd.) || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 84 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+69%22 4]
 |-
-|style="text-align:right"| 70     || 24.07.2018 - 20.08.2018 || Improving the domain docs (contd. II) || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+70%22 ??]
+|style="text-align:right"| 70     || 24.07.2018 - 20.08.2018 || Improving the domain docs (contd. II) || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+70%22 73]
+|-
+|style="text-align:right"| 71     || 21.08.2018 - 20.08.2018 || ?? || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+71%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -971,3 +973,15 @@ Focus on...:
 
 == Sprint 69 ==
 Die Retro fand informell im kleinen Kreis statt.
+
+== Sprint 70 ==
+[[images/retros/Retro 70/20180820_151211.jpg]]
+@René: Issues aufteilen, wenn möglich, um Issues abzuschließen
+
+@Robert: Beim IT-Support nachhaken, wegen Rechten auf FDZ-Ordner
+
+@René: Mehr auf das Moderieren von Meetings achten (Anfang und Ende)
+
+@Robert: Kurzfristig eigenes Sprint-Backlog machen
+
+@René: Langfristig Scrum für alle etablieren

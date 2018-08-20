@@ -14,7 +14,8 @@ Used tags:
 Tests, which are short and follow important workflows. Used in tests which are run everytime a commit is done.
 - chromeonly
 Tests, which are longer, but still follow important workflows. Used only in chrome tests which are run everytime a commit is done.
-
+- firefoxonly
+Tests, which are longer, but still follow important workflows. Used only in firefox tests which are run everytime a commit is done.
 - noslowpoke
 Tests, which are part of the smoketests, but would take too much time in <img src="http://i0.kym-cdn.com/entries/icons/original/000/000/128/slowpoke.jpg" width="10%"> browsers IE and edge.
 

@@ -145,7 +145,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 70     || 24.07.2018 - 20.08.2018 || Improving the domain docs (contd. II) || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+70%22 73]
 |-
-|style="text-align:right"| 71     || 21.08.2018 - 20.08.2018 || ?? || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+71%22 ??]
+|style="text-align:right"| 71     || 21.08.2018 - 17.09.2018 || Let's go shopping || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+71%22 53]
 |}
 
 = Sprint Retrospektiven =

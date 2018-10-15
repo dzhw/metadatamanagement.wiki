@@ -146,6 +146,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 70     || 24.07.2018 - 20.08.2018 || Improving the domain docs (contd. II) || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+70%22 73]
 |-
 |style="text-align:right"| 71     || 21.08.2018 - 17.09.2018 || Let's go shopping || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 94 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+71%22 56]
+|-
+|style="text-align:right"| 72     || 18.09.2018 - 15.10.2018 || Let's go shopping via eMail || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| 63 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+72%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -985,3 +987,24 @@ Die Retro fand informell im kleinen Kreis statt.
 @Robert: Kurzfristig eigenes Sprint-Backlog machen
 
 @René: Langfristig Scrum für alle etablieren
+
+== Sprint 71 ==
+Die Retro ist ausgefallen :-(
+
+== Sprint 72 ==
+[[images/retros/Retro 72/20181015_151957.jpg]]
+@Ute: Andy auf PL-Ebene Prioritäten bei Zofar klar machen lassen
+
+@René: Scrum mit Andrea und Kim diskutieren
+
+@Ute: Bei Zofar hoffen auf zusätzlichen Product Owner, Freelancer und Scrum
+
+@Ute: Bei Konkretisierung des Antrages für Effi 2 Hilfe anbieten
+
+@Andy: Effi-Wahrnehmung bei GF (positiv oder negativ) klären
+
+@Ute: Effi-Aufwand für den Rest des Jahres (Worst Case) von Andy erklären lassen
+
+@Robert: Wichtige oder zeitkritische Dinge so weit vorbereiten, dass nur noch ok fehlt. Und persönlich zu Karsten gehen.
+
+@Robert: Karsten nochmal auf das Urlaubsmeeting ansprechen

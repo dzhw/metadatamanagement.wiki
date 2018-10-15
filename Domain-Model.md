@@ -208,6 +208,8 @@ For Strings and I18nStrings the following abbreviations restrict the max length 
 | totalAbsoluteFrequency | Mandatory |
 | totalValidAbsoluteFrequency | Mandatory |
 | totalValidRelativeFrequency | Mandatory |
+| validResponses | Not more than 7000 entries |
+| missings | Not more than 7000 entries |
 
 ##### Statistics
 | Attribute |      Validation Rules      |

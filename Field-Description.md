@@ -1,1 +1,1 @@
-see [here](https://github.com/dzhw/metadatamanagement-io/wiki)
+see [here on readthedocs](https://metadatamanagement.readthedocs.io/de/latest/javadoc/packages.html).

@@ -8,3 +8,5 @@ At the end of each Sprint in [Scrum](http://scrumguides.org/scrum-guide.html) th
 5. The developer has tested his/her changes manually in chrome on the local machine.
 6. A second developer has tested the changes manually on the dev system, has reviewed the changes and compared them with the requirements.
 7. The Product Owner or a different user of the system has tested the new feature on the test system.
+8. The developer (or the person who wrote the issue) has written documentation of a new or altered feature.
+9. The second developer (or the person who wrote the issue) has reviewed the changes to the documentation.

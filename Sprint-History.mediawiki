@@ -150,6 +150,10 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 72     || 18.09.2018 - 15.10.2018 || Let's go shopping via eMail || Entwickler: 19, Domänenexperten: 5 ||style="text-align:right"| 63 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+72%22 22]
 |-
 |style="text-align:right"| 73     || 16.10.2018 - 12.11.2018 || We need more GUIs for editing || Entwickler: 20, Domänenexperten: 10 ||style="text-align:right"| 76 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+73%22 86]
+|-
+|style="text-align:right"| 74     || 13.11.2018 - 26.11.2018 || Starting with the project cockpit || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+74%22 38]
+|-
+|style="text-align:right"| 75     || 27.11.2018 - 10.12.2018 || Let's be crazy || Entwickler: 40, Domänenexperten: 4 ||style="text-align:right"| 107 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+75%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1040,3 +1044,21 @@ Die Retro ist ausgefallen :-(
 @Robert: dito (siehe @Karsten)
 
 @Robert: Issue für Suche nach missing conditions schreiben
+
+== Sprint 74 ==
+[[images/retros/Retro 74/20181127_092946.jpg]]
+@all: Feel free to learn and experiment (elasticsearch, AngularJS, Robotframework)
+
+@Robert: Reduce number of promised Points
+
+@Karsten, Robert: Wait until final decision regarding product owner role
+
+@Karsten: Try to organize screens
+
+@René: First ask for the agenda of MDM unrelated task and then decide if it is interesting
+
+@all: Use directives for new stuff, discuss other refactorings
+
+@Robert: Write down and document all dependencies of the variable report + write an issue for creating a docker image
+
+@all: Keep parallization in mind during tomorrows planning

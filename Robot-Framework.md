@@ -40,7 +40,8 @@ Firefox had several problems with tooltips as it can't execute properly the keyw
 
 # Suitable IDE's
 There are some suitbale IDE's to write robot tests, e.g. Robot IDE, Pycharm, Eclispse etc. 
- -Robot IDE 
+ - [Robot IDE](https://github.com/robotframework/RIDE)
+ - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
 
 # Useful links
 Robot Framework information every tester should read:

@@ -38,6 +38,9 @@ There are several keywords that we built and use differently than the standard k
 - Click Element Through Tooltips</br>
 Firefox had several problems with tooltips as it can't execute properly the keywords Mouse Over and Focus, so there was no possible way to get a tooltip to vanish and make the hidden button available. So a JavaScript-code was written, which is executed. We use them also in Chrome and Edge due to the speed of the keyword in comparison with the standard way.
 
+# Suitable IDE's
+ -Robot IDE 
+
 # Useful links
 Robot Framework information every tester should read:
 - [Robot Framework User Guide](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)

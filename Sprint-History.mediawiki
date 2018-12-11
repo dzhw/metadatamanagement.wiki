@@ -153,7 +153,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 74     || 13.11.2018 - 26.11.2018 || Starting with the project cockpit || Entwickler: 40, Domänenexperten: 5 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+74%22 38]
 |-
-|style="text-align:right"| 75     || 27.11.2018 - 10.12.2018 || Let's be crazy || Entwickler: 40, Domänenexperten: 4 ||style="text-align:right"| 107 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+75%22 ??]
+|style="text-align:right"| 75     || 27.11.2018 - 10.12.2018 || Let's be crazy || Entwickler: 40, Domänenexperten: 4 ||style="text-align:right"| 107 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+75%22 50]
+|-
+|style="text-align:right"| 76     || 11.12.2018 - 07.01.2018 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1062,3 +1064,19 @@ Die Retro ist ausgefallen :-(
 @Robert: Write down and document all dependencies of the variable report + write an issue for creating a docker image
 
 @all: Keep parallization in mind during tomorrows planning
+
+== Sprint 75 ==
+[[images/retros/Retro 75/20181211_114733.jpg]]
+@Till+René: Aushalten, dass die Zusammenarbeit bald beendet ist
+
+@René: Mit Karsten über die Raumausstattung sprechen
+
+@alle: Robot Tests ggf. selber anpassen
+
+@alle: IDE konfigurieren (Checkstyle, Findbugs, PMD, JSCS, JSHint)
+
+@René: Abhakbare offene Punkte in den jeweiligen Issues erstellen
+
+@René: Zukünftig bei größeren Dingen nicht Remote beauftragen
+
+@Till: Externe Impediments aushalten

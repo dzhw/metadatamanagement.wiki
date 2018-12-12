@@ -45,9 +45,9 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
  
 - In this project initially we tried the standalone Robot IDE for robot test development. It comes with some easy to use features and functionality which is sometimes very useful for efficient and fast development of robot test. However the main drawback Robot ID is, it hangs when the Test suite, or Test Project is large and when we have to run many tests at the same time.
  
- - - [Robot IDE](https://github.com/robotframework/RIDE)
- - - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
- - - [IntelliBot](https://plugins.jetbrains.com/plugin/7386-intellibot)
+  - - [Robot IDE](https://github.com/robotframework/RIDE)
+  - - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
+  - - [IntelliBot](https://plugins.jetbrains.com/plugin/7386-intellibot)
 
 
 # Useful links

@@ -47,7 +47,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm,Ecli
  
     - [Robot IDE](https://github.com/robotframework/RIDE)
     - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
-    - [IntelliBot](https://plugins.jetbrains.com/plugin/7386-intellibot)
+
 
 
 # Useful links

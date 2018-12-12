@@ -54,3 +54,4 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm,Ecli
 Robot Framework information every tester should read:
 - [Robot Framework User Guide](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 - [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)
+- [Intellibot Wiki] (https://github.com/millennialmedia/intellibot/wiki)

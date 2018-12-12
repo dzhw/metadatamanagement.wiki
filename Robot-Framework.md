@@ -39,7 +39,7 @@ There are several keywords that we built and use differently than the standard k
 Firefox had several problems with tooltips as it can't execute properly the keywords Mouse Over and Focus, so there was no possible way to get a tooltip to vanish and make the hidden button available. So a JavaScript-code was written, which is executed. We use them also in Chrome and Edge due to the speed of the keyword in comparison with the standard way.
 
 # Suitable IDE's
-There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm,Eclipse etc. In addition, one could also use a text editor like notepad++ with.robot file extension to develop the robot tests.
+There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm,Eclipse etc. In addition, one could also use a text editor like notepad++ with .robot file extension to develop the robot tests.
 
 - In our metadatamanagement project to develop Robot tests we have used Pycharm IED with IntelliBot plugins. The IDE is specially designed for python based developers. The IntelliBot plugins leverage the robot keyword based development with proper syntext highlighting.
  

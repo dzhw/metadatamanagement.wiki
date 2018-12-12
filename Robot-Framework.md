@@ -55,3 +55,4 @@ Robot Framework information every tester should read:
 - [Robot Framework User Guide](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 - [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)
 - [Intellibot Wiki](https://github.com/millennialmedia/intellibot/wiki)
+- [What editor for Robot Framework](http://laurent.bristiel.com/what-editor-for-robot-framework-test-cases/)

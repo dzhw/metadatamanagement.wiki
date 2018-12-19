@@ -80,6 +80,32 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
         - Press “Install Plugin” button and restart PyCharm.
         - Now Pycharm and Intellibot both are installed to write tests in Robot Framework. 
 
+  - **Step 4:** Set up exact Python Interpreter for the Project.
+      Go to in your Pycharm DIE: File >> Settings >> Project (you are working) >> Project
+      Interpreter>> Select Python 2.7
+# Run Test in Pycharm:
+  - Via Terminal:
+    Pycharm comes with embedded terminal. One can write the command and run the Robot Tests.
+  - Via Run Configuration:
+    In order to run the tests which are needed frequently one can create the run configuration
+    accordingly.
+     Example:
+     Let’s say I want to setup a run configuration for „Chrome Smoketest“.
+      - Go to the Pycharm IDE: Run >> Edit Configuration>> Python >> Press „+“    
+      - Give a name of the run configuration e.g. „smoketest_chrome“
+      - Give the Script Path to „C:\Python27\Lib\site-packages\robot\run.py“. We need the
+         robot run.py file in the script path.
+      - Give the Parameters to „ -d target/test/robotframework/logs -v BROWSER:chrome –
+        include smoketest –exclude firefoxonly ./src/test/robotframework“ according to your
+        project source variable.
+      - Set the Python Interpreter to „Python 2.7“since we have set it as the interpreter for our
+        project.
+      - Set the working directory to „C:\Users\Hossain\metadatamanagement“. Adjust it
+        according to your project directory.
+      - Press Apply and OK.
+Now, one can find it nearer to the run icon and run it.
+
+
 
 # Useful links
 Robot Framework information every tester should read:

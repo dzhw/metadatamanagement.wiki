@@ -71,9 +71,9 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
        In this link ( https://www.jetbrains.com/pycharm/download/#section=windows), please find
        the Community Edition Pycharm (free edition) and install it in your machine.
      - Install Intellibot:
-       Now start PyCharm and open: File >> Settings >>Plugins>> Marketplace>>Type“Intellibot“
-         Press “Install Plugin” button and restart PyCharm.
-         Now Pycharm and Intellibot both are installed to write tests in Robot Framework. 
+       Now start PyCharm and open: File >> Settings >>Plugins>> Marketplace >>Type“Intellibot“
+        - Press “Install Plugin” button and restart PyCharm.
+        - Now Pycharm and Intellibot both are installed to write tests in Robot Framework. 
 
 
 # Useful links

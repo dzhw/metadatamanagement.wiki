@@ -85,8 +85,10 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
       Interpreter>> Select Python 2.7
 # Run Test in Pycharm:
   - Via Terminal:
+
     Pycharm comes with embedded terminal. One can write the command and run the Robot Tests.
   - Via Run Configuration:
+
     In order to run the tests which are needed frequently one can create the run configuration
     accordingly.
      Example:

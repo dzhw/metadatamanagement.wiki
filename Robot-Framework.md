@@ -43,8 +43,6 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
 
 - In our metadatamanagement project to develop Robot tests we have used Pycharm IED with IntelliBot plugins. The IDE is specially designed for python based developers. The IntelliBot plugins leverage the robot keyword based development with proper syntext highlighting.
 
- 
-    - [Robot IDE](https://github.com/robotframework/RIDE)
     - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
 
 # Set up and Configure IDE
@@ -78,7 +76,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
         `- Press “Install Plugin” button and restart PyCharm.`
         - Now Pycharm and Intellibot both are installed to write tests in Robot Framework. 
 
-  - **Step 4:** Set up exact Python Interpreter for the Project.
+  - **Step 3:** Set up exact Python Interpreter for the Project.
       Go to in your Pycharm DIE: `File >> Settings >> Project (you are working) >> Project`
       `Interpreter>> Select Python 2.7`
 

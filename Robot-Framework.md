@@ -42,8 +42,7 @@ Firefox had several problems with tooltips as it can't execute properly the keyw
 There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Eclipse etc. In addition, one could also use a text editor like notepad++ with .robot file extension to develop the robot tests.
 
 - In our metadatamanagement project to develop Robot tests we have used Pycharm IED with IntelliBot plugins. The IDE is specially designed for python based developers. The IntelliBot plugins leverage the robot keyword based development with proper syntext highlighting.
- 
-- In this project initially we tried the standalone Robot IDE for robot test development. It comes with some easy to use features and functionality which is sometimes very useful for efficient and fast development of robot test. However the main drawback of Robot ID is, it hangs when the Test suite, or Test Project is large and when we have to run many tests at the same time.
+
  
     - [Robot IDE](https://github.com/robotframework/RIDE)
     - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)

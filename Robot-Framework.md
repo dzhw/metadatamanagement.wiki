@@ -51,7 +51,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
   In Shell console Type: `python –version`
   You should get a version number, else you should install python.
   In order to run our tests with ExtendedSelenium2Library, we Need Python Version 2.7.x because it is written in Python 
-  2.7. In our project we have installed Python 2.7.14. Download link ( https://www.python.org/downloads/release/python-2714/ ).
+  2.7. In our project we have installed Python 2.7.14.
     - **Set Environment variable for Python:**
       `My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment`
       `Variable >> System Variable>> Click on Path`
@@ -112,3 +112,4 @@ Robot Framework information every tester should read:
 - [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)
 - [Intellibot Wiki](https://github.com/millennialmedia/intellibot/wiki)
 - [What editor for Robot Framework](http://laurent.bristiel.com/what-editor-for-robot-framework-test-cases/)
+- [Python 2.7.x ](https://www.python.org/downloads/release/python-2714/)

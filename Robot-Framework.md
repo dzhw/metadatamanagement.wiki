@@ -112,4 +112,5 @@ Robot Framework information every tester should read:
 - [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)
 - [Intellibot Wiki](https://github.com/millennialmedia/intellibot/wiki)
 - [What editor for Robot Framework](http://laurent.bristiel.com/what-editor-for-robot-framework-test-cases/)
-- [Python 2.7.x ](https://www.python.org/downloads/release/python-2714/)
+- [Run Tests in Pycharm](https://stackoverflow.com/questions/27256070/running-tests-on-pycharm-using-robot-framework)
+- [Configuring Python Interpreter](https://stackoverflow.com/questions/27256070/running-tests-on-pycharm-using-robot-framework)

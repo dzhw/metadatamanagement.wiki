@@ -57,13 +57,16 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
   (https://www.python.org/downloads/release/python-2714/).
 
     - Set Environment variable for Python:
+
       My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment
       Variable >> System Variable>> Click on Path
       Add new variable for Python 2.7.x according to your installation directory. In my case i have
       installed Python in C drive.
       C:\Python27
       C:\Python27\Scripts
+
      - Install Robot Framework:
+
        In Shell Type: pip install robotframework
 
  - **Step 2:** This step applicable if we want to use Pycharm DIE with intellibot Plugin.

@@ -48,13 +48,13 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
     - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
 
 # Set up and Configure Robot Framework, Pycharm and IntelliBot
-Step 1: Check if python already installed on your system
-In Shell console Type: python –version
-You should get a version number, else you should install python.
-In order to run our tests with ExtendedSelenium2Library (and in case if anybody want to use
-RIDE) we Need Python Version 2.7.x because it is written in Python 2.7. In our project we
-have installed Python 2.7.14. Download link
-(https://www.python.org/downloads/release/python-2714/).
+1. Step 1: Check if python already installed on your system
+1. In Shell console Type: python –version
+1. You should get a version number, else you should install python.
+1. In order to run our tests with ExtendedSelenium2Library (and in case if anybody want to use
+1. RIDE) we Need Python Version 2.7.x because it is written in Python 2.7. In our project we
+1. have installed Python 2.7.14. Download link
+1. (https://www.python.org/downloads/release/python-2714/).
 
 # Useful links
 Robot Framework information every tester should read:

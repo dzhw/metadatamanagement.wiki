@@ -47,7 +47,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
     - [Robot IDE](https://github.com/robotframework/RIDE)
     - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
 
-# Set up and Configure Robot Framework, Pycharm and IntelliBot
+# Set up and Configure IDE
 
  -  **Step 1:** Check if python already installed on your system
   In Shell console Type: python –version

@@ -56,8 +56,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
   have installed Python 2.7.14. Download link
   (https://www.python.org/downloads/release/python-2714/).
 
-  Set Environment variable for Python:
-***
+    - Set Environment variable for Python:
 
   My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment
   Variable >> System Variable>> Click on Path

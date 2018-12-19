@@ -48,7 +48,9 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
     - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
 
 # Set up and Configure Robot Framework, Pycharm and IntelliBot
+
  -  **Step 1:** Check if python already installed on your system
+
   In Shell console Type: python –version
   You should get a version number, else you should install python.
   In order to run our tests with ExtendedSelenium2Library (and in case if anybody want to use
@@ -56,7 +58,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
   have installed Python 2.7.14. Download link
   (https://www.python.org/downloads/release/python-2714/).
 
-    - Set Environment variable for Python:
+    - **Set Environment variable for Python:**
 
       My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment
       Variable >> System Variable>> Click on Path
@@ -65,16 +67,17 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
       C:\Python27
       C:\Python27\Scripts
 
-     - Install Robot Framework:
+     - **Install Robot Framework:**
 
        In Shell Type: pip install robotframework
 
  - **Step 2:** This step applicable if we want to use Pycharm DIE with intellibot Plugin.
-     - Install Pycharm:
+
+     - **Install Pycharm:**
 
        In this link (https://www.jetbrains.com/pycharm/download/#section=windows), please find
        the Community Edition Pycharm (free edition) and install it in your machine.
-     - Install Intellibot:
+     - **Install Intellibot:**
 
        Now start PyCharm and open: File >> Settings >>Plugins>> Marketplace >>Type“Intellibot“
         - Press “Install Plugin” button and restart PyCharm.
@@ -83,8 +86,9 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
   - **Step 4:** Set up exact Python Interpreter for the Project.
       Go to in your Pycharm DIE: File >> Settings >> Project (you are working) >> Project
       Interpreter>> Select Python 2.7
+
 # Run Test in Pycharm:
-  - ** Via Terminal:**
+  - **Via Terminal:**
 
     Pycharm comes with embedded terminal. One can write the command and run the Robot Tests.
   - **Via Run Configuration:**
@@ -92,7 +96,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
     In order to run the tests which are needed frequently one can create the run configuration
     accordingly.
 
-   - ** Example:**
+   - **Example:**
      Let’s say I want to setup a run configuration for „Chrome Smoketest“.
       - Go to the Pycharm IDE: Run >> Edit Configuration>> Python >> Press „+“    
       - Give a name of the run configuration e.g. „smoketest_chrome“

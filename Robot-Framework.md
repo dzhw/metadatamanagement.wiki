@@ -48,11 +48,11 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
 # Set up and Configure IDE
 
  -  **Step 1:** Check if python already installed on your system
-  In Shell console Type: python –version
+  In Shell console Type: `python –version`
   You should get a version number, else you should install python.
-  In order to run our tests with ExtendedSelenium2Library (and in case if anybody want to use
-  RIDE) we Need Python Version 2.7.x because it is written in Python 2.7. In our project we
-  have installed Python 2.7.14. Download link (https://www.python.org/downloads/release/python-2714/).
+  In order to run our tests with ExtendedSelenium2Library, we Need Python Version 2.7.x because it is written in Python 
+  2.7. In our project we have installed Python 2.7.14. Download link (https://www.python.org/downloads/release/python- 
+  2714/).
     - **Set Environment variable for Python:**
       `My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment`
       `Variable >> System Variable>> Click on Path`
@@ -62,7 +62,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
       `C:\Python27\Scripts`
     - **Install Robot Framework:**
 
-       In Shell Type: pip install robotframework
+       In Shell Type: `pip install robotframework`
 
  - **Step 2:** This step applicable if we want to use Pycharm DIE with intellibot Plugin.
 
@@ -102,7 +102,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
         project.
       - Set the working directory to `„C:\Users\Hossain\metadatamanagement“.` Adjust it
         according to your project directory.
-      - Press Apply and OK.
+      - Press` Apply and OK.`
 Now, one can find it nearer to the run icon and run it.
 
 

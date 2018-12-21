@@ -38,12 +38,79 @@ There are several keywords that we built and use differently than the standard k
 - Click Element Through Tooltips</br>
 Firefox had several problems with tooltips as it can't execute properly the keywords Mouse Over and Focus, so there was no possible way to get a tooltip to vanish and make the hidden button available. So a JavaScript-code was written, which is executed. We use them also in Chrome and Edge due to the speed of the keyword in comparison with the standard way.
 
-# Suitable IDE's
-There are some suitbale IDE's to write robot tests, e.g. Robot IDE, Pycharm, Eclispse etc. 
- - [Robot IDE](https://github.com/robotframework/RIDE)
- - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
+# IDE's
+There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Eclipse etc. In addition, one could also use a text editor like notepad++ with .robot file extension to develop the robot tests.
+
+- In our metadatamanagement project to develop Robot tests we have used Pycharm IED with IntelliBot plugins. The IDE is specially designed for python based developers. The IntelliBot plugins leverage the robot keyword based development with proper syntext highlighting.
+
+    - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
+
+# Set up and Configure IDE
+
+ -  **Step 1:** Check if python already installed on your system
+  In Shell console Type: `python –version`
+  You should get a version number, else you should install python.
+  In order to run our tests with ExtendedSelenium2Library, we Need Python Version 2.7.x because it is written in Python 
+  2.7. In our project we have installed Python 2.7.14.
+    - **Set Environment variable for Python:**
+      `My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment`
+      `Variable >> System Variable>> Click on Path`
+      Add new variable for Python 2.7.x according to your installation directory. In my case i have
+      installed Python in C drive.
+      `C:\Python27`
+      `C:\Python27\Scripts`
+    - **Install Robot Framework:**
+
+       In Shell Type: `pip install robotframework`
+
+ - **Step 2:** This step applicable if we want to use Pycharm DIE with intellibot Plugin.
+
+     - **Install Pycharm:**
+
+       In this link (https://www.jetbrains.com/pycharm/download/#section=windows), please find
+       the Community Edition Pycharm (free edition) and install it in your machine.
+     - **Install Intellibot:**
+
+       Now start PyCharm and open: `File >> Settings >>Plugins>> Marketplace >>Type“Intellibot“`
+        `- Press “Install Plugin” button and restart PyCharm.`
+        - Now Pycharm and Intellibot both are installed to write tests in Robot Framework. 
+
+  - **Step 3:** Set up exact Python Interpreter for the Project.
+      Go to in your Pycharm DIE: `File >> Settings >> Project (you are working) >> Project`
+      `Interpreter>> Select Python 2.7`
+
+# Run Test in Pycharm:
+  - **Via Terminal:**
+
+    Pycharm comes with embedded terminal. One can write the command and run the Robot Tests.
+  - **Via Run Configuration:**
+
+    In order to run the tests which are needed frequently one can create the run configuration
+    accordingly.
+
+   - **Example:**
+     Let’s say I want to setup a run configuration for „Chrome Smoketest“.
+      - Go to the Pycharm IDE: `Run >> Edit Configuration>> Python >> Press „+“    `
+      `- Give a name of the run configuration e.g. „smoketest_chrome“`
+      - Give the Script Path to `„C:\Python27\Lib\site-packages\robot\run.py“.` We need the
+         robot run.py file in the script path.
+      - Give the Parameters to `„ -d target/test/robotframework/logs -v BROWSER:chrome –`
+        `include smoketest –exclude firefoxonly ./src/test/robotframework“` according to your
+        project source variable.
+      - Set the Python Interpreter to `„Python 2.7“`since we have set it as the interpreter for our
+        project.
+      - Set the working directory to `„C:\Users\Hossain\metadatamanagement“.` Adjust it
+        according to your project directory.
+      - Press` Apply and OK.`
+Now, one can find it nearer to the run icon and run it.
+
+
 
 # Useful links
 Robot Framework information every tester should read:
 - [Robot Framework User Guide](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 - [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)
+- [Intellibot Wiki](https://github.com/millennialmedia/intellibot/wiki)
+- [What editor for Robot Framework](http://laurent.bristiel.com/what-editor-for-robot-framework-test-cases/)
+- [Run Tests in Pycharm](https://stackoverflow.com/questions/27256070/running-tests-on-pycharm-using-robot-framework)
+- [Configuring Python Interpreter](https://stackoverflow.com/questions/27256070/running-tests-on-pycharm-using-robot-framework)

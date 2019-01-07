@@ -155,7 +155,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 75     || 27.11.2018 - 10.12.2018 || Let's be crazy || Entwickler: 40, Domänenexperten: 4 ||style="text-align:right"| 107 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+75%22 50]
 |-
-|style="text-align:right"| 76     || 11.12.2018 - 07.01.2018 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 ??]
+|style="text-align:right"| 76     || 11.12.2018 - 07.01.2018 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 46]
+|-
+|style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || ?? || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1080,3 +1082,21 @@ Die Retro ist ausgefallen :-(
 @René: Zukünftig bei größeren Dingen nicht Remote beauftragen
 
 @Till: Externe Impediments aushalten
+
+== Sprint 76 ==
+[[images/retros/Retro 76/20190107_163754.jpg]]
+@Robert, René: Nachhaken (ggf. x-fach) ob wirklich alles an uns übergeben wurde
+
+@Robert, René: Abwarten, was sich beim Thema CIO ergibt
+
+@René: Issue für Ostern einplanen
+
+@Robert: Eigene Velocity (Anzahl Punkte pro Sprint) bestimmen
+
+@alle: Vergleichen mit ähnlichen Stellen im Code und frühzeitig Lösungsansätze diskutieren, auch im Frontend Komponenten designen
+
+@alle: Leider aushalten, dass das Team schrumpft
+
+@Robert, René: Schätzungsverfahren diskutieren
+
+@Till: Mit René Task Repo diskutieren

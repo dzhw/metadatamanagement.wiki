@@ -157,7 +157,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 76     || 11.12.2018 - 07.01.2018 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 46]
 |-
-|style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || ?? || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 ??]
+|style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || Finalize shopping cart API and cockpit || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 ??]
 |}
 
 = Sprint Retrospektiven =

@@ -157,7 +157,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 76     || 11.12.2018 - 07.01.2018 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 46]
 |-
-|style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || Finalize shopping cart API and cockpit || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 ??]
+|style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || Finalize shopping cart API and cockpit || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 61]
+|-
+|style="text-align:right"| 78     || 22.01.2018 - 04.02.2018 || Finalize shopping cart API and cockpit (cntd.) || Entwickler: 27, Domänenexperten: 5 ||style="text-align:right"| 69 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+78%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1100,3 +1102,19 @@ Die Retro ist ausgefallen :-(
 @Robert, René: Schätzungsverfahren diskutieren
 
 @Till: Mit René Task Repo diskutieren
+
+== Sprint 77 ==
+[[images/retros/Retro 77/20190121_171456.jpg]]
+@all: Do not extent the scope of an issue during the Sprint
+
+@Hossain: Finish the cockpit issue today
+
+@Eddi: Read Elasticsearch fundamentals + discuss with René
+
+@all: Live with the fact that there is no money for an R student
+
+@Robert: Focus on application documentation
+
+@René: Support with testing
+
+@René: Get in touch with Daniel regarding the Product Owner

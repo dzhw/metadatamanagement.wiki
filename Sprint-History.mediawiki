@@ -159,7 +159,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || Finalize shopping cart API and cockpit || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 61]
 |-
-|style="text-align:right"| 78     || 22.01.2018 - 04.02.2018 || Finalize shopping cart API and cockpit (cntd.) || Entwickler: 27, Domänenexperten: 5 ||style="text-align:right"| 69 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+78%22 ??]
+|style="text-align:right"| 78     || 22.01.2018 - 04.02.2018 || Finalize shopping cart API and cockpit (cntd.) || Entwickler: 27, Domänenexperten: 5 ||style="text-align:right"| 69 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+78%22 51]
+|-
+|style="text-align:right"| 79     || 05.02.2018 - 18.02.2018 || Moonlight Shadow || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+79%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1118,3 +1120,21 @@ Die Retro ist ausgefallen :-(
 @René: Support with testing
 
 @René: Get in touch with Daniel regarding the Product Owner
+
+== Sprint 78 ==
+[[images/retros/Retro 78/20190204_144130.jpg]]
+@René: Think about a better process with Hoassain
+
+@Andy, René: Get in touch with the GF, regarding developer knowledge strategy
+
+@Christian: Being sick happens
+
+@all: Start with a small design discussion before implementation, don't hesitate to ask during implementation
+
+@Andy: Take part in the refinement
+
+@René: Create new issue with documentation bugs
+
+@Andy: Organize meeting with René, Daniel and Robert regarding Roberts tasks
+
+@René: Provide written feedback regarding documentation tasks, split up bigger documentation tasks

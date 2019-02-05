@@ -1123,7 +1123,7 @@ Die Retro ist ausgefallen :-(
 
 == Sprint 78 ==
 [[images/retros/Retro 78/20190204_144130.jpg]]
-@René: Think about a better process with Hoassain
+@René: Think about a better process with Hossain
 
 @Andy, René: Get in touch with the GF, regarding developer knowledge strategy
 

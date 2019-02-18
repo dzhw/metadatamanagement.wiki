@@ -161,7 +161,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 78     || 22.01.2018 - 04.02.2018 || Finalize shopping cart API and cockpit (cntd.) || Entwickler: 27, Domänenexperten: 5 ||style="text-align:right"| 69 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+78%22 51]
 |-
-|style="text-align:right"| 79     || 05.02.2018 - 18.02.2018 || Moonlight Shadow || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+79%22 34]
+|style="text-align:right"| 79     || 05.02.2018 - 18.02.2018 || Moonlight Shadow || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+79%22 36]
 |-
 |style="text-align:right"| 80     || 19.02.2018 - 04.03.2018 || Moonlight Shadow (contd.) + VFDB || Entwickler: 19, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+80%22 ??]
 |}

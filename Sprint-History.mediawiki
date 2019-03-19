@@ -165,7 +165,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 80     || 19.02.2018 - 04.03.2018 || Moonlight Shadow (contd.) + VFDB || Entwickler: 19, Domänenexperten: 4 ||style="text-align:right"| 63 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+80%22 32]
 |-
-|style="text-align:right"| 81     || 05.03.2018 - 18.03.2018 || Moonlight Shadow (contd. II) + VFDB || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 82 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+81%22 ??]
+|style="text-align:right"| 81     || 05.03.2018 - 18.03.2018 || Moonlight Shadow (contd. II) + VFDB || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 82 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+81%22 42]
+|-
+|style="text-align:right"| 82     || 05.03.2018 - 18.03.2018 || Moonlight Shadow (contd. III) + VFDB || Entwickler: 17, Domänenexperten: 2 ||style="text-align:right"| 39 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+82%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1153,3 +1155,25 @@ Die Retro ist ausgefallen :-(
 
 == Sprint 80 ==
 Retro ist ausgefallen :(
+
+== Sprint 81 ==
+[[images/retros/Retro 81/20190318_145437.jpg]]
+@Robert: Im Datenaufbereitungs-JF besprechen, dass Hilfe bei Datenaufbereitung fehlt
+
+@Andy: Mit Daniel besprechen, dass Datenaufbereitung ohne Hilfe schwierig ist
+
+@Robert: HIS einladen zur Anforderungsdiskussion bezüglich Git im geschützten Bereich
+
+@alle: Auf Ute bezüglich Usabilityausschreibung warten und zukünftig solche Dinge als MDM Issue bearbeiten
+
+@Robert: Sprich Daniel an
+
+@alle: Aushalten, dass Nachfolgeprojekt unklarer
+
+@Andy: Kritische Arbeitsplatzsituation von René mit GF besprechen
+
+@Eddi: Lösung testen bezüglich Raumsituation
+
+@René: Auf Inhalte bei Schätzungen bezüglich Effi2 fokussieren
+
+@Andy: Budgetfragen bei Effi2 beantworten

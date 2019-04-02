@@ -155,19 +155,21 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 75     || 27.11.2018 - 10.12.2018 || Let's be crazy || Entwickler: 40, Domänenexperten: 4 ||style="text-align:right"| 107 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+75%22 50]
 |-
-|style="text-align:right"| 76     || 11.12.2018 - 07.01.2018 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 46]
+|style="text-align:right"| 76     || 11.12.2018 - 07.01.2019 || Finalize the cockpit || Entwickler: 25, Domänenexperten: 4 ||style="text-align:right"| 97 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+76%22 46]
 |-
-|style="text-align:right"| 77     || 08.01.2018 - 21.01.2018 || Finalize shopping cart API and cockpit || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 61]
+|style="text-align:right"| 77     || 08.01.2019 - 21.01.2019 || Finalize shopping cart API and cockpit || Entwickler: 30, Domänenexperten: 5 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+77%22 61]
 |-
-|style="text-align:right"| 78     || 22.01.2018 - 04.02.2018 || Finalize shopping cart API and cockpit (cntd.) || Entwickler: 27, Domänenexperten: 5 ||style="text-align:right"| 69 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+78%22 51]
+|style="text-align:right"| 78     || 22.01.2019 - 04.02.2019 || Finalize shopping cart API and cockpit (cntd.) || Entwickler: 27, Domänenexperten: 5 ||style="text-align:right"| 69 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+78%22 51]
 |-
-|style="text-align:right"| 79     || 05.02.2018 - 18.02.2018 || Moonlight Shadow || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+79%22 36]
+|style="text-align:right"| 79     || 05.02.2019 - 18.02.2019 || Moonlight Shadow || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 64 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+79%22 36]
 |-
-|style="text-align:right"| 80     || 19.02.2018 - 04.03.2018 || Moonlight Shadow (contd.) + VFDB || Entwickler: 19, Domänenexperten: 4 ||style="text-align:right"| 63 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+80%22 32]
+|style="text-align:right"| 80     || 19.02.2019 - 04.03.2019 || Moonlight Shadow (contd.) + VFDB || Entwickler: 19, Domänenexperten: 4 ||style="text-align:right"| 63 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+80%22 32]
 |-
-|style="text-align:right"| 81     || 05.03.2018 - 18.03.2018 || Moonlight Shadow (contd. II) + VFDB || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 82 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+81%22 42]
+|style="text-align:right"| 81     || 05.03.2019 - 18.03.2019 || Moonlight Shadow (contd. II) + VFDB || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 82 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+81%22 42]
 |-
-|style="text-align:right"| 82     || 05.03.2018 - 18.03.2018 || Moonlight Shadow (contd. III) + VFDB || Entwickler: 17, Domänenexperten: 2 ||style="text-align:right"| 39 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+82%22 ??]
+|style="text-align:right"| 82     || 19.03.2019 - 01.04.2019 || Moonlight Shadow (contd. III) + VFDB || Entwickler: 17, Domänenexperten: 2 ||style="text-align:right"| 39 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+82%22 13]
+|-
+|style="text-align:right"| 83     || 02.04.2019 - 15.04.2019 || VFDB + Eastern || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 52 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+83%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1177,3 +1179,19 @@ Retro ist ausgefallen :(
 @René: Auf Inhalte bei Schätzungen bezüglich Effi2 fokussieren
 
 @Andy: Budgetfragen bei Effi2 beantworten
+
+== Sprint 82 ==
+[[images/retros/Retro 82/20190401_151220.jpg]]
+@Maika: Hinweis geben, wenn Du unsere Witze nicht verstehst.
+
+@Robert, René: Witze nach Hinweis erklären.
+
+@Eddi: Problem mit vielen Branches beobachten.
+
+@René: Mit Andy über Review-Stau sprechen.
+
+@René: Mit Andy über Eddies Verlängerung sprechen.
+
+@Robert: Beobachten, ob das Rausreißen weiter passiert, ggf. René dazuholen.
+
+@René: Testdeployment automatisieren.

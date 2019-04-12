@@ -96,4 +96,5 @@ Damit sind wir bei der aktuellen Architektur angekommen. Aber auch diese stellen
 2. AngularJS wurde von Google mittlerweile komplett neu implementiert. Das neue, auf Typescript basierende, Angular löst viele Probleme, die wir auch festgestellt haben, wie z.B. lange Startup-Zeiten des Clients durch Parsen und Initialisieren des Javascript-Codes.
 3. Multithreading zur Verarbeitung von HTTP-Requests ist ressourcenintensiv. [Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux) erscheint eine bessere Alternative.
 4. [Microservice Architekturen](https://de.wikipedia.org/wiki/Microservices) versprechen eine bessere Modularisierung des Backends. Momentan favorisieren wir allerdings [Modulithen](https://github.com/odrotbohm/moduliths).  
-5. Elasticsearch liefert nicht die gleichen Features wie die Google Search Engine, welche man auf der Google Cloud Platform dazubuchen könnte.
+5. Elasticsearch liefert nicht annähernd die gleichen Features (z.B. bessere Unterstützung der deutschen Sprache) wie die Google Search Engine, welche man auf der Google Cloud Platform dazubuchen könnte.
+6. Dateien (z.B. Berichte, Codebooks,...) werden aktuell in MongoDB's GridFS gespeichert. Ein skalierbarer Objektstorage (z.B. Amazon S3) mit Versionierung erscheint uns sinnvoller.

@@ -93,6 +93,7 @@ Da wir weder das Know-How noch die Zeit hatten, GUI-Komponenten selbst zu entwic
 
 Damit sind wir bei der aktuellen Architektur angekommen. Aber auch diese stellen wir schon in Frage:
 1. Die User Experiences wird von vielen kritisiert, da das MDM sich nicht in das Design der DZHW-Umsysteme integriert und auch nicht die Komplexität der Domäne vor dem Benutzer versteckt.
-2. Multithreading zur Verarbeitung von HTTP-Requests ist ressourcenintensiv. [Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux) erscheint eine bessere Alternative.
-3. [Microservice Architekturen](https://de.wikipedia.org/wiki/Microservices) versprechen eine bessere Modularisierung des Backends. Momentan favorisieren wir allerdings [Modulithen](https://github.com/odrotbohm/moduliths).  
-4. Elasticsearch liefert nicht die gleichen Features wie die Google Search Engine, welche man auf der Google Cloud Platform dazubuchen könnte.
+2. AngularJS wurde von Google mittlerweile komplett neu implementiert. Das neue, auf Typescript basierende, Angular löst viele Probleme, die wir auch festgestellt haben, wie z.B. lange Startup-Zeiten des Clients durch Parsen und Initialisieren des Javascript-Codes.
+3. Multithreading zur Verarbeitung von HTTP-Requests ist ressourcenintensiv. [Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux) erscheint eine bessere Alternative.
+4. [Microservice Architekturen](https://de.wikipedia.org/wiki/Microservices) versprechen eine bessere Modularisierung des Backends. Momentan favorisieren wir allerdings [Modulithen](https://github.com/odrotbohm/moduliths).  
+5. Elasticsearch liefert nicht die gleichen Features wie die Google Search Engine, welche man auf der Google Cloud Platform dazubuchen könnte.

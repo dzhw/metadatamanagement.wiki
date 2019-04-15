@@ -169,7 +169,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 82     || 19.03.2019 - 01.04.2019 || Moonlight Shadow (contd. III) + VFDB || Entwickler: 17, Domänenexperten: 2 ||style="text-align:right"| 39 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+82%22 13]
 |-
-|style="text-align:right"| 83     || 02.04.2019 - 15.04.2019 || VFDB + Eastern || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 52 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+83%22 ??]
+|style="text-align:right"| 83     || 02.04.2019 - 15.04.2019 || VFDB + Eastern || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 52 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+83%22 34]
+|-
+|style="text-align:right"| 84     || 16.04.2019 - 29.04.2019 || ?? || Entwickler: 10, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+84%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1195,3 +1197,19 @@ Retro ist ausgefallen :(
 @Robert: Beobachten, ob das Rausreißen weiter passiert, ggf. René dazuholen.
 
 @René: Testdeployment automatisieren.
+
+== Sprint 83 ==
+[[images/retros/Retro 83/20190415_141241.jpg]]
+@Andy, Daniel: Konsequenzen aus Einmannentwicklung bewusst machen
+
+@René: Issue für Domänenmodelldiskussion einplanen
+
+@Maika: Abwarten mit praktischer Anwendung, Issue ist auf dem Weg
+
+@Robert, René: Auch Praktikanten von Anfang an in Scrum integrieren
+
+@Robert: Aushalten, dass viele "wichtige" Dinge gleichzeitig kommen, sollte im kommenden Sprint besser werden
+
+@Robert: Andy darauf ansprechen, Meetings ggf. verlassen zu dürfen
+
+@Robert: Git auf Jour-Fixe-Tagesordnung setzen

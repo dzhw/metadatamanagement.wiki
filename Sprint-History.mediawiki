@@ -171,7 +171,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 83     || 02.04.2019 - 15.04.2019 || VFDB + Eastern || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 52 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+83%22 34]
 |-
-|style="text-align:right"| 84     || 16.04.2019 - 29.04.2019 || ?? || Entwickler: 10, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+84%22 ??]
+|style="text-align:right"| 84     || 16.04.2019 - 29.04.2019 || Microverse || Entwickler: 10, Domänenexperten: 4 ||style="text-align:right"| 60 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+84%22 ??]
 |}
 
 = Sprint Retrospektiven =

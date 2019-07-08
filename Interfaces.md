@@ -56,22 +56,3 @@ The ins 2 Folder has the question 5, where the question has multiple images with
 
 ## Related Publication Import
 Globally (independent of any DataAcquisitionProject) it is possible to import Related Publication from CITAVI by exporting an excel (.xls) from CITAVI and importing it in our system. The following example file shows the format of the **excel file** (in the second line you will see the names of the fields from CITAVI) which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xls)
-
-## Dataset Report
-
-### Tex Template Zip Structure
-A full functional example of the tex template can be found in the https://github.com/dzhw/metadatamanagement-io under datasetreport.
-
-The templates are a combination of Latex and Freemarker. Freemarker scripts will be interpreted and replaced by the metadatamanagement backend server.
-
-The zip structure is as follows:
-```
-TemplateExample.zip
- |--Introduction.tex
- |--Main.tex
- |--References.bib
- |--variables
-         |--variable.tex
-```
-
-You find more information about the Dataset Report Generation here: https://github.com/dzhw/metadatamanagement/wiki/Tex-Template

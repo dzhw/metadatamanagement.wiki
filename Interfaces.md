@@ -7,8 +7,7 @@ Notice: all upload files have to be encoded in UTF8. At the moment you only can 
 - [Variable Import](#variable-import)
 - [Question Import](#question-import)
 - [Related Publication Import](#related-publication-import)
-- [Dataset Report](#dataset-report)
-	- [Tex Template Zip Structure](#tex-template-zip-structure)
+
 
 <!-- /TOC -->
 

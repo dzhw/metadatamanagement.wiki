@@ -178,6 +178,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 86     || 25.06.2019 - 08.07.2019 || Automating dataset reports || Entwickler: 20, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+86%22 26]
 |-
 |style="text-align:right"| 88, 89 || 23.07.2019 - 19.08.2019 || Fix Safari Bugs, Add public API || Entwickler: 30, Domänenexperten: 6 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+89%22 44]
+|-
+|style="text-align:right"| 90     || 20.08.2019 - 02.09.2019 || Minor fixes, Safari for Publishers || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+90%22 13]
 |}
 
 = Sprint Retrospektiven =
@@ -1234,3 +1236,6 @@ Retro fand im kleinen Rahmen zwischen Robert, Andy und René statt.
 
 == Sprint 89 ==
 Retro fand im kleinen Rahmen zwischen Robert und René statt.
+
+== Sprint 90 ==
+Retro ist ausgefallen.

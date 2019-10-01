@@ -180,6 +180,10 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 88, 89 || 23.07.2019 - 19.08.2019 || Fix Safari Bugs, Add public API || Entwickler: 30, Domänenexperten: 6 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+89%22 44]
 |-
 |style="text-align:right"| 90     || 20.08.2019 - 02.09.2019 || Minor fixes, Safari for Publishers || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+90%22 13]
+|-
+|style="text-align:right"| 91     || 03.09.2019 - 16.09.2019 || Hiding shadow copies || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+91%22 20]
+|-
+|style="text-align:right"| 92     || 17.09.2019 - 30.09.2019 || Upgrade elasticsearch, fix safari || Entwickler: 24, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+91%22 13]
 |}
 
 = Sprint Retrospektiven =
@@ -1239,3 +1243,18 @@ Retro fand im kleinen Rahmen zwischen Robert und René statt.
 
 == Sprint 90 ==
 Retro ist ausgefallen.
+
+== Sprint 91 ==
+Retro fand im kleinen Rahmen zwischen Robert, René und Andy statt.
+
+== Sprint 92 ==
+[[images/retros/Retro 92/20190930_142348.jpg]]
+@Andy: Über Zugriff auf René beschweren
+
+@alle: Kulturwandel herbeiführen
+
+@Andy: Stärker priorisieren
+
+@Ute: Lessons learned issues (aus Usabilitystudie) eröffnen und an alle schicken
+
+@Michael: Einarbeitung aushalten

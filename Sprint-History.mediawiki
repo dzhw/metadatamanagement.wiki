@@ -183,7 +183,11 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 91     || 03.09.2019 - 16.09.2019 || Hiding shadow copies || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+91%22 20]
 |-
-|style="text-align:right"| 92     || 17.09.2019 - 30.09.2019 || Upgrade elasticsearch, fix safari || Entwickler: 24, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+91%22 13]
+|style="text-align:right"| 92     || 17.09.2019 - 30.09.2019 || Upgrade elasticsearch, fix safari || Entwickler: 24, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+92%22 13]
+|-
+|style="text-align:right"| 93     || 01.10.2019 - 14.10.2019 || Design data package search || Entwickler: 28, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+93%22 33]
+|-
+|style="text-align:right"| 94     || 15.10.2019 - 28.10.2019 || Start implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| 55 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+94%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1258,3 +1262,11 @@ Retro fand im kleinen Rahmen zwischen Robert, René und Andy statt.
 @Ute: Lessons learned issues (aus Usabilitystudie) eröffnen und an alle schicken
 
 @Michael: Einarbeitung aushalten
+
+== Sprint 93 ==
+[[images/retros/Retro 93/20191014_144124.jpg]]
+@René, Michael: Konsequent auslagern in neue Issues um Testbarkeit zu gewährleisten
+
+@René: Mittag essen!
+
+@René: Mehr kurzfristige Minirefinements organisieren

@@ -187,7 +187,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 93     || 01.10.2019 - 14.10.2019 || Design data package search || Entwickler: 28, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+93%22 33]
 |-
-|style="text-align:right"| 94     || 15.10.2019 - 28.10.2019 || Start implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| 55 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+94%22 ??]
+|style="text-align:right"| 94     || 15.10.2019 - 28.10.2019 || Start implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| 55 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+94%22 30]
+|-
+|style="text-align:right"| 95     || 29.10.2019 - 11.11.2019 || ?? || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+95%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1270,3 +1272,14 @@ Retro fand im kleinen Rahmen zwischen Robert, René und Andy statt.
 @René: Mittag essen!
 
 @René: Mehr kurzfristige Minirefinements organisieren
+
+== Sprint 94 ==
+[[images/retros/Retro 94/20191028_141619.jpg]]
+@Ute: Für 2020 Training als Ziel einfordern
+
+@Robert: "verlorene" Forschungszeit nachholen
+
+@Andy: Aushalten, das Freelancer wieder gehen
+@René: Das Thema nächste Woche ansprechen
+
+@René: Agile Subkultur genießen, nicht aufgeben und mehr Geduld haben

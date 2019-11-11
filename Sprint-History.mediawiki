@@ -189,7 +189,7 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 94     || 15.10.2019 - 28.10.2019 || Start implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| 55 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+94%22 30]
 |-
-|style="text-align:right"| 95     || 29.10.2019 - 11.11.2019 || ?? || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+95%22 ??]
+|style="text-align:right"| 95     || 29.10.2019 - 11.11.2019 || Continue implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| 50 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+95%22 27]
 |}
 
 = Sprint Retrospektiven =
@@ -1283,3 +1283,7 @@ Retro fand im kleinen Rahmen zwischen Robert, René und Andy statt.
 @René: Das Thema nächste Woche ansprechen
 
 @René: Agile Subkultur genießen, nicht aufgeben und mehr Geduld haben
+
+== Sprint 95 ==
+[[images/retros/Retro 95/20191111_140722.jpg]]
+@alle: Fokussieren auf FDZ

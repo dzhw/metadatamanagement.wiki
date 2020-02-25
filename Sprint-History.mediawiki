@@ -194,6 +194,10 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 96     || 12.11.2019 - 25.11.2019 || Continue implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+96%22 3]
 |-
 |style="text-align:right"| 97     || 26.11.2019 - 27.01.2020 || Finalize implementing the new design || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+97%22 75]
+|-
+|style="text-align:right"| 98     || 28.01.2020 - 24.02.2020 || Clean up the frontend, add info I's || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+98%22 24]
+|-
+|style="text-align:right"| 99     || 25.02.2020 - 23.03.2020 || Remove unrequired features, add markdown || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 41 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+99%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1297,3 +1301,8 @@ Retro ist ausgefallen.
 
 == Sprint 97 ==
 Retro ist ausgefallen.
+
+== Sprint 98 ==
+[[images/retros/Retro 98/20200224_164724.jpg]]
+
+Wir haben keine ToDos festgehalten.

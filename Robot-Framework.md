@@ -1,5 +1,5 @@
 # Introduction
-We use Robot Framework as a tool to test the web app. Currently the test object is the [dev stage](https://metadatamanagement-dev.cfapps.io/).
+We use Robot Framework as a tool to test the web app. Currently the test object is the [dev stage](https://dev.metadata.fdz.dzhw.eu/).
 
 # Browser
 The web app is tested in the following browsers:
@@ -50,7 +50,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
  -  **Step 1:** Check if python already installed on your system
   In Shell console Type: `python –version`
   You should get a version number, else you should install python.
-  In order to run our tests with ExtendedSelenium2Library, we Need Python Version 2.7.x because it is written in Python 
+  In order to run our tests with ExtendedSelenium2Library, we Need Python Version 2.7.x because it is written in Python
   2.7. In our project we have installed Python 2.7.14.
     - **Set Environment variable for Python:**
       `My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment`
@@ -73,7 +73,7 @@ There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Ecl
 
        Now start PyCharm and open: `File >> Settings >>Plugins>> Marketplace >>Type“Intellibot“`
         `- Press “Install Plugin” button and restart PyCharm.`
-        - Now Pycharm and Intellibot both are installed to write tests in Robot Framework. 
+        - Now Pycharm and Intellibot both are installed to write tests in Robot Framework.
 
   - **Step 3:** Set up exact Python Interpreter for the Project.
       Go to in your Pycharm DIE: `File >> Settings >> Project (you are working) >> Project`

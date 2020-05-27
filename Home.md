@@ -13,10 +13,9 @@ Our development environment which contains the latest features is currently acce
   * [Product Backlog](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22)
   * [[Sprint History]]
   * [[Definition of Done]]
-  * [[Impediments]]
 * Architecture
   * [[Context Diagram]]
-  * [[System Architecture]]
+  * [[Architektur]]
 * Domain
   * [[Domain Model]]
   * [[Field Description]]
@@ -29,7 +28,6 @@ Our development environment which contains the latest features is currently acce
   * [[CI Pipeline]]
   * [[Release Management]]
   * [[Robot Framework]]
-  * [[Atom Packages]]
 ***
 **User Docs**
 * [[ID-Generation]]

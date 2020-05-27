@@ -2,7 +2,7 @@
 Dieses Dokument gibt zuerst einen Überblick über die aktuelle Architektur des MDM. Anschließend wird auf die wichtigsten Evolutionsschritte eingegangen, um einen Eindruck zu vermitteln, wie wir zu der aktuellen Architektur gekommen sind.  
 
 ## Aktuelle Architektur
-Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenspeicherung, Suche und Kommunikation mit dem Benutzer.
+Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service) und Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer.
 
 [[images/architecture/overview.JPG]]
 
@@ -11,43 +11,55 @@ Der Client ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki
 
 [Angular Ressourcen](https://docs.angularjs.org/api/ngResource/service/$resource) bilden eine Fassade für die Kommunikation mit dem HTTP-server.
 
-### Backend aka. Server
-Der Server ist eine [12-factor-app](https://12factor.net/) welche [Spring Boot (ein Java-Framework)](https://spring.io/projects/spring-boot) und [Cloudfoundry (eine Plattform für skalierbare Webanwendungen)](https://www.cloudfoundry.org/) nutzt, um die 12 Faktoren in einer Java Anwendung zu implementieren.
+### Server
+Der Server ist eine [12-factor-app](https://12factor.net/) welche [Spring Boot (ein Java-Framework)](https://spring.io/projects/spring-boot) und Docker nutzt, um die 12 Faktoren in einer Java Anwendung zu implementieren.
 
-Der Server Prozess ist ein Java-Prozess, der eine JSON-over-HTTP API (manchmal auch REST-API genannt) für die Kommunikation mit dem Client anbietet. Die REST-API wird aktuell mit [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) realisiert, was zur Folge hat, dass der Server jeden Request in einem separaten Thread abarbeitet. Zur Benutzerauthentifizierung wird OAuth2 verwendet, welches mit [Spring Security](https://spring.io/projects/spring-security) implementiert wurde.
+Der Server Prozess ist ein containerisierter Java-Prozess, der eine JSON-over-HTTP API (manchmal auch REST-API genannt) für die Kommunikation mit dem Client anbietet. Die REST-API wird aktuell mit [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) realisiert, was zur Folge hat, dass der Server jeden Request in einem separaten Thread abarbeitet. Zur Benutzerauthentifizierung wird OAuth2 verwendet, welches mit [Spring Security](https://spring.io/projects/spring-security) implementiert wurde.
 
-Der Server Prozess ist zustandslos und kann dadurch sehr einfach horizontal hoch bzw. runter skaliert werden, indem einfach mehrere Instanzen gestartet bzw. gestoppt werden. Um die Containerisierung der Java-Anwendung, müssen wir uns dank Cloudfoundries Buildpacks nicht selber kümmern. Die Containerinstanzen werden von Cloudfoundry automatisch neugestartet falls sie nicht mehr "gesund" sind, d.h. wenn sie auf spezielle HTTP Request nicht in einer vorgegebenen Zeit mit einem vorgegebenen Wert antworten.  
+Der Server Prozess ist zustandslos und kann dadurch sehr einfach horizontal skaliert werden, indem einfach mehrere Instanzen gestartet bzw. gestoppt werden. Die Laufzeitumgebung für den Server Prozess (Platform-as-a-Service) ist ein [AWS Fargate Cluster](https://aws.amazon.com/de/fargate/). Da Fargate die Containerisierung nicht für uns übernimmt (im Gegensatz zu Cloudfoundry), erzeugen wir während des Buildprozesses ([TravisCI](https://travis-ci.org/github/dzhw/metadatamanagement)) ein Containerimage und deployen dies zur [Amazon ECR](https://aws.amazon.com/de/ecr/).
 
-Der Loadbalancer von Cloudfoundry übernimmt außerdem automatisch die Verteilung der HTTP-Requests auf die unterschiedlichen Containerinstanzen. Zusätzlich übernimmt er das SSL-Offloading.
+Produktiv laufen aktuell 3 Containerinstanzen, die auf HTTP-Requests reagieren und eine Instanz, die regelmäßige Hintergrundaufgaben erledigt. Die Containerinstanzen werden von AWS automatisch neugestartet falls sie nicht mehr "gesund" sind, d.h. wenn sie auf spezielle HTTP Request nicht in einer vorgegebenen Zeit mit einem vorgegebenen Wert antworten.  
 
-Für die Fehleranalyse sammelt Cloudfoundries Loggregator automatisch die Logausgaben aller Server Instanzen ein. Metriken über CPU-Last, Memoryverbrauch, etc. sowie eigene Metriken werden von Pivotals Cloudfoundry Instanz (Pivotal Web Services) ebenfalls von den Containerinstanzen für die Fehleranalyse eingesammelt.
+Der Loadbalancer von AWS übernimmt außerdem die Verteilung der HTTP-Requests auf die unterschiedlichen Containerinstanzen. Zusätzlich übernimmt er das SSL-Offloading.
 
-Intern ist die Java Anwendung wie eine klassische Spring Anwendung strukturiert, d.h. es gibt fachliche Slices abgeleitet von den [Aggregates (Studie, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation)](https://martinfowler.com/bliki/DDD_Aggregate.html) der Anwendung und technische Schichten (Web bzw. REST, Service, Repository).
+Für die Fehleranalyse sammelt [AWS Cloudwatch](https://aws.amazon.com/de/cloudwatch/) die Logausgaben aller Server Instanzen ein. Metriken über CPU-Last, Memoryverbrauch, etc. sowie eigene Metriken werden von AWS Cloudwatch ebenfalls von den Containerinstanzen für die Fehleranalyse eingesammelt.
+
+Es gibt drei stages:
+ - dev (für Entwickler, kontinuierlich deployed)
+ - test (für UAT (User Acceptance Tests))
+ - prod
+
+Das folgende Bild zeigt die beteiligten Komponenten des dev-Systems:
+[[images/architecture/aws_components_overview.png]]
+
+Die AWS-Ressourcen werden mit [Terraform](https://www.terraform.io/) für alle drei Stages verwaltet.
+
+Intern ist die Java Anwendung wie eine klassische Spring Anwendung strukturiert, d.h. es gibt fachliche Slices abgeleitet von den [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) der Anwendung und technische Schichten (Web bzw. REST, Service, Repository).
 
 ### Externe Dienste
-Die Containerinstanzen nutzen die folgenden externen Dienste für Datenspeicherung, Suche und Kommunikation mit dem Benutzer.
+Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service) und Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer.
 
 #### MongoDB
-[MongoDB](https://docs.mongodb.com/) ist unsere primärer Datenstore, welcher eine normalisierte Form unserer [Aggregates (Studie, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation)](https://martinfowler.com/bliki/DDD_Aggregate.html) persistiert.  
+[MongoDB](https://docs.mongodb.com/) ist unsere primärer Datenstore, welcher eine normalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) persistiert. MongoDB-as-a-Service wird uns zur Verfügung gestellt von [Scalegrid](https://scalegrid.io/).
 
 #### Elasticsearch
-[Elasticsearch](https://www.elastic.co/de/products/elasticsearch) ist unser sekundärer Datenstore, welcher eine stark denormalisierte Form unserer [Aggregates (Studie, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation)](https://martinfowler.com/bliki/DDD_Aggregate.html) indiziert, um dem Benutzer eine performante Suche auch über die Aggregatsgrenzen hinweg zu erlauben.
+[Elasticsearch](https://www.elastic.co/de/products/elasticsearch) ist unser sekundärer Datenstore, welcher eine stark denormalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) indiziert, um dem Benutzer eine performante Suche auch über die Aggregatsgrenzen hinweg zu erlauben. Elasticsearch-as-a-Service wird uns zur Verfügung gestellt von [Elastic](https://www.elastic.co/de/).
 
 #### E-Mail
-Der Server nutzt [SendGrid](https://sendgrid.com/) um den Benutzern HTML-E-Mails zu senden. Diese Mails werden mit [Thymeleaf (eine Template Engine für HTML Dokumente)](https://www.thymeleaf.org/) erstellt.
+Der Server nutzt [Amazon SES](https://aws.amazon.com/de/ses/) um den Benutzern HTML-E-Mails via SMTP zu senden. Diese Mails werden mit [Thymeleaf (eine Template Engine für HTML Dokumente)](https://www.thymeleaf.org/) serverseitig gerendert.
 
 #### RabbitMQ
-Der Server nutzt [RabbitMQ](https://www.rabbitmq.com/) als [Message Broker](https://en.wikipedia.org/wiki/Message_broker) um (administrative) Nachrichten via [WebSockets](https://developer.mozilla.org/de/docs/WebSockets) an alle Benutzer zu senden.
+Der Server nutzt [RabbitMQ](https://www.rabbitmq.com/) als [Message Broker](https://en.wikipedia.org/wiki/Message_broker) um (administrative) Nachrichten via [WebSockets](https://developer.mozilla.org/de/docs/WebSockets) an alle Benutzer zu senden. RabbitMQ-as-a-Service wird uns zur Verfügung gestellt von [CloudAMQP](https://www.cloudamqp.com/).
 
 #### da|ra
-Wir nutzen [da|ra's](https://www.da-ra.de/home/) XML-API um DOIs für unsere Studien bei jedem Release zu registrieren. Um ein da|ra-konformes XML aus unseren Metadaten zu erzeugen, nutzen wir [Freemarker](https://freemarker.apache.org/).
+Wir nutzen [da|ra's](https://www.da-ra.de/home/) XML-API um DOIs für unsere Datenpakete bei jedem Release zu registrieren. Um ein da|ra-konformes XML aus unseren Metadaten zu erzeugen, nutzen wir [Freemarker](https://freemarker.apache.org/).
 
 ## Architekturevolution
 Im Folgenden wird beschrieben, wie die aktuelle Architektur des MDM schrittweise entstanden ist.
 
 ### Projektstart (Evolutionsschritt 0)
 Zu Projektbeginn waren bereits die folgenden Entscheidungen getroffen:
-1. Teamstruktur: 3 Java-Entwickler (2x Junior, 1x Senior) und ein quantitativen (technikaffiner) Sozialwissenschaftler
+1. Teamstruktur: 3 Java-Entwickler (2x Junior, 1x Senior) und ein quantitativer (technikaffiner) Sozialwissenschaftler
 2. Scrum als Vorgehensmodell
 3. DevOps (You Build it, you run it!)
 4. Keine (personenbezogenen) Befragungsdaten im System, um Datenschutzproblemen aus dem Weg zu gehen
@@ -55,13 +67,13 @@ Zu Projektbeginn waren bereits die folgenden Entscheidungen getroffen:
 6. Die Anzahl an Benutzern des Systems und die Menge der Daten waren nicht abschätzbar, beides soll langfristig gesehen steigen
 
 ### Evolutionsschritt 1
-Auf Grund der Teamgröße und der DevOps Forderung, wurde gleich auf Spring Boot und Pivotal Web Services (eine Cloudfoundry Instanz) gesetzt, weil dies im Java-Umfeld die kompletteste Lösung für die Implementierung und den professionellen Betrieb eines HTTP- Servers war.
+Auf Grund der Teamgröße und der DevOps Forderung, wurde gleich auf Spring Boot und Pivotal Web Services (eine Cloudfoundry Instanz) gesetzt, weil dies im Java-Umfeld die kompletteste Lösung für die Implementierung und den professionellen Betrieb eines HTTP-Servers war.
 
 Da die Suche von Metadaten eine zentrale Anforderung an das System war wurde Elasticsearch als Datenbank ausgewählt. Der Einarbeitungsaufwand in den professionellen Betrieb von Elasticsearch erschien uns jedoch zu groß, daher buchten wir bei Pivotal Web Services eine kostenlose Entwicklerinstanz dazu.
 
 Als Frontendtechnologie entschieden wir uns gleich gegen JSF, weil wir damit bereits in früheren Projekten schlechte Erfahrungen gemacht haben. Spring propagierte damals Thymeleaf für das serverseitige Rendern von HTML-Seiten, also starteten wir damit. Twitters Bootstrap wurde als CSS Framework verwendet, da wir kein Know-How und dementsprechend keine Zeit für GUI-Design hatten. Da wir auch kein großes Know-How in Javascript hatten entschieden wir uns möglichst wenig Javascript einzusetzen.
 
-Als Entwicklungsplattform wurde von Anfang an Github als Versionsverwaltungssystem und Travis CI für Continous Integration verwendet.  
+Als Entwicklungsplattform wurde von Anfang an Github als Versionsverwaltungssystem und [TravisCI](https://travis-ci.org/github/dzhw/metadatamanagement) für Continous Integration verwendet.  
 
 Dank SCRUM stellten wir die verwendeten Technologien früh in Frage und bemerkten folgendes:
 1. Da wir nicht nur eine Metadatensuche, sondern auch eine Metadatenerfassung brauchten, reichte serverseitiges Rendern nicht mehr aus.  Wir mussten den aktuellen Zustand des Clients immer wieder zwischen Client und Server Hin- und Herübertragen, damit Thymeleaf die Seite in dem richtigen Zustand erzeugte (z.B. vom Benutzer hinzugefügte Formularfelder, offene Menüs,...).
@@ -76,7 +88,7 @@ Als Alternativen für das serverseitige Rendern von HTML booten sich damals Angu
 JHipster generierte uns also einen zustandslosen Server mit PostgreSQL-Anbindung und AngularJS Client. Die Elasticsearch-Integration mussten wir selbst implementieren.
 
 Wieder dank SCRUM stellten wir auch diese Technologien in Frage, nachdem wir den generierten Technologiestack verstanden hatten:
-1. Da wir uns bei der Metadatenerfassung zu erst auf die Variablen konzentrierten, wurde uns das Mapping dieser Objekte auf die relationale PostgreSQL Datenbank schnell zu aufwändig und erschien uns auch unnötig. Variablen sind nämlich ein relativ komplexes [Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) mit vielen Teilobjekten sind.
+1. Da wir uns bei der Metadatenerfassung zuerst auf die Variablen konzentrierten, wurde uns das Mapping dieser Objekte auf die relationale PostgreSQL Datenbank schnell zu aufwändig und erschien uns auch unnötig. Variablen sind nämlich ein relativ komplexes [Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) mit vielen Teilobjekten.
 2. Das automatisierte Testen des Clients wurde immer wichtiger und nur das Testen des Javascript-Codes ohne die View genügte uns nicht, zumal diese Art der Unittest für Java-Entwickler eine schwierige Hürde waren, was hauptsächlich an der ereignisgesteuerten Verarbeitung von Javascript lag.
 
 ### Evolutionsschritt 3
@@ -90,6 +102,11 @@ Die Benutzeroberfläche war allerdings immer noch eine Baustelle:
 
 ### Evolutionsschritt 4
 Da wir weder das Know-How noch die Zeit hatten, GUI-Komponenten selbst zu entwickeln, entschieden wir uns für Angular Material, was viele Komponenten mitlieferte.
+
+### Evolutionsschritt 5
+Da die Platform für unsere Server Container (Pivotal Web Services) lediglich in den USA zur Verfügung gestellt wird und das DZHW Interesse hat, Know-How bei einem großen Cloudprovider aufzubauen, entschieden wir uns für einen Umzug von Pivotal Web Services zu AWS Fargate in Frankfurt.
+
+Verglichen mit Pivotal Web Services haben wir jetzt zwar mehr Aufwand, können dank Terraform allerdings die benötigte Infrastruktur bei AWS deklarativ und versionskontrolliert verwalten.
 
 Damit sind wir bei der aktuellen Architektur angekommen. Aber auch diese stellen wir schon in Frage:
 1. Die User Experiences wird von vielen kritisiert, da das MDM sich nicht in das Design der DZHW-Umsysteme integriert und auch nicht die Komplexität der Domäne vor dem Benutzer versteckt.

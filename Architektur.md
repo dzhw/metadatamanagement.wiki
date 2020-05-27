@@ -24,7 +24,7 @@ Der Loadbalancer von AWS übernimmt außerdem die Verteilung der HTTP-Requests a
 
 Für die Fehleranalyse sammelt [AWS Cloudwatch](https://aws.amazon.com/de/cloudwatch/) die Logausgaben aller Server Instanzen ein. Metriken über CPU-Last, Memoryverbrauch, etc. sowie eigene Metriken werden von AWS Cloudwatch ebenfalls von den Containerinstanzen für die Fehleranalyse eingesammelt.
 
-Es gibt drei stages:
+Es gibt drei Stages:
  - dev (für Entwickler, kontinuierlich deployed)
  - test (für UAT (User Acceptance Tests))
  - prod

@@ -1,7 +1,7 @@
 # MetadataManagement Wiki
-Welcome to the Wiki of the MetadataManagement platform of our Research Data Center (RDC)!
+Welcome to the Wiki of the MDM (MetaDataManagement) of our Research Data Center (RDC)!
 
-This Wiki contains documentation for developers of the MetadataManagement platform as well as for users of the MetadataManagement platform.
+This Wiki contains documentation for developers of the MDM platform as well as for users of the MetadataManagement platform.
 
 Our development environment which contains the latest features is currently accessible here: https://dev.metadata.fdz.dzhw.eu
 

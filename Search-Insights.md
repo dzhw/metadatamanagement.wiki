@@ -14,7 +14,7 @@ The following list describes all fields of all sub documents. These fields are u
   - sponsor
   - surveySeries
   - title
-  - authors
+  - projectContributors
   - doi
   - surveyDesign
 - Survey Sub Document:
@@ -86,7 +86,7 @@ To summarize: For each word which the user typed in and which is present in one 
   - surveyDesign (super)
   - surveyDataType (super)
   - id (major)
-  - authors (major)
+  - projectContributors (major)
   - description (minor)
 - Survey Search
   - title (major)

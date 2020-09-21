@@ -5,9 +5,9 @@ This document describes which fields of our domain model are used for **matching
 For each domain object all fields (german and english ones) plus some fields from related domain objects (see [Sub Documents](#sub-documents)) are used for **matching**. For our search the words the user types in have to match "exactly" (case insensitive) but not in order.
 
 ## Sub Documents
-The following list describes all fields of all sub documents. These fields are used for **matching** in addition to the fields of the domain object itself. (e.g. When you search for variables and type 'dzhw' it will match many variables cause the institution of most Study Sub Documents is 'DZHW' and is copied into each Variable of the study).
+The following list describes all fields of all sub documents. These fields are used for **matching** in addition to the fields of the domain object itself. (e.g. When you search for variables and type 'dzhw' it will match many variables cause the institution of most Data Package Sub Documents is 'DZHW' and is copied into each Variable of the data üpackage).
 
-- Study Sub Document:
+- Data Package Sub Document:
   - id
   - dataAcquisitionProjectId
   - institution
@@ -21,7 +21,7 @@ The following list describes all fields of all sub documents. These fields are u
   - id
   - dataAcquisitionProjectId
   - number
-  - population **(only used for search of studies, no other objects)**
+  - population **(only used for search of data packages, no other objects)**
   - surveyMethod
   - title
   - fieldPeriod
@@ -69,10 +69,10 @@ The following list describes all fields of all sub documents. These fields are u
   - language
 
 ## Scoring
-By now we have described how we find matches for the words the user typed into our search box. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for studies and types 'absolventen' then all Studies having 'absolventen' in the title receive a reward (of one Point in this case).
+By now we have described how we find matches for the words the user typed into our search box. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for data packages and types 'absolventen' then all Studies having 'absolventen' in the title receive a reward (of one Point in this case).
 
 We have three levels of rewards:
-1. Super (10 Points): For fields like study.surveyDesign (search for 'dzhw querschnitt') which have to overtake other matches.
+1. Super (10 Points): For fields like dataPackage.surveyDesign (search for 'dzhw querschnitt') which have to overtake other matches.
 2. Major (1 Point): For all fields used in the top section of our search result cards. These fields should be relevant to identify a domain object.
 3. Minor (0.1 Point): For all fields used in the lower section of our search result cards. These fields usually give further explanations.
 

@@ -22,20 +22,20 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |Dara sequence|dara Property|MDM Field|MDM derived from ... |dara Appendix|
 |:---|:---|:---|:---|:---|
 |1|resouceType|---|---|4.1.1|
-|3.1|resourceIdentifier|study.doi|---|---|
+|3.1|resourceIdentifier|dataPackage.doi|---|---|
 |3.2|currentVersion|release.version|---|---|
 |4.1.1|language|---|Given by I18nString|---|---|
-|4.1.2|titleName|study.title|---|---|
-|7.1.1.1|firstName|study.projectContributors.firstName|---|---|
-|7.1.1.2|middleName|study.projectContributors.middleName|---|---|
-|7.1.1.3|lastName|study.projectContributors.lastName|---|---|
-|7.1.2.1|institutionName|study.institution|---|---|
-|8.1.|dataUrl|---|Prod. URL + study.id|---|
-|9|doiProposal|study.doi|---|---|
+|4.1.2|titleName|dataPackage.title|---|---|
+|7.1.1.1|firstName|dataPackage.projectContributors.firstName|---|---|
+|7.1.1.2|middleName|dataPackage.projectContributors.middleName|---|---|
+|7.1.1.3|lastName|dataPackage.projectContributors.lastName|---|---|
+|7.1.2.1|institutionName|dataPackage.institution|---|---|
+|8.1.|dataUrl|---|Prod. URL + dataPackage.id|---|
+|9|doiProposal|dataPackage.doi|---|---|
 |10.1|date|release.date|---|---|
 |13.1|availabilityControlled|---|---|4.1.3|
 |20.1.1|language|---|Given by I18nString|---|
-|20.1.2|freetext|study.description|---|---|
+|20.1.2|freetext|dataPackage.description|---|---|
 |20.1.3|type|---|---|4.1.4|
 |22.1.1|language|---|Given by I18nString|---|
 |22.1.2|sampled|survey.population*|---|---|
@@ -43,7 +43,7 @@ Here is an XML for a DOI Registration with just the required field for Version 4
 |23.1.2|method|survey.sample*|---|---|
 |24.1.1.1.1|date|survey.fieldPeriod.start|---|---|
 |24.1.1.2.1|date|survey.fieldPeriod.end|---|---|
-|27.1.2.1|institutionName|study.sponsor|---|---|
+|27.1.2.1|institutionName|dataPackage.sponsor|---|---|
 |28.1.2.1.1|language|---|Given by I18nString|---|
 |28.1.2.1.2|freeText|survey.surveyMethod|---|---|
 |29.1.2|unitType|---|---|4.1.8|

@@ -5,7 +5,7 @@ The following pictures show a draft of all views which we are going to implement
 
 - [Search](#search)
 - [Related Publication Details](#related-publication-details)
-- [Study Details](#study-details)
+- [Data Package Details](#data-package-details)
 - [Variable Details](#variable-details)
 - [Survey Details](#survey-details)
 - [Question Details](#question-details)

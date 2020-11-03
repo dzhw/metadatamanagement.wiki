@@ -193,11 +193,25 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 96     || 12.11.2019 - 25.11.2019 || Continue implementing the new design || Entwickler: 30, Domänenexperten: 2 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+96%22 3]
 |-
-|style="text-align:right"| 97     || 26.11.2019 - 27.01.2020 || Finalize implementing the new design || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+97%22 75]
+|style="text-align:right"| 97     || 26.11.2019 - 27.01.2020 || Finalize implementing the new design || Entwickler: 20, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+97%22 75]
 |-
-|style="text-align:right"| 98     || 28.01.2020 - 24.02.2020 || Clean up the frontend, add info I's || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+98%22 24]
+|style="text-align:right"| 98     || 28.01.2020 - 24.02.2020 || Clean up the frontend, add info I's || Entwickler: 20, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+98%22 24]
 |-
-|style="text-align:right"| 99     || 25.02.2020 - 23.03.2020 || Remove unrequired features, add markdown || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 41 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+99%22 ??]
+|style="text-align:right"| 99     || 25.02.2020 - 23.03.2020 || Remove unrequired features, add markdown || Entwickler: 20, Domänenexperten: ?? ||style="text-align:right"| 41 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+99%22 30]
+|-
+|style="text-align:right"| 100     || 05.05.2020 - 18.05.2020 || Migrate to AWS || Entwickler: 10, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+100%22 46]
+|-
+|style="text-align:right"| 101     || 19.05.2020 - 15.06.2020 || Fix Twitter || Entwickler: 20, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+101%22 36]
+|-
+|style="text-align:right"| 102     || 16.06.2020 - 29.06.2020 || Add more language infos || Entwickler: 20, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+102%22 21]
+|-
+|style="text-align:right"| 103     || 30.06.2020 - 07.09.2020 || Parental leave and spring boot upgrade || Entwickler: 20, Domänenexperten: ?? ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+103%22 26]
+|-
+|style="text-align:right"| 104     || 08.09.2020 - 05.10.2020 || Rename study to data package || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+104%22 35]
+|-
+|style="text-align:right"| 105     || 06.10.2020 - 02.11.2020 || Pin data package to start page || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+105%22 36]
+|-
+|style="text-align:right"| 106     || 03.11.2020 - 30.11.2020 || Get ready for Google || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 46 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+106%22 36]
 |}
 
 = Sprint Retrospektiven =
@@ -1306,3 +1320,12 @@ Retro ist ausgefallen.
 [[images/retros/Retro 98/20200224_164724.jpg]]
 
 Wir haben keine ToDos festgehalten.
+
+== Sprint 103 ==
+Die Ergebnisse der Retro sind [scrumlr/retro_103.pdf hier] festgehalten,
+
+== Sprint 104 ==
+Die Ergebnisse der Retro sind [scrumlr/retro_104.pdf hier] festgehalten,
+
+== Sprint 105 ==
+Die Ergebnisse der Retro sind [scrumlr/retro_105.pdf hier] festgehalten,

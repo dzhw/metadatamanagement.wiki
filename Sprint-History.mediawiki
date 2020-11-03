@@ -1322,10 +1322,10 @@ Retro ist ausgefallen.
 Wir haben keine ToDos festgehalten.
 
 == Sprint 103 ==
-Die Ergebnisse der Retro sind [scrumlr/retro_103.pdf hier] festgehalten,
+Die Ergebnisse der Retro sind [hier](scrumlr/retro_103.pdf) festgehalten.
 
 == Sprint 104 ==
-Die Ergebnisse der Retro sind [scrumlr/retro_104.pdf hier] festgehalten,
+Die Ergebnisse der Retro sind [hier](scrumlr/retro_104.pdf) festgehalten.
 
 == Sprint 105 ==
-Die Ergebnisse der Retro sind [scrumlr/retro_105.pdf hier] festgehalten,
+Die Ergebnisse der Retro sind [hier](scrumlr/retro_105.pdf) festgehalten.

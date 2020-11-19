@@ -41,20 +41,23 @@ Intern ist die Java Anwendung wie eine klassische Spring Anwendung strukturiert,
 ### Externe Dienste
 Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service) und Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer.
 
-#### MongoDB
+#### Primary Datastore - MongoDB
 [MongoDB](https://docs.mongodb.com/) ist unsere primärer Datenstore, welcher eine normalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) persistiert. MongoDB-as-a-Service wird uns zur Verfügung gestellt von [Scalegrid](https://scalegrid.io/).
 
-#### Elasticsearch
+#### Secondary Datastore - Elasticsearch
 [Elasticsearch](https://www.elastic.co/de/products/elasticsearch) ist unser sekundärer Datenstore, welcher eine stark denormalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) indiziert, um dem Benutzer eine performante Suche auch über die Aggregatsgrenzen hinweg zu erlauben. Elasticsearch-as-a-Service wird uns zur Verfügung gestellt von [Elastic](https://www.elastic.co/de/).
 
 #### E-Mail
 Der Server nutzt [Amazon SES](https://aws.amazon.com/de/ses/) um den Benutzern HTML-E-Mails via SMTP zu senden. Diese Mails werden mit [Thymeleaf (eine Template Engine für HTML Dokumente)](https://www.thymeleaf.org/) serverseitig gerendert.
 
-#### RabbitMQ
+#### Message Broker - RabbitMQ
 Der Server nutzt [RabbitMQ](https://www.rabbitmq.com/) als [Message Broker](https://en.wikipedia.org/wiki/Message_broker) um (administrative) Nachrichten via [WebSockets](https://developer.mozilla.org/de/docs/WebSockets) an alle Benutzer zu senden. RabbitMQ-as-a-Service wird uns zur Verfügung gestellt von [CloudAMQP](https://www.cloudamqp.com/).
 
-#### da|ra
+#### da|ra - Doi Registrierung
 Wir nutzen [da|ra's](https://www.da-ra.de/home/) XML-API um DOIs für unsere Datenpakete bei jedem Release zu registrieren. Um ein da|ra-konformes XML aus unseren Metadaten zu erzeugen, nutzen wir [Freemarker](https://freemarker.apache.org/).
+
+#### Prerender - seo4ajax
+Wir nutzen [seo4ajax](https://console.seo4ajax.com/), um Crawlern von Suchmaschinen und Bots von sozialen Netzwerken serverseitig gerendertes HTML zur Verfügung zu stellen. Seo4ajax hat einen eigenen Crawler, der regelmäßig unsere Seiten besucht und in einem Cache ablegt. Die Crawler und Bots bekommen dann die Seiten aus dem Cache.
 
 ## Architekturevolution
 Im Folgenden wird beschrieben, wie die aktuelle Architektur des MDM schrittweise entstanden ist.

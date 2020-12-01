@@ -212,6 +212,8 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |style="text-align:right"| 105     || 06.10.2020 - 02.11.2020 || Pin data package to start page || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+105%22 36]
 |-
 |style="text-align:right"| 106     || 03.11.2020 - 30.11.2020 || Get ready for Google || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 46 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+106%22 30]
+|-
+|style="text-align:right"| 107     || 04.11.2020 - 25.01.2020 || Variables for Xmas || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 46 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+107%22 ??]
 |}
 
 = Sprint Retrospektiven =

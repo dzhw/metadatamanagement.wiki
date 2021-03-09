@@ -213,7 +213,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 106     || 03.11.2020 - 30.11.2020 || Get ready for Google || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 46 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+106%22 30]
 |-
-|style="text-align:right"| 107     || 04.11.2020 - 25.01.2020 || Variables for Xmas || Entwickler: 20, Domänenexperten: 4 ||style="text-align:right"| 46 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+107%22 ??]
+|style="text-align:right"| 107     || 04.11.2020 - 08.03.2021 || Variables for Xmas || Entwickler: ??, Domänenexperten: ?? ||style="text-align:right"| 46 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+107%22 29]
+|-
+|style="text-align:right"| 108     || 09.03.2021 - 05.04.2021 || Improve variable and related publication process || Entwickler: 12-20, Domänenexperten: 0 ||style="text-align:right"| 36 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+108%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1334,3 +1336,6 @@ Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/s
 
 == Sprint 106 ==
 Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/scrumlr/retro_106.pdf hier] festgehalten.
+
+== Sprint 107 ==
+Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/scrumlr/retro_107.pdf hier] festgehalten.

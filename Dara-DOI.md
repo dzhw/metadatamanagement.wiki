@@ -1,6 +1,6 @@
 ## General Information about the da|ra DOI Registration
 
-The following image shows the process of a dara DOI Registration and how someone can access the doi metadata. For more detailed information take a look into the two pdf files in the section "da|ra Webservice (API)": https://www.da-ra.de/de/technische-informationen/doi-registrierung/#c948
+The following image shows the process of a dara DOI Registration and how someone can access the doi metadata. For more detailed information take a look into the two pdf files in the section "da|ra Webservice (API)": https://www.da-ra.de/downloads#registration-api 
 
 ![dara DOI Registration](images/dara-registration.png)
 

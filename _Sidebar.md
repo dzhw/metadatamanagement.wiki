@@ -27,7 +27,7 @@
 **User Docs**
 * [[ID-Generation]]
 * [[Interfaces]]
-* [[Dara DOI]]
+* [[Metadata and DOI registration at da|ra]]
 * Variable (Data Set) Reports
   * [[Report Generation]]
   * [[Tex Template]]

@@ -1,18 +1,18 @@
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+<h2> Introduction </h2>
 
-	- [Introduction](#introduction)
-	- [When does the MDM send metadata to da|ra? When does it register a DOI?](#when-does-the-mdm-send-metadata-to-dara-when-does-it-register-a-doi)
-	- [Which metadata does the MDM send to da|ra?](#which-metadata-does-the-mdm-send-to-dara)
-	- [Required fields](#required-fields)
-	- [Where can I find the current Metadata Schema of da|ra?](#where-can-i-find-the-current-metadata-schema-of-dara)
-	- [Where can I find the specification of the additional restrictions introduced by the VerbundFDB?](#where-can-i-find-the-specification-of-the-additional-restrictions-introduced-by-the-verbundfdb)
-
-<!-- /TOC -->
-
-## Introduction
 This document describes how the MDM uses the [da|ra][] API to publish its metadata and to register a DOI (Digital Object Identifier) for each of its data package versions.
 
 The VerbundFDB harvests the published metadata from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions are also described in this document.
+
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [When does the MDM send metadata to da|ra? When does it register a DOI?](#when-does-the-mdm-send-metadata-to-dara-when-does-it-register-a-doi)
+- [Which metadata does the MDM send to da|ra?](#which-metadata-does-the-mdm-send-to-dara)
+- [Required fields](#required-fields)
+- [Where can I find the current metadata schema of da|ra?](#where-can-i-find-the-current-metadata-schema-of-dara)
+- [Where can I find the specification of the additional restrictions introduced by the VerbundFDB?](#where-can-i-find-the-specification-of-the-additional-restrictions-introduced-by-the-verbundfdb)
+
+<!-- /TOC -->
 
 ## When does the MDM send metadata to da|ra? When does it register a DOI?
 The MDM sends metadata of a data package to [da|ra][] in case of the following events:
@@ -78,7 +78,7 @@ It is necessary that some required fields for an registration or update are give
   * Veröffentlichungsdatum
   * Verfügbarkeit (kontrolliert)
 
-## Where can I find the current Metadata Schema of da|ra?
+## Where can I find the current metadata schema of da|ra?
 The metadata XML schema is best described [here](files/dara_specification.pdf). A short description of the da|ra web service API can be found [here](files/dara_API.pdf).
 
 Further documentation like examples and controlled vocabularay is available at [da|ra](https://www.da-ra.de/downloads).

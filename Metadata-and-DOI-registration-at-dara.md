@@ -31,7 +31,7 @@ In each of the above cases a complete XML document is sent to [da|ra][]. The cur
 
 The following table describes the mapping from the MDM domain model to da|ra's XML schema. It also shows which XML elements have further restrictions introduced by the VerbundFDB.
 
-|da\|ra sequence|da\|ra property|MDM property|MDM computed from ... |da\|ra restrictions (controlled vocabulary)|VerbundFDB restrictions (controlled vocabulary)|
+|<sub>da\|ra sequence</sub>|<sub>da\|ra property</sub>|<sub>MDM property</sub>|<sub>MDM computed from ... </sub>|<sub>da\|ra restrictions (controlled vocabulary)</sub>|<sub>VerbundFDB restrictions (controlled vocabulary)</sub>|
 |:---|:---|:---|:---|:---|:---|
 |<sub>1</sub>|<sub>resouceType</sub>|<sub>---</sub>|<sub>constant: Dataset</sub>|<sub>mandatory ([Appendix][] 4.1.1)</sub>|<sub>mandatory</sub>|
 |<sub>2.1</sub>|<sub>resouceTypeFree.&shy;typeName</sub>|<sub>---</sub>|<sub>dataPackage.&shy;surveys[].&shy;dataType in en and de</sub>|<sub>---</sub>|<sub>mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/5c4748e0-bcaa-c3c3-e5af-dd481fddbf0c))</sub>|

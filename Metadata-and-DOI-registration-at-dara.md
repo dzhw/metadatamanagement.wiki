@@ -43,7 +43,7 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>7.1.1.3</sub>|<sub>creator.&shy;person.&shy;lastName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;lastName</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>7.1.2.1</sub>|<sub>creator.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;institutions[]</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>8.1</sub>|<sub>dataUrl</sub>|<sub>---</sub>|<sub>Prod URL of data package version</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
-|<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${projectId}:${version}</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
+|<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${dataAcquisitionProject.&shy;masterId}:${dataAcquisitionProject.&shy;release.&shy;version}</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>10.1</sub>|<sub>publicationDate.&shy;date</sub>|<sub>dataAcquisitionProject.&shy;release.&shy;firstDate</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>13.1</sub>|<sub>availability.&shy;availabilityType</sub>|<sub>---</sub>|<sub>---</sub>|<sub>mandatory ([Appendix][] 4.1.3)</sub>|<sub>mandatory</sub>|
 |<sub>13.2</sub>|<sub>availability.&shy;availabilityFree</sub>|<sub>---</sub>|<sub>constant: "Beantragung notwendig unter..." in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|

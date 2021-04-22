@@ -31,11 +31,8 @@ In each of the above cases a complete XML document is sent to [da|ra][]. The cur
 
 The following table describes the mapping from the MDM domain model to da|ra's XML schema. It also shows which XML elements have further restrictions introduced by the VerbundFDB.
 
-<style>
-td {
-    word-break: break-all;
-}
-</style>
+<div style="word-break: break-word;">
+
 |da\|ra sequence|da\|ra property|MDM property|MDM computed from ... |da\|ra restrictions (controlled vocabulary)|VerbundFDB restrictions (controlled vocabulary)|
 |:---|:---|:---|:---|:---|:---|
 |1|resouceType|---|constant: Dataset|mandatory ([Appendix][] 4.1.1)|mandatory|
@@ -83,6 +80,8 @@ td {
 |31.1.2|relation.identifierType|---|constant: DOI |---|---|
 |31.1.3|relation.relationType|---|constant: IsNewVersionOf|[Appendix][] 4.1.9|---|
 |32.1.2.1|publication.unstructuredPublication.freetext|dataPackage.publications[].sourceReference|---|---|---|
+
+</div>
 
 ## Where can I find the current metadata schema of da|ra?
 The metadata XML schema is best described [here](files/dara_specification.pdf). A short description of the da|ra web service API can be found [here](files/dara_API.pdf).

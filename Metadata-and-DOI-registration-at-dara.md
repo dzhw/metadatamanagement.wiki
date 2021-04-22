@@ -42,7 +42,7 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |7.1.1.2|creator.&shy;person.&shy;middleName|dataPackage.&shy;projectContributors[].&shy;middleName|---|---|
 |7.1.1.3|creator.&shy;person.&shy;lastName|dataPackage.&shy;projectContributors[].&shy;lastName|---|mandatory|mandatory|
 |7.1.2.1|creator.&shy;institution.&shy;institutionName|dataPackage.&shy;institutions[]|---|---|
-|8.1|dataUrl|---|https://metadata.fdz.dzhw.eu/de/data-packages/${dataPackage.masterId}?version=${dataAcquisitionProject.&shy;release.&shy;version}|mandatory|mandatory|
+|8.1|dataUrl|---|Prod URL of data package version|mandatory|mandatory|
 |9|doiProposal|---|DZHW:${projectId}:${version}|mandatory|mandatory|
 |10.1|publicationDate.&shy;date|dataAcquisitionProject.&shy;release.&shy;firstDate|---|mandatory|mandatory|
 |13.1|availability.&shy;availabilityType|---|---|mandatory ([Appendix][] 4.1.3)|mandatory|

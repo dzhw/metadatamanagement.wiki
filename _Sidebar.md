@@ -32,5 +32,5 @@
 * Variable (Data Set) Reports
   * [[Report Generation]]
   * [[Tex Template]]
-* [[Uebersicht R-Scripte]]
+* [[Übersicht R\-Scripte]]
 ***

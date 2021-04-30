@@ -14,6 +14,7 @@ The following questions are answered in this document:
 - [Which metadata does the MDM send to da|ra?](#which-metadata-does-the-mdm-send-to-dara)
 - [Where can I find the current metadata schema of da|ra?](#where-can-i-find-the-current-metadata-schema-of-dara)
 - [Where can I find the specification of the additional restrictions introduced by the VerbundFDB?](#where-can-i-find-the-specification-of-the-additional-restrictions-introduced-by-the-verbundfdb)
+- [What happens to the registered data package information at da|ra?](#what-happens-to-the-registered-data-package-information-at-dara) 
 
 <!-- /TOC -->
 
@@ -89,6 +90,10 @@ Further documentation like examples and controlled vocabulary is available at [d
 
 ## Where can I find the specification of the additional restrictions introduced by the VerbundFDB?
 The additional restrictions introduced by the VerbundFDB (aka Kernset) are described [here](files/kernset_verbundfdb.pdf).
+
+
+## What happens to the registered data package information at da|ra?
+see https://github.com/dzhw/FDZ_Allgemein/wiki/Strukturierte-Metadaten#schnittstellen-und-standards-zu-unseren-metadaten
 
 [da|ra]: https://www.da-ra.de/
 [DataCite]: https://datacite.org/

@@ -95,4 +95,4 @@ The additional restrictions introduced by the VerbundFDB (aka Kernset) are descr
 *****
 <sup>1</sup> da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).  
 <sup>2</sup> The VerbundFDB is a research data infrastructure for empirical educational research collecting and sharing research data and information. The FDZ-DZHW is a network partner within the VerbundFDB.  
-<sup>3</sup> "---" means we send these attributes voluntarily and/or the attributes are marked "optional" by the VerbundFDB Kernset
+<sup>3</sup> If both da|ra restrictions and VerbundFDB restrictions have "---", this means we send these attributes voluntarily and/or the attributes are marked "optional" by the VerbundFDB Kernset

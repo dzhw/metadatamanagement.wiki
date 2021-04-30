@@ -83,15 +83,15 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 ## Where can I find the current metadata schema of da|ra?
 The metadata XML schema is best described [here](files/dara_specification.pdf). A short description of the da|ra web service API can be found [here](files/dara_API.pdf).
 
-Further documentation like examples and controlled vocabularay is available at [da|ra](https://www.da-ra.de/downloads).
+Further documentation like examples and controlled vocabulary is available at [da|ra](https://www.da-ra.de/downloads).
 
 ## Where can I find the specification of the additional restrictions introduced by the VerbundFDB?
-The additional restrictions introduced by the VerbundFDB (aka kernset) are described [here](files/kernset_verbundfdb.pdf).
+The additional restrictions introduced by the VerbundFDB (aka Kernset) are described [here](files/kernset_verbundfdb.pdf).
 
 [da|ra]: https://www.da-ra.de/
 [DataCite]: https://datacite.org/
 [Appendix]: files/dara_specification.pdf
 
 *****
-<sup>1</sup>da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).
+<sup>1</sup>da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).  
 <sup>2</sup> The VerbundFDB is a research data infrastructure for empirical educational research collecting and sharing research data and information. The FDZ-DZHW is a network partner within the VerbundFDB.

@@ -1,8 +1,8 @@
 <h2> Introduction </h2>
 
-This document describes how the MDM uses the [da|ra][] API to publish its metadata and to register a DOI (Digital Object Identifier) for each of its data package versions.
+This document describes how the MDM uses the [da|ra][]<sup>1</sup> API to publish its metadata and to register a DOI (Digital Object Identifier) for each of its data package versions.
 
-The VerbundFDB harvests the published metadata from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions are also described in this document.
+The [VerbundFDB](https://www.forschungsdaten-bildung.de)<sup>2</sup> harvests the published metadata from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions are also described in this document.
 
 The following questions are answered in this document:
 
@@ -18,13 +18,13 @@ The following questions are answered in this document:
 ## When does the MDM send metadata to da|ra? When does it register a DOI?
 The MDM sends metadata of a data package to [da|ra][] in case of the following events:
 1. Non-beta release of a data package (version >= 1.0.0):<br>
-In this case the metadata of a data package version is sent to [da|ra][] for the first time. Therefore a new DOI ( `10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][].
+In this case the metadata of a data package version is sent to [da|ra][] for the first time. Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][].
 2. Re-release of a data package (version >= 1.0.0):<br>
 In this case the metadata at [da|ra][] is updated (overwritten).
 3. Related publications of a data package have changed:<br>
 In this case the metadata at [da|ra][] is updated (overwritten).
-4. Data package version (aka shadow copy) has been hidden:<br>
-In this case the metadata at is updated (overwritten) and the data package is marked as not available at [da|ra][].
+4. Data package version (aka shadow copy) has been hidden in the MDM:<br>
+In this case, the data package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The mandatory metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
 
 ## Which metadata does the MDM send to da|ra?
 In each of the above cases a complete XML document is sent to [da|ra][]. The current template for the XML document can be found [here](https://github.com/dzhw/metadatamanagement/blob/development/src/main/resources/templates/dara/register.xml.tmpl).
@@ -91,3 +91,7 @@ The additional restrictions introduced by the VerbundFDB (aka kernset) are descr
 [da|ra]: https://www.da-ra.de/
 [DataCite]: https://datacite.org/
 [Appendix]: files/dara_specification.pdf
+
+*****
+<sup>1</sup>da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).
+<sup>2</sup> The VerbundFDB is a research data infrastructure for empirical educational research collecting and sharing research data and information. The FDZ-DZHW is a network partner within the VerbundFDB.

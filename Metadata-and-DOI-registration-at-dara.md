@@ -29,7 +29,7 @@ In this case, the data package is updated (overwritten) at da|ra meaning it is m
 ## Which metadata does the MDM send to da|ra?
 In each of the above cases a complete XML document is sent to [da|ra][]. The current template for the XML document can be found [here](https://github.com/dzhw/metadatamanagement/blob/development/src/main/resources/templates/dara/register.xml.tmpl).
 
-The following table describes the mapping from the MDM domain model to da|ra's XML schema. It also shows which XML elements have further restrictions introduced by the VerbundFDB.
+The following table describes the mapping from the MDM domain model to da|ra's XML schema. It also shows which XML elements have further restrictions introduced by the VerbundFDB.<sup>3</sup>
 
 |<sub>da\|ra sequence</sub>|<sub>da\|ra property</sub>|<sub>MDM property</sub>|<sub>MDM computed from ... </sub>|<sub>da\|ra restrictions (controlled vocabulary)</sub>|<sub>VerbundFDB restrictions (controlled vocabulary)</sub>|
 |:---|:---|:---|:---|:---|:---|
@@ -93,5 +93,6 @@ The additional restrictions introduced by the VerbundFDB (aka Kernset) are descr
 [Appendix]: files/dara_specification.pdf
 
 *****
-<sup>1</sup>da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).  
-<sup>2</sup> The VerbundFDB is a research data infrastructure for empirical educational research collecting and sharing research data and information. The FDZ-DZHW is a network partner within the VerbundFDB.
+<sup>1</sup> da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).  
+<sup>2</sup> The VerbundFDB is a research data infrastructure for empirical educational research collecting and sharing research data and information. The FDZ-DZHW is a network partner within the VerbundFDB.  
+<sup>3</sup> "---" means we send these attributes voluntarily and/or the attributes are marked "optional" by the VerbundFDB Kernset

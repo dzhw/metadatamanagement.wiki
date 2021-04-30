@@ -20,9 +20,9 @@ The following questions are answered in this document:
 
 ## When does the MDM send metadata to da|ra? When does it register a DOI?
 The MDM sends metadata of a data package to [da|ra][] in case of the following events:
-1. Non-beta release of a new data package version (version >= 1.0.0):<br>
+1. Non-beta release of a **new version** of data package (version >= 1.0.0):<br>
 In this case the metadata of a data package version is sent to [da|ra][] for the first time. Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][]. The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
-2. Re-release of an existing data package version (version >= 1.0.0):<br>
+2. Re-release of an **existing version** of data package (version >= 1.0.0):<br>
 In this case the metadata at [da|ra][] is updated (overwritten). The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
 3. Related publications of a data package have changed:<br>
 In this case the metadata at [da|ra][] is updated (overwritten).

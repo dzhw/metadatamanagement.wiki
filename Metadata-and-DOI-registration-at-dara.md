@@ -21,12 +21,12 @@ The following questions are answered in this document:
 ## When does the MDM send metadata to da|ra? When does it register a DOI?
 The MDM sends metadata of a data package to [da|ra][] in case of the following events:
 1. Non-beta release of a **new version** of data package (version >= 1.0.0):<br>
-In this case the metadata of a data package version is sent to [da|ra][] for the first time. Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][]. The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
+In this case the metadata of a data package version is sent to [da|ra][] for the first time (e. g. version 1.0.0 or 2.0.0). Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][]. The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
 2. Re-release of an **existing version** of data package (version >= 1.0.0):<br>
-In this case the metadata at [da|ra][] is updated (overwritten). The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
+In this case the metadata at [da|ra][] is updated (overwritten). The release is triggered by clicking the release button in the [project cockpit][] of the MDM using the same version number as before.
 3. Related publications of a data package have changed:<br>
 In this case the metadata at [da|ra][] is updated (overwritten).
-4. Data package version (aka shadow copy) has been hidden in the [project cockpit][] of the MDM:<br>
+4. Data package version (aka shadow copy) has been hidden in the MDM:<br>
 In this case, the data package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The mandatory metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
 
 ## Which metadata does the MDM send to da|ra?

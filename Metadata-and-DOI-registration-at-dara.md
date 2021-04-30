@@ -14,19 +14,19 @@ The following questions are answered in this document:
 - [Which metadata does the MDM send to da|ra?](#which-metadata-does-the-mdm-send-to-dara)
 - [Where can I find the current metadata schema of da|ra?](#where-can-i-find-the-current-metadata-schema-of-dara)
 - [Where can I find the specification of the additional restrictions introduced by the VerbundFDB?](#where-can-i-find-the-specification-of-the-additional-restrictions-introduced-by-the-verbundfdb)
-- [What happens to the registered data package information at da|ra?](#what-happens-to-the-registered-data-package-information-at-dara) 
+- [What happens to the registered data package information at da|ra?](#what-happens-to-the-registered-data-package-information-at-dara)
 
 <!-- /TOC -->
 
 ## When does the MDM send metadata to da|ra? When does it register a DOI?
 The MDM sends metadata of a data package to [da|ra][] in case of the following events:
-1. Non-beta release of a data package (version >= 1.0.0):<br>
-In this case the metadata of a data package version is sent to [da|ra][] for the first time. Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][].
-2. Re-release of a data package (version >= 1.0.0):<br>
-In this case the metadata at [da|ra][] is updated (overwritten).
+1. Non-beta release of a new data package version (version >= 1.0.0):<br>
+In this case the metadata of a data package version is sent to [da|ra][] for the first time. Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][]. The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
+2. Re-release of an existing data package version (version >= 1.0.0):<br>
+In this case the metadata at [da|ra][] is updated (overwritten). The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
 3. Related publications of a data package have changed:<br>
 In this case the metadata at [da|ra][] is updated (overwritten).
-4. Data package version (aka shadow copy) has been hidden in the MDM:<br>
+4. Data package version (aka shadow copy) has been hidden in the [project cockpit][] of the MDM:<br>
 In this case, the data package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The mandatory metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
 
 ## Which metadata does the MDM send to da|ra?
@@ -38,17 +38,17 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |:---|:---|:---|:---|:---|:---|
 |<sub>1</sub>|<sub>resouceType</sub>|<sub>---</sub>|<sub>constant: Dataset</sub>|<sub>mandatory ([Appendix][] 4.1.1)</sub>|<sub>mandatory</sub>|
 |<sub>2.1</sub>|<sub>resouceTypeFree.&shy;typeName</sub>|<sub>---</sub>|<sub>dataPackage.&shy;surveys[].&shy;dataType in en and de</sub>|<sub>---</sub>|<sub>mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/5c4748e0-bcaa-c3c3-e5af-dd481fddbf0c))</sub>|
-|<sub>3.1</sub>|<sub>resourceIdentifier</sub>|<sub>---</sub>|<sub>dzhw:${dataAcquisitionProject.&shy;masterId}:1.0.0</sub>|<sub>mandatory</sub>|<sub>---</sub>|
+|<sub>3.1</sub>|<sub>resourceIdentifier</sub>|<sub>---</sub>|<sub>dzhw:${dataAcquisitionProject.&shy;masterId}:1.0.0</sub>|<sub>mandatory (since we might want to update metadata)</sub>|<sub>---</sub>|
 |<sub>3.2</sub>|<sub>currentVersion</sub>|<sub>dataAcquisitionProject.&shy;release.&shy;version</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>4.1.2</sub>|<sub>title.&shy;titleName</sub>|<sub>dataPackage.&shy;title in en and de</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>7.1.1.1</sub>|<sub>creator.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;firstName</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>7.1.1.2</sub>|<sub>creator.&shy;person.&shy;middleName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;middleName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>7.1.1.3</sub>|<sub>creator.&shy;person.&shy;lastName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;lastName</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
-|<sub>7.1.2.1</sub>|<sub>creator.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;institutions[]</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>7.1.2.1</sub>|<sub>creator.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;institutions[] in de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>8.1</sub>|<sub>dataUrl</sub>|<sub>---</sub>|<sub>Prod URL of data package version</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
-|<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${dataAcquisitionProject.&shy;masterId}:${dataAcquisitionProject.&shy;release.&shy;version}</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
+|<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${dataAcquisitionProject.&shy;masterId}:${dataAcquisitionProject.&shy;release.&shy;version}</sub>|<sub>mandatory (since we might want to register a new DOI)</sub>|<sub>mandatory</sub>|
 |<sub>10.1</sub>|<sub>publicationDate.&shy;date</sub>|<sub>dataAcquisitionProject.&shy;release.&shy;firstDate</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
-|<sub>13.1</sub>|<sub>availability.&shy;availabilityType</sub>|<sub>---</sub>|<sub>---</sub>|<sub>mandatory ([Appendix][] 4.1.3)</sub>|<sub>mandatory</sub>|
+|<sub>13.1</sub>|<sub>availability.&shy;availabilityType</sub>|<sub>---</sub>|<sub>constant: Delivery<br> if dataPackage is hidden: NotAvailable</sub>|<sub>mandatory ([Appendix][] 4.1.3)</sub>|<sub>mandatory</sub>|
 |<sub>13.2</sub>|<sub>availability.&shy;availabilityFree</sub>|<sub>---</sub>|<sub>constant: "Beantragung notwendig unter..."/"Application necessary under ..." in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>16.1.1</sub>|<sub>alternativeID.&shy;identifier</sub>|<sub>---</sub>|<sub>constant: 1</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>16.1.2</sub>|<sub>alternativeID.&shy;type</sub>|<sub>---</sub>|<sub>constant: VerbundFDB</sub>|<sub>---</sub>|<sub>mandatory</sub>|
@@ -58,11 +58,11 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>21.1.1</sub>|<sub>geographicCoverage.&shy;geographicCoverageControlled</sub>|<sub>---</sub>|<sub>deduplicated(dataPackage.&shy;surveys[].&shy;population.&shy;geographicCoverages[]).&shy;country</sub>|<sub>---</sub>|<sub>mandatory if 21.1.2.1 empty (country code)</sub>|
 |<sub>21.1.2.1</sub>|<sub>geographicCoverage.&shy;geographicCoveragesFree.&shy;geographicCoverageFree.&shy;freeText</sub>|<sub>---</sub>|<sub>deduplicated(dataPackage.&shy;surveys[].&shy;population.&shy;geographicCoverages[]).&shy;description in de and en</sub>|<sub>---</sub>|<sub>mandatory if 21.1.1 empty</sub>|
 |<sub>22.1.2</sub>|<sub>universe.&shy;sampled</sub>|<sub>---</sub>|<sub>html list of dataPackage.&shy;surveys[].&shy;population.&shy;description in de and en, survey.&shy;title is used as title of each list item</sub>|<sub>---</sub>|<sub>mandatory</sub>|
-|<sub>23.1.2</sub>|<sub>sampling.&shy;method</sub>|<sub>---</sub>|<sub>semicolon seperated list of dataPackage.&shy;surveys[].&shy;sample</sub>|<sub>---</sub>|<sub>mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/1d791cc7-6d8d-dd35-b1ef-0eec9c31bbb5))</sub>|
+|<sub>23.1.2</sub>|<sub>sampling.&shy;method</sub>|<sub>---</sub>|<sub>semicolon seperated list of dataPackage.&shy;surveys[].&shy;sample in de and en</sub>|<sub>---</sub>|<sub>mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/1d791cc7-6d8d-dd35-b1ef-0eec9c31bbb5))</sub>|
 |<sub>24.1.1.1</sub>|<sub>temporalCoverage.&shy;temporalCoverageFormal.&shy;startDate</sub>|<sub>dataPackage.&shy;surveys[].&shy;fieldPeriod.&shy;start</sub>|<sub>---</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>24.1.1.2</sub>|<sub>temporalCoverage.&shy;temporalCoverageFormal.&shy;enDate</sub>|<sub>dataPackage.&shy;surveys[].&shy;fieldPeriod.&shy;end</sub>|<sub>---</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>24.1.2.1.2</sub>|<sub>temporalCoverage.&shy;temporalCoverageFree.&shy;freetext</sub>|<sub>dataPackage.&shy;surveys[].&shy;title in de and en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
-|<sub>25.1.1</sub>|<sub>timeDimension.&shy;timeDimensionType</sub>|<sub>---</sub>|<sub>dataPackage.&shy;surveyDesign</sub>|<sub>[Appendix][] 4.1.5</sub>|<sub>mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/56cc4164-6731-7d54-c97f-ad9bd24bf1b7))</sub>|
+|<sub>25.1.1</sub>|<sub>timeDimension.&shy;timeDimensionType</sub>|<sub>---</sub>|<sub>dataPackage.&shy;surveyDesign (mapped to "CrossSection" or "Longitudinal.Panel")</sub>|<sub>[Appendix][] 4.1.5</sub>|<sub>mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/56cc4164-6731-7d54-c97f-ad9bd24bf1b7))</sub>|
 |<sub>26.1.1.1</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;dataCurators[].&shy;firstName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>26.1.1.2</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;dataCurators[].&shy;middleName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>26.1.1.3</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;dataCurators[].&shy;lastName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
@@ -98,6 +98,7 @@ see https://github.com/dzhw/FDZ_Allgemein/wiki/Strukturierte-Metadaten#schnittst
 [da|ra]: https://www.da-ra.de/
 [DataCite]: https://datacite.org/
 [Appendix]: files/dara_specification.pdf
+[project cockpit]: https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html
 
 *****
 <sup>1</sup> da|ra is a DOI registration agency for social and economic data in Germany. It is connected to [DataCite][] which organizes the administration of prefixes and the connection to the International DOI Foundation (IDF).  

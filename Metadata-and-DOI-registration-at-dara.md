@@ -4,6 +4,8 @@ This document describes how the MDM uses the [da|ra][]<sup>1</sup> API to publis
 
 The [VerbundFDB](https://www.forschungsdaten-bildung.de)<sup>2</sup> harvests the published metadata from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions are also described in this document.
 
+[This is an example of a registered data package at da|ra.](https://www.da-ra.de/dara/search/search_show?v=1&res_id=652684&lang=en&mdlang=en&detail=true&q=defaultSearch%3A%28dzhw%29&rtList=&personal=false&widget=&widgetclient=&offset=0&max=10)
+
 The following questions are answered in this document:
 
 <!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
@@ -46,7 +48,7 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${dataAcquisitionProject.&shy;masterId}:${dataAcquisitionProject.&shy;release.&shy;version}</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>10.1</sub>|<sub>publicationDate.&shy;date</sub>|<sub>dataAcquisitionProject.&shy;release.&shy;firstDate</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>13.1</sub>|<sub>availability.&shy;availabilityType</sub>|<sub>---</sub>|<sub>---</sub>|<sub>mandatory ([Appendix][] 4.1.3)</sub>|<sub>mandatory</sub>|
-|<sub>13.2</sub>|<sub>availability.&shy;availabilityFree</sub>|<sub>---</sub>|<sub>constant: "Beantragung notwendig unter..." in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>13.2</sub>|<sub>availability.&shy;availabilityFree</sub>|<sub>---</sub>|<sub>constant: "Beantragung notwendig unter..."/"Application necessary under ..." in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>16.1.1</sub>|<sub>alternativeID.&shy;identifier</sub>|<sub>---</sub>|<sub>constant: 1</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>16.1.2</sub>|<sub>alternativeID.&shy;type</sub>|<sub>---</sub>|<sub>constant: VerbundFDB</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>19</sub>|<sub>freeKeywords</sub>|<sub>---</sub>|<sub>dataPackage.&shy;tags in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|

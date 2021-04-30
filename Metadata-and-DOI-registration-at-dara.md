@@ -4,7 +4,7 @@ This document describes how the MDM uses the [da|ra][] API to publish its metada
 
 The VerbundFDB harvests the published metadata from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions are also described in this document.
 
-Following questions are answered in this document:
+The following questions are answered in this document:
 
 <!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 

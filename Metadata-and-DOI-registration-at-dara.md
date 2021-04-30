@@ -27,7 +27,7 @@ In this case the metadata at [da|ra][] is updated (overwritten). The release is 
 3. Related publications of a data package have changed:<br>
 In this case the metadata at [da|ra][] is updated (overwritten) automatically by importing the Citavi database.
 4. Data package version (aka shadow copy) has been hidden in the MDM:<br>
-In this case, the data package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The mandatory metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
+In this case, the data package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The delivered metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
 
 ## Which metadata does the MDM send to da|ra?
 In each of the above cases a complete XML document is sent to [da|ra][]. The current template for the XML document can be found [here](https://github.com/dzhw/metadatamanagement/blob/development/src/main/resources/templates/dara/register.xml.tmpl).

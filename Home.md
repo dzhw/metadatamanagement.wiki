@@ -32,7 +32,7 @@ Our development environment which contains the latest features is currently acce
 ***
 **User Docs**
 * [[ID-Generation]]
-* [[Interfaces]]
+* [[Metadata Import]]
 * [[Metadata and DOI registration at dara]]
 * Variable (Data Set) Reports
   * [[Report Generation]]

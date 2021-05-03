@@ -1,8 +1,9 @@
-# Interfaces
-This page describes all interfaces of our platform.
+# Metadata Import
+This page describes all import interfaces of the MDM.
 
-Notice: all upload files have to be encoded in UTF8. At the moment you only can use Chrome and Firefox to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
+Notice: all upload files have to be encoded in UTF8. At the moment you can only use Chrome and Firefox to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
 
+The following metadata imports are available:
 <!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 - [Variable Import](#variable-import)
 - [Question Import](#question-import)

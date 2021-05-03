@@ -54,4 +54,4 @@ The ins 2 Folder has the question 5, where the question has multiple images with
 
 
 ## Related Publication Import
-Globally (independent of any DataAcquisitionProject) it is possible to import Related Publication from CITAVI by exporting an excel (.xls) from CITAVI and importing it in our system. The following example file shows the format of the **excel file** (in the second line you will see the names of the fields from CITAVI) which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xls)
+Globally (independent of any DataAcquisitionProject) it is possible to import Related Publications by exporting an excel (.xlsx) from Citavi and importing it in our system. The following example file shows the format of the **excel file** which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xlsx)

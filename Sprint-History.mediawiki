@@ -217,7 +217,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 108     || 09.03.2021 - 05.04.2021 || Improve variable and related publication process || Entwickler: 10, Domänenexperten: 0 ||style="text-align:right"| 36 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+108%22 43]
 |-
-|style="text-align:right"| 109     || 06.04.2021 - 03.05.2021 || Improve documentation || Entwickler: 12-20, Domänenexperten: 0 ||style="text-align:right"| 37 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+109%22 ??]
+|style="text-align:right"| 109     || 06.04.2021 - 03.05.2021 || Improve documentation || Entwickler: 12-20, Domänenexperten: 0 ||style="text-align:right"| 37 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+109%22 29]
+|-
+|style="text-align:right"| 110     || 04.05.2021 - 31.05.2021 || Metadata Standards || Entwickler: 15, Domänenexperten: 0 ||style="text-align:right"| 30 ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+110%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1344,3 +1346,6 @@ Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/s
 
 == Sprint 108 ==
 Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/scrumlr/retro_108.pdf hier] festgehalten.
+
+== Sprint 109 ==
+Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/scrumlr/retro_109.pdf hier] festgehalten.

@@ -2,7 +2,7 @@
 Dieses Dokument gibt zuerst einen Überblick über die aktuelle Architektur des MDM. Anschließend wird auf die wichtigsten Evolutionsschritte eingegangen, um einen Eindruck zu vermitteln, wie wir zu der aktuellen Architektur gekommen sind.  
 
 ## Aktuelle Architektur
-Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service) und Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer.
+Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Analytics (Matomo).
 
 [[images/architecture/overview.JPG]]
 
@@ -39,7 +39,7 @@ Die AWS-Ressourcen werden mit [Terraform](https://www.terraform.io/) für alle d
 Intern ist die Java Anwendung wie eine klassische Spring Anwendung strukturiert, d.h. es gibt fachliche Slices abgeleitet von den [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) der Anwendung und technische Schichten (Web bzw. REST, Service, Repository).
 
 ### Externe Dienste
-Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service) und Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer.
+Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Analytics (Matomo).
 
 #### Primary Datastore - MongoDB
 [MongoDB](https://docs.mongodb.com/) ist unsere primärer Datenstore, welcher eine normalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) persistiert. MongoDB-as-a-Service wird uns zur Verfügung gestellt von [Scalegrid](https://scalegrid.io/).
@@ -58,6 +58,9 @@ Wir nutzen [da|ra's](https://www.da-ra.de/home/) XML-API um DOIs für unsere Dat
 
 #### Prerender - seo4ajax
 Wir nutzen [seo4ajax](https://console.seo4ajax.com/), um Crawlern von Suchmaschinen und Bots von sozialen Netzwerken serverseitig gerendertes HTML zur Verfügung zu stellen. Seo4ajax hat einen eigenen Crawler, der regelmäßig unsere Seiten besucht und in einem Cache ablegt. Die Crawler und Bots bekommen dann die Seiten aus dem Cache.
+
+#### Analytics - Matomo aka. Piwik
+Wir nutzen dieselbe, von der HIS eG gehostete, Matomo-Instanz zur statistischen Auswertung von Benutzerzugriffen, wie die DZHW-Webseite. Dabei wird per Javascript u.a. getrackt, wie lange Besucher auf der Webseite waren, welche Suchbegriffe im MDM verwendet wurden und welche Materialien heruntergeladen wurden.
 
 ## Architekturevolution
 Im Folgenden wird beschrieben, wie die aktuelle Architektur des MDM schrittweise entstanden ist.

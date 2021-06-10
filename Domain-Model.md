@@ -15,7 +15,7 @@ The following picture models the relationships and attributes of the domain obje
 ![Domain Model](images/domain-model.png)
 
 ## Validation
-Before saving an object of the domain model it is validated by our backend. The fields of each object and their validation rules are described [here on readthedocs](https://metadatamanagement.readthedocs.io/de/latest/javadoc/packages.html).
+Before saving an object of the domain model it is validated by our backend. The fields of each object and their validation rules are described [here](https://dzhw.github.io/metadatamanagement/).
 
 In addition to the validation per object there will be a [DataAcquisitionProject (Post-)Validation](#dataacquisitionproject-post-validation) which checks the consistency of the data of the entire project.
 

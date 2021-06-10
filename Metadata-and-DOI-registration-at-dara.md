@@ -69,7 +69,7 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>26.1.1.4</sub>|<sub>contributor.&shy;person.&shy;contributorType</sub>|<sub>---</sub>|<sub>constant: DataCurator</sub>|<sub>[Appendix][] 4.1.6</sub>|<sub>---</sub>|
 |<sub>26.1.2.1</sub>|<sub>contributor.&shy;institution.&shy;institutionName</sub>|<sub>---</sub>|<sub>constant: FDZ-DZHW</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>26.1.2.2</sub>|<sub>contributor.&shy;institution.&shy;contributorType</sub>|<sub>---</sub>|<sub>constant: Distributor</sub>|<sub>[Appendix][] 4.1.6</sub>|<sub>mandatory (Distributor)</sub>|
-|<sub>27.1.2.1</sub>|<sub>fundingReference.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;sponsor.&shy;de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>27.1.2.1</sub>|<sub>fundingReference.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;sponsors[]&shy; in de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>28.1.1</sub>|<sub>collectionMode.&shy;collectionModeType</sub>|<sub>---</sub>|<sub>one entry per dataPackage.&shy;surveys[].&shy;instruments[].&shy;type mapped to cv</sub>|<sub> [Appendix][] 4.1.7 </sub>|<sub> mandatory ([cv](https://mdr.iqb.hu-berlin.de/#/catalog/a1fb802d-6075-d123-1f26-6eb9f20d9984))</sub>|
 |<sub>28.1.2.1.2</sub>|<sub>collectionMode.&shy;collectionModeFree.&shy;freetext</sub>|<sub>---</sub>|<sub>dataPackage.&shy;surveys[].&shy;title: dataPackage.&shy;surveys[].&shy;surveyMethod in de and en</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>29.1.2</sub>|<sub>dataSet.&shy;unitType</sub>|<sub>---</sub>|<sub>constant: Individual </sub>|<sub>[Appendix][] 4.1.8</sub>|<sub>---</sub>|

@@ -26,7 +26,7 @@ The following list describes all fields of all sub documents. These fields are u
   - title
   - fieldPeriod
   - sample
-  - wave
+  - serialNumber
   - dataType
 - Instrument Sub Document:
   - id

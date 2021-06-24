@@ -45,6 +45,8 @@ Therefore it is possible to answer the following questions:
 - Which search strings are used most frequently?
 - Which search strings entered by the visitor lead to no results?
 
+Since we currently do not track the search filter which the visitor used, we cannot evaluate if a search returned no results because of the search string or because of the combination of filter and search string.
+
 ## Downloads
 We track when a visitor clicks a download link in the MDM. Therefore it is possible to generate reports about the download frequency of MDM attachments. However those numbers do not include direct downloads, e.g. when a user receives a download link via email.
 

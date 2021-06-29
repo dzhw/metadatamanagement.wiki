@@ -23,7 +23,7 @@ Matomo tries to unduplicate visitors by setting a cookie with a generated visito
 - operating system
 - browser
 - screen resolution
-- referrer (from which site does the visitor come from (e.g. (Google))
+- referrer (from which site does the visitor come from (e.g. Google))
 
 Therefore it is possible to answer the following questions:
 - Which browsers are mostly used for the MDM?
@@ -45,6 +45,8 @@ Therefore it is possible to answer the following questions:
 - Which search strings are used most frequently?
 - Which search strings entered by the visitor lead to no results?
 
+Since we currently do not track the search filter which the visitor used, we cannot evaluate if a search returned no results because of the search string or because of the combination of filter and search string.
+
 ## Downloads
 We track when a visitor clicks a download link in the MDM. Therefore it is possible to generate reports about the download frequency of MDM attachments. However those numbers do not include direct downloads, e.g. when a user receives a download link via email.
 
@@ -55,7 +57,7 @@ Matomo allows to track arbitrary events (e.g. visitor clicks a specific button) 
 - "add-to-shopping-cart": tracked when a visitor clicks the button "Add to shopping cart".
 - "checkout-shopping-cart": tracked when a visitor clicks the button "Order free of charge"
 
-Among others events can be used to track conversion goals. The following conversion goals are currently defined:
+Among others, events can be used to track conversion goals. The following conversion goals are currently defined:
 - "Warenkorb an DLP gesendet": reached when event "checkout-shopping-cart" is tracked
-- "Benutzer:in möchte Publikationen melden": reached when event "report-publications" is tracked
+- "Benutzer\*in möchte Publikationen melden": reached when event "report-publications" is tracked
 - "Daten- und Methodenbericht heruntergeladen": reachend when event "download-method-report" is tracked

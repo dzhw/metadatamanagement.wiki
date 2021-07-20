@@ -20,7 +20,7 @@ Der Server Prozess ist zustandslos und kann dadurch sehr einfach horizontal skal
 
 Produktiv laufen aktuell 3 Containerinstanzen, die auf HTTP-Requests reagieren und eine Instanz, die regelmäßige Hintergrundaufgaben erledigt. Die Containerinstanzen werden von AWS automatisch neugestartet falls sie nicht mehr "gesund" sind, d.h. wenn sie auf spezielle HTTP Request nicht in einer vorgegebenen Zeit mit einem vorgegebenen Wert antworten.  
 
-Die Webcontainerinstanzen können außerdem ein weiteres Containerimage instanziieren, welches zur [Erzeugung von Datensatzreports](https://github.com/dzhw/dataset-report-task) genutzt wird.
+Die Webcontainerinstanzen können außerdem ein weiteres Containerimage instanziieren, welches zur [Erzeugung von Datensatzreports](https://github.com/dzhw/report-task) genutzt wird.
 
 Der Loadbalancer von AWS übernimmt außerdem die Verteilung der HTTP-Requests auf die unterschiedlichen Containerinstanzen. Zusätzlich übernimmt er das SSL-Offloading.
 

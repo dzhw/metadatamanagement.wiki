@@ -44,6 +44,8 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>7.1.1.1</sub>|<sub>creator.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;firstName</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>7.1.1.2</sub>|<sub>creator.&shy;person.&shy;middleName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;middleName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>7.1.1.3</sub>|<sub>creator.&shy;person.&shy;lastName</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;lastName</sub>|<sub>---</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
+|<sub>7.1.1.4.1.1</sub>|<sub>creator.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierURI</sub>|<sub>dataPackage.&shy;projectContributors[].&shy;orcid</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>7.1.1.4.1.2</sub>|<sub>creator.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierSchema</sub>|<sub>---</sub>|<sub>constant: ORCID</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>7.1.2.1</sub>|<sub>creator.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;institutions[] in de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>8.1</sub>|<sub>dataUrl</sub>|<sub>---</sub>|<sub>Prod URL of data package version</sub>|<sub>mandatory</sub>|<sub>mandatory</sub>|
 |<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${dataAcquisitionProject.&shy;masterId}:${dataAcquisitionProject.&shy;release.&shy;version}</sub>|<sub>mandatory (since we might want to register a new DOI)</sub>|<sub>mandatory</sub>|
@@ -67,6 +69,8 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>26.1.1.2</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;dataCurators[].&shy;middleName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>26.1.1.3</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>dataPackage.&shy;dataCurators[].&shy;lastName</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>26.1.1.4</sub>|<sub>contributor.&shy;person.&shy;contributorType</sub>|<sub>---</sub>|<sub>constant: DataCurator</sub>|<sub>[Appendix][] 4.1.6</sub>|<sub>---</sub>|
+|<sub>26.1.1.5.1.1</sub>|<sub>contributor.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierURI</sub>|<sub>dataPackage.&shy;dataCurators[].&shy;orcid</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>26.1.1.5.1.2</sub>|<sub>contributor.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierSchema</sub>|<sub>---</sub>|<sub>constant: ORCID</sub>|<sub>---</sub>|<sub>---</sub>|
 |<sub>26.1.2.1</sub>|<sub>contributor.&shy;institution.&shy;institutionName</sub>|<sub>---</sub>|<sub>constant: FDZ-DZHW</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>26.1.2.2</sub>|<sub>contributor.&shy;institution.&shy;contributorType</sub>|<sub>---</sub>|<sub>constant: Distributor</sub>|<sub>[Appendix][] 4.1.6</sub>|<sub>mandatory (Distributor)</sub>|
 |<sub>27.1.2.1</sub>|<sub>fundingReference.&shy;institution.&shy;institutionName</sub>|<sub>dataPackage.&shy;sponsors[] in de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|

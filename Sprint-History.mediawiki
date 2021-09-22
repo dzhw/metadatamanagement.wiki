@@ -227,7 +227,9 @@ Diese Seite gibt eine Zusammenfassung über die bisher gelaufenen Sprints. Da ei
 |-
 |style="text-align:right"| 113     || 21.07.2021 - 24.08.2021 || Vacation Sprint || Entwickler: 13, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+113%22 22]
 |-
-|style="text-align:right"| 114     || 25.08.2021 - 20.09.2021 || Concepts revisited || Entwickler: 20, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+114%22 ??]
+|style="text-align:right"| 114     || 25.08.2021 - 20.09.2021 || Concepts revisited || Entwickler: 20, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+114%22 30]
+|-
+|style="text-align:right"| 114     || 25.08.2021 - 20.09.2021 || Prepare for Freelancers || Entwickler: 20, Domänenexperten: 0 ||style="text-align:right"| ?? ||style="text-align:right" | [https://github.com/dzhw/metadatamanagement/issues?q=milestone%3A%22Release+Sprint+115%22 ??]
 |}
 
 = Sprint Retrospektiven =
@@ -1369,3 +1371,6 @@ Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/s
 
 == Sprint 113 ==
 Die Retro ist wegen Krankheit und Urlaub ausgefallen.
+
+== Sprint 114 ==
+Die Ergebnisse der Retro sind [https://github.com/dzhw/metadatamanagement/wiki/scrumlr/retro_114.pdf hier] festgehalten.

@@ -2,7 +2,7 @@
 Dieses Dokument gibt zuerst einen Überblick über die aktuelle Architektur des MDM. Anschließend wird auf die wichtigsten Evolutionsschritte eingegangen, um einen Eindruck zu vermitteln, wie wir zu der aktuellen Architektur gekommen sind.  
 
 ## Aktuelle Architektur
-Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Analytics (Matomo).
+Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Authentication (DLP als OpenID Connect Identity). Für Analytics wird Matomo eingesetzt.
 
 [[images/architecture/overview.JPG]]
 
@@ -14,7 +14,7 @@ Der Client ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki
 ### Server
 Der Server ist eine [12-factor-app](https://12factor.net/) welche [Spring Boot (ein Java-Framework)](https://spring.io/projects/spring-boot) und Docker nutzt, um die 12 Faktoren in einer Java Anwendung zu implementieren.
 
-Der Server Prozess ist ein containerisierter Java-Prozess, der eine JSON-over-HTTP API (manchmal auch REST-API genannt) für die Kommunikation mit dem Client anbietet. Die REST-API wird aktuell mit [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) realisiert, was zur Folge hat, dass der Server jeden Request in einem separaten Thread abarbeitet. Zur Benutzerauthentifizierung wird OAuth2 verwendet, welches mit [Spring Security](https://spring.io/projects/spring-security) implementiert wurde.
+Der Server Prozess ist ein containerisierter Java-Prozess, der eine JSON-over-HTTP API (manchmal auch REST-API genannt) für die Kommunikation mit dem Client anbietet. Die REST-API wird aktuell mit [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) realisiert, was zur Folge hat, dass der Server jeden Request in einem separaten Thread abarbeitet. Zur Benutzerauthentifizierung wird ein externer OpenID Connect Identity Provider verwendet, welcher mit [Spring Security](https://spring.io/projects/spring-security) angebunden wurde.
 
 Der Server Prozess ist zustandslos und kann dadurch sehr einfach horizontal skaliert werden, indem einfach mehrere Instanzen gestartet bzw. gestoppt werden. Die Laufzeitumgebung für den Server Prozess (Platform-as-a-Service) ist ein [AWS Fargate Cluster](https://aws.amazon.com/de/fargate/). Da Fargate die Containerisierung nicht für uns übernimmt (im Gegensatz zu Cloudfoundry), erzeugen wir während des Buildprozesses ([Github Actions](https://github.com/dzhw/metadatamanagement/actions)) ein Containerimage und deployen dies zur [Amazon ECR](https://aws.amazon.com/de/ecr/).
 
@@ -39,7 +39,7 @@ Die AWS-Ressourcen werden mit [Terraform](https://www.terraform.io/) für alle d
 Intern ist die Java Anwendung wie eine klassische Spring Anwendung strukturiert, d.h. es gibt fachliche Slices abgeleitet von den [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) der Anwendung und technische Schichten (Web bzw. REST, Service, Repository).
 
 ### Externe Dienste
-Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Analytics (Matomo).
+Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Authentication (DLP als OpenID Connect Identity). Für Analytics wird Matomo eingesetzt.
 
 #### Primary Datastore - MongoDB
 [MongoDB](https://docs.mongodb.com/) ist unsere primärer Datenstore, welcher eine normalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) persistiert. MongoDB-as-a-Service wird uns zur Verfügung gestellt von [Scalegrid](https://scalegrid.io/).
@@ -61,6 +61,9 @@ Wir nutzen [seo4ajax](https://console.seo4ajax.com/), um Crawlern von Suchmaschi
 
 #### Analytics - Matomo aka. Piwik
 Wir nutzen dieselbe, von der HIS eG gehostete, Matomo-Instanz zur statistischen Auswertung von Benutzerzugriffen, wie die DZHW-Webseite. Dabei wird per Javascript u.a. getrackt, wie lange Besucher auf der Webseite waren, welche Suchbegriffe im MDM verwendet wurden und welche Materialien heruntergeladen wurden.
+
+#### DLP als OpenID Connect Identity Provider
+Das DLP wird zur Authentifizierung und Autorisierung der User verwendet. Es hat dabei die Rolle eines OpenID Connect kompatiblen Identity Providers, welcher mit Spring Security angebunden wird.
 
 ## Architekturevolution
 Im Folgenden wird beschrieben, wie die aktuelle Architektur des MDM schrittweise entstanden ist.
@@ -115,6 +118,9 @@ Da wir weder das Know-How noch die Zeit hatten, GUI-Komponenten selbst zu entwic
 Da die Platform für unsere Server Container (Pivotal Web Services) lediglich in den USA zur Verfügung gestellt wird und das DZHW Interesse hat, Know-How bei einem großen Cloudprovider aufzubauen, entschieden wir uns für einen Umzug von Pivotal Web Services zu AWS Fargate in Frankfurt.
 
 Verglichen mit Pivotal Web Services haben wir jetzt zwar mehr Aufwand, können dank Terraform allerdings die benötigte Infrastruktur bei AWS deklarativ und versionskontrolliert verwalten.
+
+### Evolutionsschritt 6
+Da ein Single-Sign-On zwischen DLP und MDM gewünscht wurde, wurde das mit Spring Security realisierte, lokale Usermanagement durch einen externen Identity Provider (OpenID Connect kompatibel) ersetzt. Dieser Identity Provider wird vom DLP bereitgestellt.
 
 Damit sind wir bei der aktuellen Architektur angekommen. Aber auch diese stellen wir schon in Frage:
 1. Die User Experiences wird von vielen kritisiert, da das MDM sich nicht in das Design der DZHW-Umsysteme integriert und auch nicht die Komplexität der Domäne vor dem Benutzer versteckt.

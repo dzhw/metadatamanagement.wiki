@@ -14,17 +14,24 @@ Das [MDM (MetaDataManagement)](https://metadata.fdz.dzhw.eu) verwaltet und verö
 
 Public User können veröffentlichte Forschungsdaten (Datenpakete) im MDM suchen und in ihren Warenkorb legen. Der Beantragungsprozess findet dann im [DLP (Dienstleistungsportal)](https://www.fdz.dzhw.eu/de/form/data-usage-application) statt, welches sich den Warenkorb über die [Order-API](https://metadata.fdz.dzhw.eu/api/swagger-ui/index.html?configUrl=/api/api-docs/swagger-config#/Order%20Resource) des MDM holt.
 
-Data Provider und Publisher müssen sich am MDM anmelden und arbeiten dann gemeinsam in einem Datenaufbereitungsprojekt daran, die Metadaten zu den Forschungsdaten zu erfassen, um Sie zu veröffentlichen. Das folgende Diagramm gibt einen Überblick über die Domänenobjekte und ihre Relationen.
+Data Provider und Publisher müssen sich am MDM anmelden und arbeiten dann gemeinsam in einem Datenaufbereitungsprojekt daran, die Metadaten zu den Forschungsdaten zu erfassen, um sie zu veröffentlichen. Das folgende Diagramm gibt einen Überblick über die Domänenobjekte und ihre Relationen.
 ![Domain Model](images/domain-model.png)
 
-Eine aus dem code generierte JavaDoc kann  [hier](https://dzhw.github.io/metadatamanagement/) gefunden werden.
+Eine aus dem Code generierte JavaDoc kann [hier](https://dzhw.github.io/metadatamanagement/) gefunden werden.
 
 ### 1.1 [Datenaufbereitungsprojekte](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/projectmanagement/domain/DataAcquisitionProject.html)
+Datenaufbereitungsprojekte oder kurz Projekte werden durch angemeldete Publisher in der Seitenleiste des Clients angelegt und im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) bearbeitet.
 
-https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html
+Projekte - und damit die in dem Projekt angelegten Metadaten - können entweder der Gruppe der Publisher oder der Gruppe der Data Provider zur Bearbeitung zugewiesen sein. Das Zuweisen zur jeweils anderen Projektgruppe ist im Projektcockpit möglich. Ein Projekt dient entweder der Veröffentlichung eines Datenpakets und seiner Metadaten, oder der Veröffentlichung eines Analysepakets und seiner Metadaten. Mit der Veröffentlichung einer Version größer oder gleich 1.0.0 werden die Metadaten auch über da|ra veröffentlicht und dabei wird eine DOI (Digital Object Identifier) registriert. Details dazu finden sich hier:
+https://github.com/dzhw/metadatamanagement/wiki/Metadata-and-DOI-registration-at-dara
 
-https://metadatamanagement.readthedocs.io/de/latest/04_Eingabemaske.html
-anlegen, releasen (dara, schattenkopien), versionen (schattenkopien) verstecken
+Bei der Veröffentlichung einer Projektversion entstehen "Schattenkopien" der aktuellen Mastermetadaten, d.h. jedes Objekt des Projektes (Datenpaket, Erhebungen, Instrumente, Fragen, Datensätze, Variablen Analysepaket, ... und Attachments) wird kopiert. Schattenkopien kennen die optionale ID ihrer Nachfolgerversion (`successorId`) und die ID ihres Masters (`masterId`). Masterobjekte erkennt man daran, dass `id` und `masterId` übereinstimmen. Bei Schattenkopien haben eine `id` der Form `{masterId}-{version}`. Schattenkopien mit Version größer oder gleich 1.0.0 können nicht gelöscht werden, da bei da|ra eine öffentlich zugängliche Landing Page (die öffentlich Datenpaket- bzw. Analysepaketdetailseite) registriert wurde. Wenn ein Nachfolgeversion existiert können Projektversionen jedoch im Projektcockpit versteckt werden, so dass sie nicht mehr bestellbar sind.
+
+Projekte können gelöscht werden, solange noch keine Version veröffentlicht wurde. Auf den Stages local, dev und test können Projekte auch nach Veröffentlichung gelöscht werden. Beim Löschen eines Projektes werden alle in dem Projekt enthaltenen Metadaten und Attachments gelöscht.
+
+Der Code für das Projektmanagement befindet sich in den folgenden fachlichen Slices:
+- Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/projectmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/dataacquisitionprojectmanagement
 
 ### 1.2 [Datenpakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datapackagemanagement/domain/DataPackage.html)
 versionierbar, schattenkopierbar, hat attachments, internationalisiert, markdown in manchen feldern
@@ -63,8 +70,15 @@ versionierbar, schattenkopierbar, hat attachments,
 In diesem Abschnitt werden alle Komponenten, die für das MDM entwickelt wurden und die somit für die Weiterentwicklung relevant sind, beschrieben. Das folgende Bild gibt eine grobe Übersicht.
 ![Architekturübersicht](images/architecture/overview.JPG)
 
+Die folgenden Repos enthalten den Code der eigenentwickelten Komponenten.
+
 ### 2.1 [dzhw/metadatamanagement](https://github.com/dzhw/metadatamanagement)
-ci/cd
+Das Repo [`dzhw/metadatamanagement`](https://github.com/dzhw/metadatamanagement) enthält das Frontend und das Backend des MDMs:
+- Frontend (AngularJS): https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp
+- Backend (Spring Boot, Spring MVC): https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement
+
+Die [README](https://github.com/dzhw/metadatamanagement#readme) beschreibt, welche Abhängigkeiten sich sowohl Frontend- als auch Backendentwickler auf ihrem Rechner installieren müssen, um das MDM weiterzuentwickeln.
+ci/cd (branches, master protected)
 testing (integration, e2e, codecov)
 snyk, saucelabs, zenodo
 dev/test/prod
@@ -158,7 +172,7 @@ https://webstat-admin.dzhw.eu/piwik/
 Im Code (`dzhw/metadatamanagement`) findet man die Stellen, die für das Tracken verantwortlich sind, wenn man nach `_paq` bzw. `analytics` sucht.
 
 ### 3.9 Slack
-Wir nutzen aktuell den Slack-Channel `mdm-devops` um Events von Github (Actions, Issues, Releases) und um Alarme von AWS Cloudwatch und Uptimerobot zu empfangen.
+Wir nutzen aktuell den Slack-Channel `mdm-devops` um Events von Github (Actions, Issues, Releases) zu empfangen und um Alarme von AWS Cloudwatch und Uptimerobot zu empfangen.
 
 Der Slack-Channel `mdm-review` wird genutzt, um das Scrum Event "Sprint Review" durchzuführen.
 
@@ -174,7 +188,6 @@ Der Slack-Channel `mdm-review` wird genutzt, um das Scrum Event "Sprint Review" 
 |Mail Health|https://metadata.fdz.dzhw.eu/management/health/mail |
 |Mongo Health| https://metadata.fdz.dzhw.eu/management/health/mongo |
 |Seo4Ajax Health| https://metadata.fdz.dzhw.eu/management/health/seo4Ajax |
-
 
 ### 3.11 Docker Hub
 Aktuell nutzen wir Docker Hub nicht mehr, sondern nutzen [Amazon ECR (Elastic Container Registry)](https://eu-central-1.console.aws.amazon.com/ecr/repositories?region=eu-central-1) zum deployen unserer container images (`dzhw/metadatamanagement` und `dzhw/report-task`). Es gibt allerdings noch die Organisation DZHW bei Docker Hub:

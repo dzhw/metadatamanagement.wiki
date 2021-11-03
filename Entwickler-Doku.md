@@ -86,13 +86,41 @@ dev/test/prod
 https://sourceforge.net/projects/modeliouml/files/3.4.1/
 java 1.8
 
+#### 2.1.2 [dzhw/fdz-paginator](https://github.com/dzhw/fdz-paginator)
+
 ### 2.2 [dzhw/report-task](https://github.com/dzhw/report-task)
+Das Repo [`dzhw/report-task` (früher `dzhw/dataset-report-task`)](https://github.com/dzhw/report-task) enthält den Code für den containerisierten Spring Cloud Task der Datensatzreports und Datenpaketübersichten erzeugt. Angemeldete MDM User können Taskinstanzen auf der Datenpaketdetailseite  bzw. auf der Datensatzdetailseite durch Klick auf den PDF-Button starten. Das MDM startet dann über die AWS Fargate API eine Taskinstanz. Der Task befüllt anschließend über die MDM-API ein Latex-Template und erzeugt daraus ein PDF, was dann über die MDM-API hochgeladen wird. Bei Beendigung des Tasks versendet das MDM eine E-Mail an den MDM User, der den Task gestartet hat.
+
+Die [README](https://github.com/dzhw/report-task#readme) beschreibt, welche Abhängigkeiten sich Entwickler auf ihrem Rechner installieren müssen, um den Task weiterzuentwickeln.
+
+Die Commits auf den Branches `development`, `test` und `master` werden durch [GitHub Actions](https://github.com/dzhw/report-task/actions) automatisch zur Amazon Container Registry (ECR) mit entsprechenden Tags (z.B. `master=latest-prod`) gepusht. Damit stehen sie den entsprechenden MDM Stages zur Verfügung. Der Branch `master` ist geschützt, das heißt, dass nur über Pull Requests Commits in diesen Branch eingespielt werden können.
 
 ### 2.3 [dzhw/variableMetadataPreparation](https://github.com/dzhw/variableMetadataPreparation)
+Das Repo [`dzhw/variableMetadataPreparation`](https://github.com/dzhw/variableMetadataPreparation) enthält den Code für ein R-Paket, welches im geschützten Bereich genutzt wird, um aus Stata-Datensätzen Variablen-Metadaten zu extrahieren, die dann über den MDM-Client im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) hochgeladen werden können.
+
+Die [README](https://github.com/dzhw/variableMetadataPreparation#readme) beschreibt, welche Abhängigkeiten sich Entwickler auf ihrem Rechner installieren müssen, um das R-Paket weiterzuentwickeln. Zusätzlich wird hier beschrieben, wie das Deployment in den geschützten Bereich funktioniert.
+
+[Github Actions](https://github.com/dzhw/variableMetadataPreparation/actions) werden verwendet, um das Paket kontinuierlich zu testen und um ein Build Artifact zusammenzustellen, welches in den geschützten Bereich kopiert werden kann.
+
+Der Prozess aus Benutzersicht ist hier dokumentiert:
+https://github.com/dzhw/FDZ_Allgemein/wiki/Variablen-(Variables)
 
 ### 2.4 [dzhw/questionMetadataPreparation](https://github.com/dzhw/questionMetadataPreparation)
+Das Repo [`dzhw/questionMetadataPreparation`](https://github.com/dzhw/questionMetadataPreparation) enthält den Code für ein R-Paket, welches genutzt wird, um Frage-Metadaten zu erzeugen, die dann über den MDM-Client im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) hochgeladen werden können.
+
+Die [README](https://github.com/dzhw/questionMetadataPreparation#readme) beschreibt, welche Abhängigkeiten sich Entwickler auf ihrem Rechner installieren müssen, um das R-Paket weiterzuentwickeln. Zusätzlich wird hier beschrieben, wie das Deployment auf die Rechner der FDZ-Mitarbeiter:innen funktioniert.
+
+[Github Actions](https://github.com/dzhw/questionMetadataPreparation/actions) werden verwendet, um das Paket kontinuierlich zu testen.
+
+Der Prozess aus Benutzersicht ist hier dokumentiert:
+https://github.com/dzhw/FDZ_Allgemein/wiki/Fragen-(Questions)
 
 ### 2.5 [dzhw/mdm-python-client](https://github.com/dzhw/mdm-python-client)
+Das Repo [`dzhw/mdm-python-client`](https://github.com/dzhw/mdm-python-client) enthält den Code für ein Python-Paket, welches von der DZHW-Website (CMS Zope) genutzt, um veröffentlichte Datenpakete anzuzeigen. Der Client nutzt die MDM-API um sich die entsprechenden Metadaten zu holen.
+
+[Github Actions](https://github.com/dzhw/mdm-python-client/actions) werden verwendet, um das Paket kontinuierlich zu testen.
+
+Die [README](https://github.com/dzhw/mdm-python-client#readme) beschreibt, wie der Client zu installieren und zu verwenden ist.
 
 ## 3. Welche Komponenten sind für den Betrieb relevant?
 
@@ -107,7 +135,30 @@ In diesem Abschnitt werden alle Komponenten beschrieben, die für den Betrieb de
 
 Eine Erläuterung der Systemarchitektur und wie es zu dieser gekommen ist, befindet sich [hier](https://github.com/dzhw/metadatamanagement/wiki/Architektur).
 
-### 3.1 AWS / Terraform
+### 3.1 AWS
+Alle AWS Ressourcen des MDMs befinden sich in dem Account `347729458675 (dzhw-mdm-on-aws-pxxx7)`.
+
+Das MDM besteht hauptsächlich aus drei Fargate ([ECS](https://eu-central-1.console.aws.amazon.com/ecs/home?region=eu-central-1#/clusters)) Clustern (jeweils einer für dev, test und prod) und einem Application Load Balancer, der das SSL-Offloading macht und je nach Domäne (dev.metadata.fdz.dzhw.eu, test.metadata.fdz.dzhw.eu, metadata.fdz.dzhw.eu und www.metadata.fdz.dzhw.eu) Anfragen an den Service `metadatamanagement` in dem jeweiligen Fargate Cluster weiterleitet. Der Service `metadatamanagement` besteht aus drei Taskinstanzen (sollte eine abstürzen, wird automatisch eine weitere gestartet), auf die die Anfragen Round-Robin verteilt werden. In der Taskdefinition (z.B. `metadatamanagement-dev-web`) wird festgelegt mit welchen Umgebungsvariablen und welchen Parametern (z.B. CPU, Memory) das Containerimage aus der [AWS ECR](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/metadatamanagement?region=eu-central-1) instanziiert wird. Die Umgebungsvariablen enthalten dabei die Verbindungsdaten zu den benötigten externen Diensten (AWS SES, Scalegrid, elastic, CloudAMQP, da|ra).
+
+Zusätzlich gibt es noch einen Service `metadatamanagement-worker`, der eine weitere Instanz des selben Containers enthält, der aber keine Webanfragen bekommt, sondern Hintergrundaufgaben erledigt. Dazu erhält dieser Container eine Taskdefinition (z.B. `metadatamanagement-dev-worker`) in der die Umgebungsvariable `cf_instance_index=0` gesetzt wird. Die Webcontainer haben die Umgebungsvariable `cf_instance_index=1`.
+
+Zusätzlich zu den genannten Containerinstanzen können zur Laufzeit noch Instanzen des Containerimages [`dzhw/report-task`](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/report-task?region=eu-central-1) erzeugt werden. Diese Instanzen sind kurzlebig, erhalten keine HTTP-Anfragen und werden auch über eine Taskdefinition (z.B. `report-task-dev`) konfiguriert.
+
+Rechnung...
+
+#### 3.1.1 Terraform
+Alle AWS Ressourcen werden mit [Terraform](https://www.terraform.io/) verwaltet. Das entsprechende Terraform Root Modul ist hier zu finden:
+https://github.com/dzhw/metadatamanagement/tree/development/terraform
+
+Um `terraform plan` bzw. `terraform plan` ausführen zu können, muss in das lokale Verzeichnis noch folgende Datei kopiert werden, die die Zugangsdaten zu den externen Diensten enthält, sowie andere sensible Daten enthält:
+```
+s3://metadatamanagement-private/sensitive_variables.tf
+```
+
+Der terraform state liegt hier:
+```
+s3://metadatamanagement-private/terraform.tfstate
+```
 
 ### 3.2 MongoDB (scalegrid)
 MongoDB ist unser primärer Datenstore, d.h. die Domänenobjekte und sonstige Daten werden hier persistiert. Es gibt jeweils eine Collection für die oben erwähnten Domänenobjekte. Zusätzlich gibt es noch Collections von [Javers (prefix `jv`)](https://javers.org/) für die Objektversionierung , User-/Identitymanagement und für Hintergrundaufgaben (Queues und Tasks). GridFS wird ebenfalls genutzt zur Speicherung sogenannter "Attachments" and den Domänenobjekten. Indices werden von der Anwendung (`dzhw/metadatamanagement`) gesetzt.

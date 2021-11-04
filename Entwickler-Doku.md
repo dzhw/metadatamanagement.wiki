@@ -156,7 +156,7 @@ Zusätzlich zu den genannten Containerinstanzen können zur Laufzeit noch Instan
 
 Die Firma tecracer ist unser AWS Reseller und schickt monatlich eine Rechnung über ***alle*** vom DZHW verwendeten Ressourcen. Diese Rechnung muss aufgesplittet werden damit die einzelnen Posten sachlich richtig gezeichnet werden können. Hier ein Beispiel:
  - [Rechnung](files/Beleg_7021001089_Aufsplittung.xlsx)
- - [Aufsplittung](files/7021001089_tecRacer GmbH_AWS-2021-009033.pdf)  
+ - [Aufsplittung](files/7021001089_tecRacer_GmbH_AWS-2021-009033.pdf)  
 
 #### 3.1.1 Terraform
 Alle AWS Ressourcen werden mit [Terraform](https://www.terraform.io/) verwaltet. Das entsprechende Terraform Root Modul ist hier zu finden:

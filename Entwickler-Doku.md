@@ -136,7 +136,17 @@ In diesem Abschnitt werden alle Komponenten beschrieben, die für den Betrieb de
 Eine Erläuterung der Systemarchitektur und wie es zu dieser gekommen ist, befindet sich [hier](https://github.com/dzhw/metadatamanagement/wiki/Architektur).
 
 ### 3.1 AWS
-Alle AWS Ressourcen des MDMs befinden sich in dem Account `347729458675 (dzhw-mdm-on-aws-pxxx7)`.
+Alle AWS Ressourcen des MDMs befinden sich in dem Account `347729458675 (dzhw-mdm-on-aws-pxxx7)`. Anmeldung in der AWS Console geschieht im Account `940499203403 (dzhw-user-management-pxxx1)`, weil hier das Identity und Accessmanagement gemacht wird. Anschließend muss man in die Rolle Admin (`arn:aws:iam::347729458675:role/Admin`) im MDM Account wechseln. Für die AWS CLI legt man sich am besten ein Profil `mdm` an, mit dem man in dem MDM Account arbeiten kann. Dieses wird auch von Terraform verwendet (`~/.aws/config`):
+```
+[default]
+region = eu-central-1
+output = json
+
+[profile mdm]
+region = eu-central-1
+role_arn = arn:aws:iam::347729458675:role/Admin
+source_profile = default
+```
 
 Das MDM besteht hauptsächlich aus drei Fargate ([ECS](https://eu-central-1.console.aws.amazon.com/ecs/home?region=eu-central-1#/clusters)) Clustern (jeweils einer für dev, test und prod) und einem Application Load Balancer, der das SSL-Offloading macht und je nach Domäne (dev.metadata.fdz.dzhw.eu, test.metadata.fdz.dzhw.eu, metadata.fdz.dzhw.eu und www.metadata.fdz.dzhw.eu) Anfragen an den Service `metadatamanagement` in dem jeweiligen Fargate Cluster weiterleitet. Der Service `metadatamanagement` besteht aus drei Taskinstanzen (sollte eine abstürzen, wird automatisch eine weitere gestartet), auf die die Anfragen Round-Robin verteilt werden. In der Taskdefinition (z.B. `metadatamanagement-dev-web`) wird festgelegt mit welchen Umgebungsvariablen und welchen Parametern (z.B. CPU, Memory) das Containerimage aus der [AWS ECR](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/metadatamanagement?region=eu-central-1) instanziiert wird. Die Umgebungsvariablen enthalten dabei die Verbindungsdaten zu den benötigten externen Diensten (AWS SES, Scalegrid, elastic, CloudAMQP, da|ra).
 
@@ -144,13 +154,15 @@ Zusätzlich gibt es noch einen Service `metadatamanagement-worker`, der eine wei
 
 Zusätzlich zu den genannten Containerinstanzen können zur Laufzeit noch Instanzen des Containerimages [`dzhw/report-task`](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/report-task?region=eu-central-1) erzeugt werden. Diese Instanzen sind kurzlebig, erhalten keine HTTP-Anfragen und werden auch über eine Taskdefinition (z.B. `report-task-dev`) konfiguriert.
 
-Rechnung...
+Die Firma tecracer ist unser AWS Reseller und schickt monatlich eine Rechnung über ***alle*** vom DZHW verwendeten Ressourcen. Diese Rechnung muss aufgesplittet werden damit die einzelnen Posten sachlich richtig gezeichnet werden können. Hier ein Beispiel:
+ - [Rechnung](files/Beleg_7021001089_Aufsplittung.xlsx)
+ - [Aufsplittung](files/7021001089_tecRacer GmbH_AWS-2021-009033.pdf)  
 
 #### 3.1.1 Terraform
 Alle AWS Ressourcen werden mit [Terraform](https://www.terraform.io/) verwaltet. Das entsprechende Terraform Root Modul ist hier zu finden:
 https://github.com/dzhw/metadatamanagement/tree/development/terraform
 
-Um `terraform plan` bzw. `terraform plan` ausführen zu können, muss in das lokale Verzeichnis noch folgende Datei kopiert werden, die die Zugangsdaten zu den externen Diensten enthält, sowie andere sensible Daten enthält:
+Um `terraform plan` bzw. `terraform apply` ausführen zu können, muss in das lokale Verzeichnis noch folgende Datei kopiert werden, die die Zugangsdaten zu den externen Diensten, sowie andere sensible Daten enthält:
 ```
 s3://metadatamanagement-private/sensitive_variables.tf
 ```

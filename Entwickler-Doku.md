@@ -22,7 +22,7 @@ Eine aus dem Code generierte JavaDoc kann [hier](https://dzhw.github.io/metadata
 ### 1.1 [Datenaufbereitungsprojekte](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/projectmanagement/domain/DataAcquisitionProject.html)
 Datenaufbereitungsprojekte oder kurz Projekte werden durch angemeldete Publisher in der Seitenleiste des Clients angelegt und im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) bearbeitet.
 
-Projekte - und damit die in dem Projekt angelegten Metadaten - können entweder der Gruppe der Publisher oder der Gruppe der Data Provider zur Bearbeitung zugewiesen sein. Das Zuweisen zur jeweils anderen Projektgruppe ist im Projektcockpit möglich. Ein Projekt dient entweder der Veröffentlichung eines Datenpakets und seiner Metadaten, oder der Veröffentlichung eines Analysepakets und seiner Metadaten. Mit der Veröffentlichung einer Version größer oder gleich 1.0.0 werden die Metadaten auch über da|ra veröffentlicht und dabei wird eine DOI (Digital Object Identifier) registriert. Details dazu finden sich hier:
+Projekte - und damit die in dem Projekt angelegten Metadaten - können entweder der Gruppe der Publisher oder der Gruppe der Data Provider zur Bearbeitung zugewiesen sein. Das Zuweisen zur jeweils anderen Projektgruppe ist im Projektcockpit möglich. Ein Projekt dient entweder der Veröffentlichung eines Datenpakets und seiner Metadaten, oder der Veröffentlichung eines Analysepakets und seiner Metadaten. Mit der Veröffentlichung einer Version größer oder gleich 1.0.0 werden die Metadaten auch über da|ra veröffentlicht und dabei wird eine DOI (Digital Object Identifier) zu dem entsprechenden Datenpaket oder Analysepaket registriert. Details dazu finden sich hier:
 https://github.com/dzhw/metadatamanagement/wiki/Metadata-and-DOI-registration-at-dara
 
 Bei der Veröffentlichung einer Projektversion entstehen "Schattenkopien" der aktuellen Mastermetadaten, d.h. jedes Objekt des Projektes (Datenpaket, Erhebungen, Instrumente, Fragen, Datensätze, Variablen Analysepaket, ... und Attachments) wird kopiert. Schattenkopien kennen die optionale ID ihrer Nachfolgerversion (`successorId`) und die ID ihres Masters (`masterId`). Masterobjekte erkennt man daran, dass `id` und `masterId` übereinstimmen. Die Schattenkopien haben eine `id` der Form `{masterId}-{version}`. Schattenkopien mit Version größer oder gleich 1.0.0 können nicht gelöscht werden, da bei da|ra eine öffentlich zugängliche Landing Page (die öffentliche Datenpaket- bzw. Analysepaketdetailseite) registriert wurde. Wenn ein Nachfolgeversion existiert können Projektversionen jedoch im Projektcockpit versteckt werden, so dass sie nicht mehr bestellbar sind.
@@ -34,11 +34,11 @@ Der Code für das Projektmanagement befindet sich in den folgenden fachlichen Sl
 - Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/dataacquisitionprojectmanagement
 
 ### 1.2 [Datenpakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datapackagemanagement/domain/DataPackage.html)
-[Datenpakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datapackagemanagement/domain/DataPackage.html) auch SUFs (Scientific-Use-Files) genannt, sind die Daten, die das FDZ der wissenschaftlichen Community zur Verfügung stellt. Public User können veröffentlichte Datenpakete über den Warenkorb im MDM beantragen.
+[Datenpakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datapackagemanagement/domain/DataPackage.html), auch SUFs (Scientific-Use-Files) genannt, sind die Daten, die das FDZ der wissenschaftlichen Community zur Verfügung stellt. Public User können veröffentlichte Datenpakete über den Warenkorb im MDM beantragen.
 
-Ein Projekt enthält maximal ein Datenpaket und seine untergeordneten Domänenobjekte (Erhebungen, Datensätze, Variablen, Instrumente und Frage). Datenpakete werden mit Javers versioniert. Sie können Attachments (z.B. den Daten- und Methodenbericht) haben, welche in GridFS gespeichert werden und deren Metadaten ebenfalls mit Javers versioniert werden. Die Datenpaketübersicht ist eines dieser Attachments, welches jedoch automatisiert mit dem `dzhw/report-task` erzeugt werden kann. Manche Felder von Datenpaketen (z.B. `description`) können Markdown zur Formatierung beinhalten.
+Ein Projekt enthält maximal ein Datenpaket und seine untergeordneten Domänenobjekte (Erhebungen, Datensätze, Variablen, Instrumente und Frage). Datenpakete werden mit Javers versioniert. Sie können Attachments (z.B. den Daten- und Methodenbericht) haben, welche in GridFS gespeichert werden und deren Metadaten ebenfalls mit Javers versioniert werden. Die Datenpaketübersicht ist eines dieser Attachments, welches automatisiert mit dem `dzhw/report-task` erzeugt werden kann. Manche Felder von Datenpaketen (z.B. `description`) können Markdown zur Formatierung beinhalten.
 
-Die Erfassung der Datenpakete und ihrer Attachments geschieht über das Projektcockpit in einer Eingabemaske. Bei Veröffentlichung des Projektes entstehen, wie unter 1.1 beschrieben, Schattenkopien.
+Die Erfassung der Datenpakete und ihrer Attachments geschieht über das Projektcockpit in einer Eingabemaske. Bei Veröffentlichung des Projektes entstehen, wie unter 1.1 beschrieben, Schattenkopien. Zusätzlich wird bei Versionen größer oder gleich 1.0.0 eine DOI zu dem Datenpakt registriert (siehe auch 1.1).
 
 Der Code für das Datenpaketmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/datapackagemanagement
@@ -71,19 +71,19 @@ Der Code für das Erhebungsmanagement befindet sich in den folgenden fachlichen 
 
 Ein Instrument kann mehrere Fragen enthalten. Eine Frage gehört immer zu genau einem Instrument. Fragen können mehrere Bilder haben, auf welchen die Frage im Orginalfragebogen zu sehen ist. Diese Bilder werden in GridFS gespeichert.
 
-Die Erfassung der Fragen und ihrer Bilder geschieht über Upload der Fragemetadaten im Projektcockpit. Die Erstellung der hochladbaren Fragemetadaten passiert mit dem R-Paket `dzhw/questionMetadataPreparation`. Der genaue Prozess ist hier beschrieben:
+Die Erfassung der Fragen und ihrer Bilder geschieht über Upload der Fragemetadaten im Projektcockpit. Die Erstellung der hochladbaren Fragemetadaten passiert mit dem R-Paket [`dzhw/questionMetadataPreparation`](https://github.com/dzhw/questionMetadataPreparation). Der genaue Prozess ist hier beschrieben:
 https://github.com/dzhw/FDZ_Allgemein/wiki/Fragen-(Questions)
 
 Bei Veröffentlichung des Projektes entstehen, wie unter 1.1 beschrieben, Schattenkopien der Fragen und ihrer Bilder.
 
-Der Code für das Fragenmanagement befindet sich in den folgenden fachlichen Slices:
+Der Code für das Fragenmanagement im MDM befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/questionmanagement
 - Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/questionmanagement
 
 #### 1.2.4 [Datensätze](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datasetmanagement/domain/DataSet.html)
 [Datensätze](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datasetmanagement/domain/DataSet.html) beschreiben die analysierbaren Dateien (z.B. Stata-Files), die mit einem Datenpaket der Datennutzer:in zur Verfügung gestellt werden.
 
-Ein Datensatz kann Daten aus mehreren Erhebungen enthalten und aus einer Erhebung können mehrere Datensätze resultieren. Datensätze werden mit Javers versioniert. Sie können Attachments haben, welche in GridFS gespeichert werden und deren Metadaten ebenfalls mit Javers versioniert werden. Der Datensatzreport (aka Codebook oder Variablenreport) ist eines dieser Attachments, welches jedoch automatisiert mit dem `dzhw/report-task` erzeugt werden kann. Manche Felder von Datensätzen können Markdown zur Formatierung beinhalten.
+Ein Datensatz kann Daten aus mehreren Erhebungen enthalten und aus einer Erhebung können mehrere Datensätze resultieren. Datensätze werden mit Javers versioniert. Sie können Attachments haben, welche in GridFS gespeichert werden und deren Metadaten ebenfalls mit Javers versioniert werden. Der Datensatzreport (aka Codebook oder Variablenreport) ist eines dieser Attachments, welches automatisiert mit dem `dzhw/report-task` erzeugt werden kann. Manche Felder von Datensätzen können Markdown zur Formatierung beinhalten.
 
 Die Erfassung der Datensätze und ihrer Attachments geschieht über das Projektcockpit in einer Eingabemaske (siehe [hier](https://github.com/dzhw/FDZ_Allgemein/wiki/Datens%C3%A4tze-(Datasets))). Bei Veröffentlichung des Projektes entstehen, wie unter 1.1 beschrieben, Schattenkopien.
 
@@ -96,10 +96,10 @@ Der Code für das Datensatzmanagement befindet sich in den folgenden fachlichen 
 
 Ein Datensatz kann mehrere Variablen beinhalten. Eine Variable gehört dabei zu genau einem Datensatz und wurde in mehreren Erhebungen mit potentiell mehreren Fragen gemessen.
 
-Die Erfassung der Variablen geschieht über Upload der Variablenmetadaten im Projektcockpit. Die Erstellung der hochladbaren Variablenmetadaten passiert mit dem R-Paket `dzhw/variableMetadataPreparation`. Der genaue Prozess ist hier beschrieben:
+Die Erfassung der Variablen geschieht über Upload der Variablenmetadaten im Projektcockpit. Die Erstellung der hochladbaren Variablenmetadaten passiert mit dem R-Paket [`dzhw/variableMetadataPreparation`](https://github.com/dzhw/variableMetadataPreparation). Der genaue Prozess ist hier beschrieben:
 https://github.com/dzhw/FDZ_Allgemein/wiki/Variablen-(Variables)
 
-Der Code für das Variablenmanagement befindet sich in den folgenden fachlichen Slices:
+Der Code für das Variablenmanagement im MDM befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/variablemanagement
 - Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/variablemanagement
 
@@ -129,12 +129,25 @@ Der Code für das Publikationsmanagement befindet sich in den folgenden fachlich
 - Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/relatedpublicationmanagement
 
 ### 1.5 [Analysepakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/analysispackagemanagement/domain/AnalysisPackage.html)
-versionierbar, schattenkopierbar, hat attachments,
+[Analysepakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/analysispackagemanagement/domain/AnalysisPackage.html), auch Skripte genannt, werden neben Datenpaketen der wissenschaftlichen Community vom FDZ zur Verfügung stellt. Public User können veröffentlichte Analysepakete über den Warenkorb im MDM beantragen.
+
+Ein Projekt enthält maximal ein Analysepaket. Analysepakete werden mit Javers versioniert. Sie können Attachments haben, welche in GridFS gespeichert werden und deren Metadaten ebenfalls mit Javers versioniert werden. Ein Analysepaket kann mehrere Skripte enthalten, zu welchen ebenfalls jeweils ein Attachment gehören kann. Manche Felder von Analysepaketen (z.B. `description`) können Markdown zur Formatierung beinhalten.
+
+Die Erfassung der Analysepakete und ihrer Attachments geschieht über das Projektcockpit in einer Eingabemaske. Bei Veröffentlichung des Projektes entstehen, wie unter 1.1 beschrieben, Schattenkopien. Zusätzlich wird bei Versionen größer oder gleich 1.0.0 eine DOI zu dem Analysepaket registriert (siehe auch 1.1).
+
+Der Code für das Analysepaketmanagement befindet sich in den folgenden fachlichen Slices:
+- Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/analysispackagemanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/analysispackagemanagement
 
 ### 1.6 [Warenkorb (Order)](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/ordermanagement/domain/Order.html)
+Public User können sich im MDM einen Warenkorb bestehend aus Datenpaketen und/oder Analysepaketen zusammenstellen. Dieser Warenkorb wird beim ersten Klick auf "Kostenlos beantragen" als [Order](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/ordermanagement/domain/Order.html) gespeichert. Die User werden anschließend mit der Order-ID an das DLP (Dienstleistungsportal) weitergeleitet. Das DLP holt sich dann über die [REST-API](https://metadata.fdz.dzhw.eu/api/swagger-ui/index.html?configUrl=/api/api-docs/swagger-config#/Order%20Resource) die entsprechende Order vom MDM, so dass der Beantragungsprozess im DLP starten kann.
+
+Der Code für das Ordermanagement befindet sich in den folgenden fachlichen Slices:
+- Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/ordermanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/ordermanagement
 
 ## 2. Welche Komponenten sind weiterzuentwickeln?
-In diesem Abschnitt werden alle Komponenten, die für das MDM entwickelt wurden und die somit für die Weiterentwicklung relevant sind, beschrieben. Das folgende Bild gibt eine grobe Übersicht.
+In diesem Abschnitt werden alle Komponenten beschrieben, die für das MDM entwickelt wurden und die somit für die Weiterentwicklung relevant sind. Das folgende Bild gibt eine grobe Übersicht.
 ![Architekturübersicht](images/architecture/overview.JPG)
 
 Die folgenden Repos enthalten den Code der eigenentwickelten Komponenten.

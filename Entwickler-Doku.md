@@ -4,6 +4,8 @@ Dieses Dokument soll Entwicklern als Einstieg in die Weiterentwicklung des MDM d
 2. Welche Komponenten sind weiterzuentwickeln?
 3. Welche Komponenten sind für den Betrieb relevant?
 
+In diesem Dokument werden weitere Dokumente verlinkt, die einen höheren Detaillierungsgrad haben und daher auch gelesen werden sollten.
+
 ## 1. Was macht das MDM eigentlich?
 Das [MDM (MetaDataManagement)](https://metadata.fdz.dzhw.eu) verwaltet und veröffentlicht die Metadaten zu den Forschungsdaten (SUFs und CUFs, Scientific-Use-Files und Campus-Use-Files), die das FDZ (Forschungsdatenzentrum) Studierenden und Forschenden zur Verfügung stellt. Es unterscheidet dabei im wesentlichen die folgenden Benutzerrollen:
 1. Public User (Studierende und Forschende, die Zugang zu Forschungsdaten des FDZs beantragen wollen)
@@ -156,34 +158,61 @@ In diesem Abschnitt werden alle Komponenten beschrieben, die für das MDM entwic
 Die folgenden Repos enthalten den Code der eigenentwickelten Komponenten.
 
 ### 2.1 [dzhw/metadatamanagement](https://github.com/dzhw/metadatamanagement)
-Das Repo [`dzhw/metadatamanagement`](https://github.com/dzhw/metadatamanagement) enthält das Frontend und das Backend des MDMs:
-- Frontend (AngularJS): https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp
-- Backend (Spring Boot, Spring MVC): https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement
+Das Repo [`dzhw/metadatamanagement`](https://github.com/dzhw/metadatamanagement) ist das Hauptrepo des MDM und enthält sowohl das Frontend als auch das Backend des MDMs:
+- Frontend (AngularJS, AngularJS Material): https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp
+- Backend (Spring Boot, Spring MVC, Spring Security, Spring Data Mongo): https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement
+
+In den [Issues](https://github.com/dzhw/metadatamanagement/issues) findet sowohl das Management der [Scrum Backlog Items](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22), als auch das Tracking der [Bugs](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abug%22) aller hier genannten Repos statt.
 
 Die [README](https://github.com/dzhw/metadatamanagement#readme) beschreibt, welche Abhängigkeiten sich sowohl Frontend- als auch Backendentwickler auf ihrem Rechner installieren müssen, um das MDM weiterzuentwickeln.
-ci/cd (branches, master protected)
+
+[GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) werden verwendet, um das Paket kontinuierlich zu testen und zu deployen. Jede Nacht werden End-to-End-Tests ausgeführt, die das [Devsystem](https://dev.metadata.fdz.dzhw.eu) mit Hilfe des [Robotframeworks](https://robotframework.org/) und [Saucelabs](https://saucelabs.com/) aus Benutzersicht testen. Der Code für die E2E-Tests ist hier zu finden:
+https://github.com/dzhw/metadatamanagement/tree/development/src/test/robotframework
+
+Bei jedem Push von Commits werden durch GitHub Actions JUnit-Tests (Backend) und Jasmine-Tests (Frontend) ausgeführt. Diese sind hier zu finden:
+- Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/test/java
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/test/javascript
+
+Abnahmetests durch FDZ-Mitarbeiter:innen finden auf dem [Testsystem](https://test.metadata.fdz.dzhw.eu) statt.
+
+Grundsätzlich soll der Commit Flow von neuen Features wie folgt sein:
+`feature-branch` -> `development` -> `test` -> `release` -> `master`
+
+Kleinere Änderungen, von denen klar ist, dass sie bis zum Sprintende fertig werden, können auch direkt im `development`-Branch entwickelt werden. Der Branch `master` ist geschützt, das heißt, dass nur über Pull Requests Commits in diesen Branch eingespielt werden können.
+
+Die Commits auf den Branches `development`, `test` und `master` werden durch [GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) automatisch zur [Amazon Container Registry (ECR)](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/metadatamanagement?region=eu-central-1) mit entsprechenden Tags (z.B. `master=latest-prod`) gepusht. Damit stehen sie dem entsprechenden Fargate Cluster (siehe 3.1) zur Verfügung. Da die aktiven Tasks des Clusters beendet werden und mit dem jeweils aktuellsten Containerimage neu gestartet werden, sind die Änderungen auf dem entsprechenden Stage nach kurzer Downtime live.
+
+issue management
 testing (integration, e2e, codecov)
 snyk, saucelabs, zenodo
 dev/test/prod
+
 #### 2.1.1 [dzhw/metadatamanagement-modelio](https://github.com/dzhw/metadatamanagement-modelio)
-https://sourceforge.net/projects/modeliouml/files/3.4.1/
-java 1.8
+Das Repo [`dzhw/metadatamanagement-modelio`](https://github.com/dzhw/metadatamanagement-modelio) enthält das Domänenmodell (als UML-Klassendiagramm). Dieses wurde mit [Modelio 3.4.1](https://sourceforge.net/projects/modeliouml/files/3.4.1/) erstellt, welches nur unter Java 1.8 läuft.
 
 #### 2.1.2 [dzhw/fdz-paginator](https://github.com/dzhw/fdz-paginator)
+Das Repo [`dzhw/fdz-paginator`](https://github.com/dzhw/fdz-paginator) enthält einen mit AngularJS und AngularJS Material geschriebenen Paginator, welcher vom MDM verwendet wird, um Suchergebnisse seitenweise darzustellen.
+
+[Github Actions](https://github.com/dzhw/fdz-paginator/actions) werden verwendet, um das Paket kontinuierlich zu testen. Beim Release einer neuen Version (Tag mit prefix "v" wird gepusht) wird das AngularJS Modul automatisch von [GitHub Actions](https://github.com/dzhw/fdz-paginaror/actions) bei [NPM](https://www.npmjs.com/package/fdz-paginator) veröffentlicht.
 
 ### 2.2 [dzhw/report-task](https://github.com/dzhw/report-task)
 Das Repo [`dzhw/report-task` (früher `dzhw/dataset-report-task`)](https://github.com/dzhw/report-task) enthält den Code für den containerisierten Spring Cloud Task der Datensatzreports und Datenpaketübersichten erzeugt. Angemeldete MDM User können Taskinstanzen auf der Datenpaketdetailseite  bzw. auf der Datensatzdetailseite durch Klick auf den PDF-Button starten. Das MDM startet dann über die AWS Fargate API eine Taskinstanz. Der Task befüllt anschließend über die MDM-API ein Latex-Template und erzeugt daraus ein PDF, was dann über die MDM-API hochgeladen wird. Bei Beendigung des Tasks versendet das MDM eine E-Mail an den MDM User, der den Task gestartet hat.
 
 Die [README](https://github.com/dzhw/report-task#readme) beschreibt, welche Abhängigkeiten sich Entwickler auf ihrem Rechner installieren müssen, um den Task weiterzuentwickeln.
 
-Die Commits auf den Branches `development`, `test` und `master` werden durch [GitHub Actions](https://github.com/dzhw/report-task/actions) automatisch zur Amazon Container Registry (ECR) mit entsprechenden Tags (z.B. `master=latest-prod`) gepusht. Damit stehen sie den entsprechenden MDM Stages zur Verfügung. Der Branch `master` ist geschützt, das heißt, dass nur über Pull Requests Commits in diesen Branch eingespielt werden können.
+Die Commits auf den Branches `development`, `test` und `master` werden durch [GitHub Actions](https://github.com/dzhw/report-task/actions) automatisch zur [Amazon Container Registry (ECR)](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/report-task?region=eu-central-1) mit entsprechenden Tags (z.B. `master=latest-prod`) gepusht. Damit stehen sie den entsprechenden MDM Stages zur Verfügung.
+
+Grundsätzlich soll der Commit Flow von neuen Features wie folgt sein:
+`feature-branch` -> `development` -> `test` -> `release` -> `master`
+
+Kleinere Änderungen, von denen klar ist, dass sie bis zum Sprintende fertig werden, können auch direkt im `development`-Branch entwickelt werden. Der Branch `master` ist geschützt, das heißt, dass nur über Pull Requests Commits in diesen Branch eingespielt werden können.
 
 ### 2.3 [dzhw/variableMetadataPreparation](https://github.com/dzhw/variableMetadataPreparation)
 Das Repo [`dzhw/variableMetadataPreparation`](https://github.com/dzhw/variableMetadataPreparation) enthält den Code für ein R-Paket, welches im geschützten Bereich genutzt wird, um aus Stata-Datensätzen Variablen-Metadaten zu extrahieren, die dann über den MDM-Client im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) hochgeladen werden können.
 
 Die [README](https://github.com/dzhw/variableMetadataPreparation#readme) beschreibt, welche Abhängigkeiten sich Entwickler auf ihrem Rechner installieren müssen, um das R-Paket weiterzuentwickeln. Zusätzlich wird hier beschrieben, wie das Deployment in den geschützten Bereich funktioniert.
 
-[Github Actions](https://github.com/dzhw/variableMetadataPreparation/actions) werden verwendet, um das Paket kontinuierlich zu testen und um ein Build Artifact zusammenzustellen, welches in den geschützten Bereich kopiert werden kann.
+[Github Actions](https://github.com/dzhw/variableMetadataPreparation/actions) werden verwendet, um das Paket kontinuierlich zu testen und um ein Build Artifact zusammenzustellen, welches in den geschützten Bereich kopiert werden kann. Wenn es neuere Versionen von den in der `DESCRIPTION` festgelegten R-Paketen gibt, schlägt der Build aktuell fehl. Dann müssen die aktuellen Versionen in die `DESCRIPTION` eingetragen werden.
 
 Der Prozess aus Benutzersicht ist hier dokumentiert:
 https://github.com/dzhw/FDZ_Allgemein/wiki/Variablen-(Variables)
@@ -193,7 +222,7 @@ Das Repo [`dzhw/questionMetadataPreparation`](https://github.com/dzhw/questionMe
 
 Die [README](https://github.com/dzhw/questionMetadataPreparation#readme) beschreibt, welche Abhängigkeiten sich Entwickler auf ihrem Rechner installieren müssen, um das R-Paket weiterzuentwickeln. Zusätzlich wird hier beschrieben, wie das Deployment auf die Rechner der FDZ-Mitarbeiter:innen funktioniert.
 
-[Github Actions](https://github.com/dzhw/questionMetadataPreparation/actions) werden verwendet, um das Paket kontinuierlich zu testen.
+[Github Actions](https://github.com/dzhw/questionMetadataPreparation/actions) werden verwendet, um das Paket kontinuierlich zu testen. Wenn es neuere Versionen von den in der `DESCRIPTION` festgelegten R-Paketen gibt, schlägt der Build aktuell fehl. Dann müssen die aktuellen Versionen in die `DESCRIPTION` eingetragen werden.
 
 Der Prozess aus Benutzersicht ist hier dokumentiert:
 https://github.com/dzhw/FDZ_Allgemein/wiki/Fragen-(Questions)

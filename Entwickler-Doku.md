@@ -15,10 +15,12 @@ Das [MDM (MetaDataManagement)](https://metadata.fdz.dzhw.eu) verwaltet und verö
 
 Public User können veröffentlichte Forschungsdaten (Datenpakete) im MDM suchen und in ihren Warenkorb legen. Der Beantragungsprozess findet dann im [DLP (Dienstleistungsportal)](https://www.fdz.dzhw.eu/de/form/data-usage-application) statt, welches sich den Warenkorb über die [Order-API](https://metadata.fdz.dzhw.eu/api/swagger-ui/index.html?configUrl=/api/api-docs/swagger-config#/Order%20Resource) des MDM holt.
 
-Data Provider und Publisher müssen sich im MDM anmelden. Sie arbeiten gemeinsam in einem Datenaufbereitungsprojekt daran, die Metadaten zu den Forschungsdaten zu erfassen, um sie zu veröffentlichen. Das folgende Diagramm gibt einen Überblick über die Domänenobjekte und ihre Relationen.
+Data Provider und Publisher müssen sich im MDM anmelden. Sie arbeiten gemeinsam in einem Datenaufbereitungsprojekt daran, die Metadaten zu den Forschungsdaten zu erfassen, um sie zu veröffentlichen.
+
+Das folgende Diagramm gibt einen Überblick über die Domänenobjekte und ihre Relationen.
 ![Domain Model](images/domain-model.png)
 
-Eine aus dem Code generierte JavaDoc kann [hier](https://dzhw.github.io/metadatamanagement/) gefunden werden.
+Eine aus dem Code generierte JavaDoc kann [hier](https://dzhw.github.io/metadatamanagement/) gefunden werden. Nachfolgend werden die Domänenobjekte erläutert.
 
 ### 1.1 [Datenaufbereitungsprojekte](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/projectmanagement/domain/DataAcquisitionProject.html)
 Datenaufbereitungsprojekte oder kurz Projekte werden durch angemeldete Publisher in der Seitenleiste des Clients angelegt und im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) bearbeitet.

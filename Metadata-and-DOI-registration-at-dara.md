@@ -1,8 +1,8 @@
 <h2> Introduction </h2>
 
-This document describes how the MDM uses the [da|ra][]<sup>1</sup> API to publish its metadata and to register a DOI (Digital Object Identifier) for each of its data package versions.
+This document describes how the MDM uses the [da|ra][]<sup>1</sup> API to publish its metadata and to register a DOI (Digital Object Identifier) for each of its data package or analysis package versions.
 
-The [VerbundFDB](https://www.forschungsdaten-bildung.de)<sup>2</sup> harvests the published metadata from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions are also described in this document.
+The [VerbundFDB](https://www.forschungsdaten-bildung.de)<sup>2</sup> harvests the published metadata of data packages from da|ra in order to make it available in its [data search](https://www.forschungsdaten-bildung.de/studienliste.php?la=de). It has therefore introduced some additional restrictions to the metadata schema of da|ra. These restrictions do not apply to analysis packages.
 
 [This is an example of a registered data package at da|ra.](https://www.da-ra.de/dara/search/search_show?v=1&res_id=652684&lang=en&mdlang=en&detail=true&q=defaultSearch%3A%28dzhw%29&rtList=&personal=false&widget=&widgetclient=&offset=0&max=10)
 
@@ -19,18 +19,22 @@ The following questions are answered in this document:
 <!-- /TOC -->
 
 ## When does the MDM send metadata to da|ra? When does it register a DOI?
-The MDM sends metadata of a data package to [da|ra][] in case of the following events:
-1. Non-beta release of a **new version** of data package (version >= 1.0.0):<br>
-In this case the metadata of a data package version is sent to [da|ra][] for the first time (e. g. version 1.0.0 or 2.0.0). Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][]. The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
-2. Re-release of an **existing version** of data package (version >= 1.0.0):<br>
+The MDM sends metadata of a data package or an analysis package to [da|ra][] in case of the following events:
+1. Non-beta release of a **new version** of project  (version >= 1.0.0):<br>
+In this case the metadata of a data package or an anlysis package version is sent to [da|ra][] for the first time (e. g. version 1.0.0 or 2.0.0). Therefore a new DOI (`10.21249/DZHW:${projectId}:${version}`) is registered at [DataCite][] by [da|ra][]. The release is triggered by clicking the release button in the [project cockpit][] of the MDM.
+2. Re-release of an **existing version** of a project (version >= 1.0.0):<br>
 In this case the metadata at [da|ra][] is updated (overwritten). The release is triggered by clicking the release button in the [project cockpit][] of the MDM using the same version number as before.
-3. Related publications of a data package have changed:<br>
-In this case the metadata at [da|ra][] is updated (overwritten) automatically by importing the Citavi database.
-4. Data package version (aka shadow copy) has been hidden in the MDM:<br>
-In this case, the data package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The delivered metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
+3. Related publications of a data package or an analysis package have changed (via import of the Citavi database):<br>
+In this case the metadata at [da|ra][] is updated (overwritten) automatically.
+4. Project version (aka shadow copy) has been hidden in the MDM:<br>
+In this case, the data package or analysis package is updated (overwritten) at da|ra meaning it is marked as "not available" at da|ra. The delivered metadata is still available at da|ra, but the version is no longer available for public users of the MDM at all.
 
 ## Which metadata does the MDM send to da|ra?
-In each of the above cases a complete XML document is sent to [da|ra][]. The current template for the XML document can be found [here](https://github.com/dzhw/metadatamanagement/blob/development/src/main/resources/templates/dara/register.xml.tmpl).
+In each of the above cases a complete XML document is sent to [da|ra][]. Depending on the project configuration either a data package is sent to da|ra or an analysis package.
+
+### Data Package
+
+The current template for the XML document for data packages can be found [here](https://github.com/dzhw/metadatamanagement/blob/development/src/main/resources/templates/dara/register_data_package.xml.tmpl).
 
 The following table describes the mapping from the MDM domain model to da|ra's XML schema. It also shows which XML elements have further restrictions introduced by the VerbundFDB.<sup>3</sup>
 
@@ -86,6 +90,46 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>31.1.3</sub>|<sub>relation.&shy;relationType</sub>|<sub>---</sub>|<sub>constant: IsNewVersionOf</sub>|<sub>[Appendix][] 4.1.9</sub>|<sub>---</sub>|
 |<sub>32.1.2.1</sub>|<sub>publication.&shy;unstructuredPublication.&shy;freetext</sub>|<sub>dataPackage.&shy;publications[].&shy;sourceReference</sub>|<sub>---</sub>|<sub>---</sub>|<sub>---</sub>|
 
+### Analysis Package
+
+The current template for the XML document for analysis packages can be found [here](https://github.com/dzhw/metadatamanagement/blob/development/src/main/resources/templates/dara/register_analysis_package.xml.tmpl).
+
+The following table describes the mapping from the MDM domain model to da|ra's XML schema.
+
+|<sub>da\|ra sequence</sub>|<sub>da\|ra property</sub>|<sub>MDM property</sub>|<sub>MDM computed from ... </sub>|<sub>da\|ra restrictions (controlled vocabulary)</sub>|
+|:---|:---|:---|:---|:---|
+|<sub>1</sub>|<sub>resouceType</sub>|<sub>---</sub>|<sub>constant: Collection</sub>|<sub>mandatory ([Appendix][] 4.1.1)</sub>|
+|<sub>3.1</sub>|<sub>resourceIdentifier</sub>|<sub>---</sub>|<sub>dzhw:${dataAcquisitionProject.&shy;masterId}:1.0.0</sub>|<sub>mandatory (since we might want to update metadata)</sub>|
+|<sub>3.2</sub>|<sub>currentVersion</sub>|<sub>dataAcquisitionProject.&shy;release.&shy;version</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>4.1.2</sub>|<sub>title.&shy;titleName</sub>|<sub>analysisPackage.&shy;title in en and de</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>7.1.1.1</sub>|<sub>creator.&shy;person.&shy;firstName</sub>|<sub>analysisPackage.&shy;authors[].&shy;firstName</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>7.1.1.2</sub>|<sub>creator.&shy;person.&shy;middleName</sub>|<sub>analysisPackage.&shy;authors[].&shy;middleName</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>7.1.1.3</sub>|<sub>creator.&shy;person.&shy;lastName</sub>|<sub>analysisPackage.&shy;authors[].&shy;lastName</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>7.1.1.4.1.1</sub>|<sub>creator.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierURI</sub>|<sub>analysisPackage.&shy;authors[].&shy;orcid</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>7.1.1.4.1.2</sub>|<sub>creator.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierSchema</sub>|<sub>---</sub>|<sub>constant: ORCID</sub>|<sub>---</sub>|
+|<sub>7.1.2.1</sub>|<sub>creator.&shy;institution.&shy;institutionName</sub>|<sub>analysisPackage.&shy;institutions[] in de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>8.1</sub>|<sub>dataUrl</sub>|<sub>---</sub>|<sub>Prod URL of analysis package version</sub>|<sub>mandatory</sub>|
+|<sub>9</sub>|<sub>doiProposal</sub>|<sub>---</sub>|<sub>DZHW:${dataAcquisitionProject.&shy;masterId}:${dataAcquisitionProject.&shy;release.&shy;version}</sub>|<sub>mandatory (since we might want to register a new DOI)</sub>|
+|<sub>10.1</sub>|<sub>publicationDate.&shy;date</sub>|<sub>dataAcquisitionProject.&shy;release.&shy;firstDate</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>13.1</sub>|<sub>availability.&shy;availabilityType</sub>|<sub>---</sub>|<sub>constant: Delivery<br> if analysisPackage is hidden: NotAvailable</sub>|<sub>mandatory ([Appendix][] 4.1.3)</sub>|
+|<sub>13.2</sub>|<sub>availability.&shy;availabilityFree</sub>|<sub>---</sub>|<sub>constant: "Download oder Beantragung notwendig unter..."/"Download or application necessary under ..." in de and en</sub>|<sub>---</sub>|
+|<sub>19</sub>|<sub>freeKeywords</sub>|<sub>---</sub>|<sub>analysisPackage.&shy;tags in de and en</sub>|<sub>---</sub>|
+|<sub>20.1.2</sub>|<sub>description.&shy;freetext</sub>|<sub>analysisPackage.&shy;description in de and en</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>20.1.3</sub>|<sub>description.&shy;type</sub>|<sub>---</sub>|<sub>constant: Abstract</sub>|<sub>[Appendix][] 4.1.4</sub>|
+|<sub>26.1.1.1</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>analysisPackage.&shy;dataCurators[].&shy;firstName</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>26.1.1.2</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>analysisPackage.&shy;dataCurators[].&shy;middleName</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>26.1.1.3</sub>|<sub>contributor.&shy;person.&shy;firstName</sub>|<sub>analysisPackage.&shy;dataCurators[].&shy;lastName</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>26.1.1.4</sub>|<sub>contributor.&shy;person.&shy;contributorType</sub>|<sub>---</sub>|<sub>constant: DataCurator</sub>|<sub>[Appendix][] 4.1.6</sub>|
+|<sub>26.1.1.5.1.1</sub>|<sub>contributor.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierURI</sub>|<sub>analysisPackage.&shy;dataCurators[].&shy;orcid</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>26.1.1.5.1.2</sub>|<sub>contributor.&shy;person.&shy;personIDs.&shy;personID.&shy;identifierSchema</sub>|<sub>---</sub>|<sub>constant: ORCID</sub>|<sub>---</sub>|
+|<sub>26.1.2.1</sub>|<sub>contributor.&shy;institution.&shy;institutionName</sub>|<sub>---</sub>|<sub>constant: FDZ-DZHW</sub>|<sub>---</sub>|
+|<sub>26.1.2.2</sub>|<sub>contributor.&shy;institution.&shy;contributorType</sub>|<sub>---</sub>|<sub>constant: Distributor</sub>|<sub>[Appendix][] 4.1.6</sub>|
+|<sub>27.1.2.1</sub>|<sub>fundingReference.&shy;institution.&shy;institutionName</sub>|<sub>analysisPackage.&shy;sponsors[] in de if available else en</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>30.1.2</sub>|<sub>note.&shy;text</sub>|<sub>analysisPackage.&shy;annotations in de and en</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>31.1.1</sub>|<sub>relation.&shy;identifier</sub>|<sub>---</sub>|<sub>if available, DOI of previous version</sub>|<sub>---</sub>|<sub>---</sub>|
+|<sub>31.1.2</sub>|<sub>relation.&shy;identifierType</sub>|<sub>---</sub>|<sub>constant: DOI </sub>|<sub>---</sub>|
+|<sub>31.1.3</sub>|<sub>relation.&shy;relationType</sub>|<sub>---</sub>|<sub>constant: IsNewVersionOf</sub>|<sub>[Appendix][] 4.1.9</sub>|
+|<sub>32.1.2.1</sub>|<sub>publication.&shy;unstructuredPublication.&shy;freetext</sub>|<sub>analysisPackage.&shy;publications[].&shy;sourceReference</sub>|<sub>---</sub>|<sub>---</sub>|
 
 ## Where can I find the current metadata schema of da|ra?
 The metadata XML schema is best described [here](files/dara_specification.pdf). A short description of the da|ra web service API can be found [here](files/dara_API.pdf).

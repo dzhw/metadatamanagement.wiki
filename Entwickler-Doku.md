@@ -182,10 +182,10 @@ Kleinere Änderungen, von denen klar ist, dass sie bis zum Sprintende fertig wer
 
 Die Commits auf den Branches `development`, `test` und `master` werden durch [GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) automatisch zur [Amazon Container Registry (ECR)](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/metadatamanagement?region=eu-central-1) mit entsprechenden Tags (z.B. `master=latest-prod`) gepusht. Damit stehen sie dem entsprechenden Fargate Cluster (siehe 3.1) zur Verfügung. Da die aktiven Tasks des Clusters beendet werden und mit dem jeweils aktuellsten Containerimage neu gestartet werden, sind die Änderungen auf dem entsprechenden Stage nach kurzer Downtime live.
 
-issue management
-testing (integration, e2e, codecov)
-snyk, saucelabs, zenodo
-dev/test/prod
+Dokumentation für Benutzer:innen, die nicht beim FDZ arbeiten, wird durch [readthedocs](https://readthedocs.org/projects/metadatamanagement/) zur Verfügung gestellt. Die Quellen sind hier zu finden:
+https://github.com/dzhw/metadatamanagement/tree/development/docs
+Zusätzlich gibt es noch Benutzerdokumentation für FDZ-Mitarbeiter:innen, welche hier zu finden ist:
+https://github.com/dzhw/FDZ_Allgemein/wiki/Strukturierte-Metadaten
 
 #### 2.1.1 [dzhw/metadatamanagement-modelio](https://github.com/dzhw/metadatamanagement-modelio)
 Das Repo [`dzhw/metadatamanagement-modelio`](https://github.com/dzhw/metadatamanagement-modelio) enthält das Domänenmodell (als UML-Klassendiagramm). Dieses wurde mit [Modelio 3.4.1](https://sourceforge.net/projects/modeliouml/files/3.4.1/) erstellt, welches nur unter Java 1.8 läuft.

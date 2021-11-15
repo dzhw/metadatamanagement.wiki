@@ -232,7 +232,7 @@ Das Repo [`dzhw/mdm-python-client`](https://github.com/dzhw/mdm-python-client) e
 
 [Github Actions](https://github.com/dzhw/mdm-python-client/actions) werden verwendet, um das Paket kontinuierlich zu testen.
 
-Die [README](https://github.com/dzhw/mdm-python-client#readme) beschreibt, wie der Client zu installieren und zu verwenden ist.
+Die [README](https://github.com/dzhw/mdm-python-client#readme) beschreibt, wie der Client zu installieren und zu verwenden ist. Die Readme ist auch bei [readthedocs](https://readthedocs.org/projects/mdm-python-client/) zu finden.
 
 ## 3. Welche Komponenten sind für den Betrieb relevant?
 

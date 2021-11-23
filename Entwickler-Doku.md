@@ -7,7 +7,7 @@ Dieses Dokument soll Entwicklern als Einstieg in die Weiterentwicklung des MDM d
 In diesem Dokument werden weitere Dokumente verlinkt, die einen höheren Detaillierungsgrad haben und daher auch gelesen werden sollten.
 
 ## 1. Was macht das MDM eigentlich?
-Das [MDM (MetaDataManagement)](https://metadata.fdz.dzhw.eu) verwaltet und veröffentlicht die Metadaten zu den Forschungsdaten (SUFs und CUFs, Scientific-Use-Files und Campus-Use-Files), die das FDZ (Forschungsdatenzentrum) Studierenden und Forschenden zur Verfügung stellt. Es unterscheidet dabei im wesentlichen die folgenden Benutzerrollen:
+Das [MDM (MetaDataManagement)](https://metadata.fdz.dzhw.eu) verwaltet und veröffentlicht die Metadaten zu den Forschungsdaten (Scientific-Use-Files (SUFs) und Campus-Use-Files (CUFs), sowie Skripte), die das FDZ (Forschungsdatenzentrum) Studierenden und Forschenden zur Verfügung stellt. Es unterscheidet dabei im wesentlichen die folgenden Benutzerrollen:
 1. Public User (Studierende und Forschende, die Zugang zu Forschungsdaten des FDZs beantragen wollen)
 2. Data Provider (Forschende, die ihre Forschungsdaten im FDZ abgeben und der wissenschaftlichen Community zur Sekundärnutzung bereitstellen wollen)
 3. Publisher (FDZ-Mitarbeiter*innen, die die Forschungsdaten kuratieren und für die Öffentlichkeit freigeben)
@@ -15,7 +15,7 @@ Das [MDM (MetaDataManagement)](https://metadata.fdz.dzhw.eu) verwaltet und verö
 
 ![Context Diagram](images/architecture/context_diagram.jpg)
 
-Public User können veröffentlichte Forschungsdaten (Datenpakete) im MDM suchen und in ihren Warenkorb legen. Der Beantragungsprozess findet dann im [DLP (Dienstleistungsportal)](https://www.fdz.dzhw.eu/de/form/data-usage-application) statt, welches sich den Warenkorb über die [Order-API](https://metadata.fdz.dzhw.eu/api/swagger-ui/index.html?configUrl=/api/api-docs/swagger-config#/Order%20Resource) des MDM holt.
+Public User können veröffentlichte Forschungsdaten (Datenpakete und Analysepakete) im MDM suchen und in ihren Warenkorb legen. Der Beantragungsprozess findet dann im [DLP (Dienstleistungsportal)](https://www.fdz.dzhw.eu/de/form/data-usage-application) statt, welches sich den Warenkorb über die [Order-API](https://metadata.fdz.dzhw.eu/api/swagger-ui/index.html?configUrl=/api/api-docs/swagger-config#/Order%20Resource) des MDM holt.
 
 Data Provider und Publisher müssen sich im MDM anmelden. Sie arbeiten gemeinsam in einem Datenaufbereitungsprojekt daran, die Metadaten zu den Forschungsdaten zu erfassen, um sie zu veröffentlichen.
 

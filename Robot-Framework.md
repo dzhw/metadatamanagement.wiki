@@ -38,72 +38,22 @@ There are several keywords that we built and use differently than the standard k
 - Click Element Through Tooltips</br>
 Firefox had several problems with tooltips as it can't execute properly the keywords Mouse Over and Focus, so there was no possible way to get a tooltip to vanish and make the hidden button available. So a JavaScript-code was written, which is executed. We use them also in Chrome and Edge due to the speed of the keyword in comparison with the standard way.
 
-# IDE's
-There are some suitable IDE's to write robot tests, e.g. Robot IDE, Pycharm, Eclipse etc. In addition, one could also use a text editor like notepad++ with .robot file extension to develop the robot tests.
+# Set up and run Tests
 
-- In our metadatamanagement project to develop Robot tests we have used Pycharm IED with IntelliBot plugins. The IDE is specially designed for python based developers. The IntelliBot plugins leverage the robot keyword based development with proper syntext highlighting.
+1. Install python and pip:
+```sudo apt get update```
+```sudo apt install python```
+```sudo apt install python3-pip```
 
-    - [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows)
+2. Install ChromeDriver:
+Download [https://chromedriver.chromium.org/](https://chromedriver.chromium.org/) 	and extract it to  ```.local/bin```  in your home directory.
 
-# Set up and Configure IDE
+3. Execute the ```setup.sh``` file in the directory ```src/test/roboframework``` to install the necessary packages. 
 
- -  **Step 1:** Check if python already installed on your system
-  In Shell console Type: `python –version`
-  You should get a version number, else you should install python.
-  In order to run our tests with ExtendedSelenium2Library, we Need Python Version 2.7.x because it is written in Python
-  2.7. In our project we have installed Python 2.7.14.
-    - **Set Environment variable for Python:**
-      `My Computer>>Properties >>Advance System Settings >>Advance Tab >> Environment`
-      `Variable >> System Variable>> Click on Path`
-      Add new variable for Python 2.7.x according to your installation directory. In my case i have
-      installed Python in C drive.
-      `C:\Python27`
-      `C:\Python27\Scripts`
-    - **Install Robot Framework:**
+4. Start the tests from the command-line with:
+ ```robot -P ./src/test/robotframework/libs -d target/test/robotframework/logs/chrome -v BROWSER:chrome --include publicuserNOTfirefoxonlyNOTlocalonly ./src/test/robotframework```
 
-       In Shell Type: `pip install robotframework`
-
- - **Step 2:** This step applicable if we want to use Pycharm DIE with intellibot Plugin.
-
-     - **Install Pycharm:**
-
-       In this link (https://www.jetbrains.com/pycharm/download/#section=windows), please find
-       the Community Edition Pycharm (free edition) and install it in your machine.
-     - **Install Intellibot:**
-
-       Now start PyCharm and open: `File >> Settings >>Plugins>> Marketplace >>Type“Intellibot“`
-        `- Press “Install Plugin” button and restart PyCharm.`
-        - Now Pycharm and Intellibot both are installed to write tests in Robot Framework.
-
-  - **Step 3:** Set up exact Python Interpreter for the Project.
-      Go to in your Pycharm DIE: `File >> Settings >> Project (you are working) >> Project`
-      `Interpreter>> Select Python 2.7`
-
-# Run Test in Pycharm:
-  - **Via Terminal:**
-
-    Pycharm comes with embedded terminal. One can write the command and run the Robot Tests.
-  - **Via Run Configuration:**
-
-    In order to run the tests which are needed frequently one can create the run configuration
-    accordingly.
-
-   - **Example:**
-     Let’s say I want to setup a run configuration for „Chrome Smoketest“.
-      - Go to the Pycharm IDE: `Run >> Edit Configuration>> Python >> Press „+“    `
-      `- Give a name of the run configuration e.g. „smoketest_chrome“`
-      - Give the Script Path to `„C:\Python27\Lib\site-packages\robot\run.py“.` We need the
-         robot run.py file in the script path.
-      - Give the Parameters to `„ -d target/test/robotframework/logs -v BROWSER:chrome –`
-        `include smoketest –exclude firefoxonly ./src/test/robotframework“` according to your
-        project source variable.
-      - Set the Python Interpreter to `„Python 2.7“`since we have set it as the interpreter for our
-        project.
-      - Set the working directory to `„C:\Users\Hossain\metadatamanagement“.` Adjust it
-        according to your project directory.
-      - Press` Apply and OK.`
-Now, one can find it nearer to the run icon and run it.
-
+5. You can find more test configuration examples in the [github workflow defnition file](https://github.com/dzhw/metadatamanagement/blob/development/.github/workflows/nightly-e2e-tests.yml)
 
 
 # Useful links

@@ -42,7 +42,7 @@ Firefox had several problems with tooltips as it can't execute properly the keyw
 
 1. Install python and pip:
 ```sudo apt get update```
-```sudo apt install python```
+```sudo apt install python3.8.0```
 ```sudo apt install python3-pip```
 
 2. Install ChromeDriver:

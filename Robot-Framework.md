@@ -57,6 +57,8 @@ Download [https://chromedriver.chromium.org/](https://chromedriver.chromium.org/
 
 
 # Useful links
+[Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/)
+
 Robot Framework information every tester should read:
 - [Robot Framework User Guide](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 - [Good Robot Framework Writing](https://github.com/robotframework/HowToWriteGoodTestCases/blob/master/HowToWriteGoodTestCases.rst)

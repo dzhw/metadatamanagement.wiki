@@ -1,5 +1,5 @@
 # Einleitung
-Dieses Dokument soll Entwicklern als Einstieg in die Weiterentwicklung des MDM dienen. Es gibt dafür einen Überblick über die folgenden Punkte:
+Dieses Dokument soll Entwickler:innen als Einstieg in die Weiterentwicklung des MDM dienen. Es gibt dafür einen Überblick über die folgenden Punkte:
 1. Was macht das MDM eigentlich?
 2. Welche Komponenten sind weiterzuentwickeln?
 3. Welche Komponenten sind für den Betrieb relevant?

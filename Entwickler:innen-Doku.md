@@ -237,13 +237,12 @@ Die [README](https://github.com/dzhw/mdm-python-client#readme) beschreibt, wie d
 ## 3. Welche Komponenten sind für den Betrieb relevant?
 
 In diesem Abschnitt werden alle Komponenten beschrieben, die für den Betrieb des MDM relevant sind. Das folgende Bild gibt einen groben Überblick über die Komponenten, die für den Betrieb bei AWS relevant sind.
-![Architecture](https://github.com/dzhw/metadatamanagement/wiki/images/architecture/aws_components_overview.png)
+![Architecture](/images/architecture/aws_components_overview.png)
 
 ***Zu beachten ist:***
-1. TravisCI wurde mittlerweile durch GitHub Actions ersetzt.
-2. Aktuell wird ein OpenID Connect Identity Provider mit dem DLP realisiert. Dieser ist in der Übersicht nicht vorhanden.
-3. Der `dataset-report-task` heißt mittlerweile `report-task`
-4. Die folgenden Komponenten sind hier nicht abgebildet: Seo4Ajax, Google Search Console, Matomo, Uptimerobot
+1. Aktuell wird ein OpenID Connect Identity Provider mit dem DLP realisiert. Dieser ist in der Übersicht nicht vorhanden.
+2. Der `dataset-report-task` heißt mittlerweile `report-task`
+3. Die folgenden Komponenten sind hier nicht abgebildet: Seo4Ajax, Google Search Console, Matomo, Uptimerobot
 
 Eine Erläuterung der Systemarchitektur und wie es zu dieser gekommen ist, befindet sich [hier](https://github.com/dzhw/metadatamanagement/wiki/Architektur).
 

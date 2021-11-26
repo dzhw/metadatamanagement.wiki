@@ -4,7 +4,7 @@
 [[Product Vision]]
 ***
 **Developer Docs**
-* [[Entwickler Doku]]
+* [[Entwickler:innen-Doku]]
 * Scrum Artifacts
   * [Product Backlog](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22)
   * [[Sprint History]]

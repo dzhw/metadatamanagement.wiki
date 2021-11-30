@@ -55,6 +55,9 @@ Download [https://chromedriver.chromium.org/](https://chromedriver.chromium.org/
 
 5. You can find more test configuration examples in the [github workflow defnition file](https://github.com/dzhw/metadatamanagement/blob/development/.github/workflows/nightly-e2e-tests.yml)
 
+6. Useful Parameter
+* ```-t``` Select tests by name or by long name. Name is case and space insensitive. E.g. ```-t CreateAnalysisPackage```
+* ```-X``` Exit on failure
 
 # Useful links
 [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/)

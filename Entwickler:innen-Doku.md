@@ -237,7 +237,7 @@ Die [README](https://github.com/dzhw/mdm-python-client#readme) beschreibt, wie d
 ## 3. Welche Komponenten sind für den Betrieb relevant?
 
 In diesem Abschnitt werden alle Komponenten beschrieben, die für den Betrieb des MDM relevant sind. Das folgende Bild gibt einen groben Überblick über die Komponenten, die für den Betrieb bei AWS relevant sind.
-![Architecture](/images/architecture/aws_components_overview.png)
+![Architecture](images/architecture/aws_components_overview.png)
 
 ***Zu beachten ist:***
 1. Aktuell wird ein OpenID Connect Identity Provider mit dem DLP realisiert. Dieser ist in der Übersicht nicht vorhanden.

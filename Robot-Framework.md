@@ -4,7 +4,7 @@ We use Robot Framework as a tool to test the web app. Currently the test object 
 # Browser
 The web app is tested in the following browsers:
 
-[![Sauce Build Matrix](https://saucelabs.com/browser-matrix/rreitmann.svg)](https://saucelabs.com/u/rreitmann)
+[![Sauce Build Matrix](https://saucelabs.com/browser-matrix/andydaniel.svg)](https://saucelabs.com/u/andydaniel)
 
 # Tags
 [Tags](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#test-case-tags) are used to define when and by which browser they are executed.
@@ -48,7 +48,7 @@ Firefox had several problems with tooltips as it can't execute properly the keyw
 2. Install ChromeDriver:
 Download [https://chromedriver.chromium.org/](https://chromedriver.chromium.org/) 	and extract it to  ```.local/bin```  in your home directory.
 
-3. Execute the ```setup.sh``` file in the directory ```src/test/roboframework``` to install the necessary packages. 
+3. Execute the ```setup.sh``` file in the directory ```src/test/roboframework``` to install the necessary packages.
 
 4. Start the tests from the command-line with:
  ```robot -P ./src/test/robotframework/libs -d target/test/robotframework/logs/chrome -v BROWSER:chrome --include publicuserNOTfirefoxonlyNOTlocalonly ./src/test/robotframework```

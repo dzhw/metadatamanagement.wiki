@@ -187,6 +187,15 @@ https://github.com/dzhw/metadatamanagement/tree/development/docs
 Zusätzlich gibt es noch Benutzerdokumentation für FDZ-Mitarbeiter:innen, welche hier zu finden ist:
 https://github.com/dzhw/FDZ_Allgemein/wiki/Strukturierte-Metadaten
 
+Snyk und dependabot stellen zwar Pull Requests für Updates zu den verwendeten Bibliotheken, dennoch sollten regelmäßig die Maven und Node Dependencies auf Updates überprüft werden:
+```
+mvn versions:display-dependency-updates
+mvn versions:display-property-updates
+npm outdated
+```
+Für Spring Boot Updates bietet es sich an Spring Boot auf Twitter zu folgen:
+https://twitter.com/springboot. Updates sollten erst auf dem `development`-System eingespielt werden und die nächtlichen E2E-Tests sollten abgewartet werden bevor Updates produktiv gehen.
+
 #### 2.1.1 [dzhw/metadatamanagement-modelio](https://github.com/dzhw/metadatamanagement-modelio)
 Das Repo [`dzhw/metadatamanagement-modelio`](https://github.com/dzhw/metadatamanagement-modelio) enthält das Domänenmodell (als UML-Klassendiagramm). Dieses wurde mit [Modelio 3.4.1](https://sourceforge.net/projects/modeliouml/files/3.4.1/) erstellt, welches nur unter Java 1.8 läuft.
 

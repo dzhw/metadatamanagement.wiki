@@ -1,5 +1,5 @@
 # Introduction
-MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OAuth2](https://oauth.net/2/) and [OpenID Connect](https://openid.net/connect/)). 
+MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OAuth2](https://oauth.net/2/) and [OpenID Connect](https://openid.net/connect/)).
 
 The Drupal Identity Provider also provides a User API which MDM will use to search for users when necessary (e.g. sending out emails to said users and updating if a user wants the welcome dialog should be shown or not).
 
@@ -7,7 +7,7 @@ The Drupal Identity Provider also provides a User API which MDM will use to sear
 * {IDP_SERVER} which refers to the root URL that the identity provider is running on
 * {IDP_PORT} which refers to the port the identity provider is acessible on
 * {MDM_SERVER} which refers to the root URL that MDM is running on
-* {MDM_PORT} which refers to the port on which MDM is accessible on. 
+* {MDM_PORT} which refers to the port on which MDM is accessible on.
 
 # Using `docker-compose` to Setup the Identity Provider
 MDM provides the necessary Dockerfile and docker-compose.yml files to start the Identity Provider with little additional configuration necessary. You will still need to add the "resource server" and "task user" users as well as any users you wish to have access to MDM. When starting the identity provider with `docker-compose up`, the people/users administration path is http://localhost:8082/admin/people
@@ -17,7 +17,7 @@ Just download the MDM git repository, navigate to it in a terminal, and run `doc
 The identity provider will then be, by default, accessible on http://localhost:8082.
 
 # Setup
-It is recommended that you use the Docker images and docker-compose to setup the Identity Provider since almost all configuration is already complete. 
+It is recommended that you use the Docker images and docker-compose to setup the Identity Provider since almost all configuration is already complete.
 
 If this is not possible, you will need to setup and configure a few things.
 
@@ -32,7 +32,11 @@ If this is not possible, you will need to setup and configure a few things.
 In order to setup the Identity Provider you will need to do the following:
 
 1. Add the clients/consumers (two are recommended one for the frontend, one for the report task). The client/consumer administration path is {IDP_SERVER}:{IDP_PORT}/admin/config/services/consumer
+![OAuth2 Clients](images/identity_provider/oauth_clients.png)
+![MDM Frontend Client](images/identity_provider/mdm_frontend_client.png)
+![Report Task Client](images/identity_provider/report_task_client.png)
 2. Add a "resource server" user with the Administrator role. (MDM will use this user to make API calls to Identity Provider). The people/users administration path is {IDP_SERVER}:{IDP_PORT}/admin/people
+![Users](images/identity_provider/users.png)
 3. Update the JSON:API Settings to "Accept all JSON:API create, read, update, and delete operations." (this allows for resource server to update the users). The JSON:API administration path is {IDP_SERVER}:{IDP_PORT}/admin/config/services/jsonapi
 4. Add the MDM roles to Identity Provider. The roles administration path is {IDP_SERVER}:{IDP_PORT}/admin/people/roles. The following roles are needed:
     * ROLE_ADMIN
@@ -42,9 +46,10 @@ In order to setup the Identity Provider you will need to do the following:
     * ROLE_DATA_PROVIDER
     * ROLE_RELEASE_MANAGER
     * ROLE_TASK_USER
-5. Add a "task report" user with the ROLE_TASK_USER role (This user will be used by the Report Task CLI tool). The people/users administration path is {IDP_SERVER}:{IDP_PORT}/admin/people. 
+![Users](images/identity_provider/roles.png)
+5. Add a "task report" user with the ROLE_TASK_USER role (This user will be used by the Report Task CLI tool). The people/users administration path is {IDP_SERVER}:{IDP_PORT}/admin/people.
 6. (Optional) Add any extra languages you like. (**NOTE**: MDM currently only supports Germany and English.) The language administration path is {IDP_SERVER}:{IDP_PORT}/admin/config/regional/language
-7. Add all users who you would like to have access to MDM with their appropriate roles. The people/users administration path is {IDP_SERVER}:{IDP_PORT}/admin/people. 
+7. Add all users who you would like to have access to MDM with their appropriate roles. The people/users administration path is {IDP_SERVER}:{IDP_PORT}/admin/people.
 
 ## MDM Setup
 In order for MDM to know about the Identity Provider the following environmental endpoints will need to be set:

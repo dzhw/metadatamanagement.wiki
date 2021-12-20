@@ -29,6 +29,8 @@
   * [[Drupal Identity Provider]]
 * API Endpoints
   * [[User API]]
+* Tools
+  * [[Report Task Command Line Tool]]
 ***
 **User Docs**
 * [[ID-Generation]]

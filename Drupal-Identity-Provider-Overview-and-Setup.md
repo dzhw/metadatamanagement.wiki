@@ -10,7 +10,7 @@ The Drupal Identity Provider also provides a User API which MDM will use to sear
 * {MDM_PORT} which refers to the port on which MDM is accessible on. 
 
 # Using `docker-compose` to Setup Identity Provider
-MDM provides the necessary Dockerfile and docker-compose.yml files to start the Identity Provider with little additional configuration necessary. You will still need to add the "resource server" and "task user" users as well as any users you wish to have access to MDM. The people/users administration path is localhost:8082/admin/people
+MDM provides the necessary Dockerfile and docker-compose.yml files to start the Identity Provider with little additional configuration necessary. You will still need to add the "resource server" and "task user" users as well as any users you wish to have access to MDM. When starting the identity provider with `docker-compose up`, the people/users administration path is http://localhost:8082/admin/people
 
 Just download the MDM git repository, navigate to it in a terminal, and run `docker-compose up` if it is your first time starting the Identity Provider or `docker-compose start` any time after that.
 

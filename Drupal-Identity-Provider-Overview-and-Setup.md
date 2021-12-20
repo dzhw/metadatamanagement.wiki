@@ -3,9 +3,6 @@ MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OA
 
 The Drupal Identity Provider also provides a User API which MDM will use to search for users when necessary (e.g. sending out emails to said users and updating if a user wants the welcome dialog should be shown or not).
 
-# User API
-MDM also has a User API which can be used to search for and update users in the Identity Provider. You can read the Swagger Documentation for this API under the URL {YOUR_SERVER}/api/swagger-ui/index.html#/user-resource
-
 # Setup
 It is recommended that you use the Docker image for MDM since almost all configuration is already complete. If this is not possible, please follow the following steps:
 
@@ -38,6 +35,9 @@ In order for MDM to know about the Identity Provider the following environmental
 * **USER_API_ENDPOINT**: The root URI to the User API endpoint. **NOTE**: MDM adds "/jsonapi/user/user" to the URI whenever it makes requests to the Identiy Provider User API endpoints.
 * **USER_API_USERNAME**: The username of the "resource server" you created in the Identity Provider setup.
 * **USER_API_PASSWORD**: The password of the "resource server" you created in the Identity Provider setup.
+
+# User API
+MDM also has a User API which can be used to search for and update users in the Identity Provider. You can read the Swagger Documentation for this API under the URL {YOUR_SERVER}/api/swagger-ui/index.html#/user-resource
 
 # Report Task Command Line tool
 The Report Task Command Line tool is a CLI application which handles the necessary requests to MDM, PDF compiliation, and upload logic needed to add a report to MDM.

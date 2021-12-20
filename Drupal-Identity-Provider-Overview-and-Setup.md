@@ -59,4 +59,4 @@ The "Report Task" CLI tool needs the following environmental variables to authen
 * **FDZ_CLIENT_ID**: The ID of the Client/Consumer with which will be used to authenticate and authorize the requests Report Task needs to make
 * **FDZ_CLIENT_SECRET**: The Secret of the Client/Consumer with which will be used to authenticate and authorize the requests Report Task needs to make
 
-**NOTE**: It is assumed that your Drupal Identity Provider is completely configured. For more info, please read [this WIKI page](https://github.com/dzhw/metadatamanagement/wiki/Drupal-Identity-Provider#setup)
+**NOTE**: It is assumed that your Drupal Identity Provider is completely configured.

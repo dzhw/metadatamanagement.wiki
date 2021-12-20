@@ -42,7 +42,7 @@ The Report Task Command Line tool is a CLI application which handles the necessa
 For a complete overview of the Report Task CLI tool, please read its README.md [here](https://github.com/dzhw/report-task#readme)
 
 ## Setup
-The Report CLI tool requires the following setup before it can run successfully.
+The Report CLI tool requires the following setup before it can run successfully:
 
 ### Basic Setup
 The following environmental variables need to be added:

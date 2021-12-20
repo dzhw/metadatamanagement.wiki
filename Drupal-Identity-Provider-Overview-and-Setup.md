@@ -3,7 +3,7 @@ MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OA
 
 The Drupal Identity Provider also provides a User API which MDM will use to search for users when necessary (e.g. sending out emails to said users and updating if a user wants the welcome dialog should be shown or not).
 
-# Using `docker-compose`
+# Using `docker-compose` to Setup Identity Provider
 MDM provides the necessary Dockerfile and docker-compose.yml files to start the Identity Provider with little, to no, additional configuration necessary.
 
 Just run `docker-compose up` if it is your first time starting the Identity Provider or `docker-compose start` any time after that.

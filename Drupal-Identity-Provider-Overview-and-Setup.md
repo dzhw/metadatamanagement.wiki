@@ -58,6 +58,15 @@ In order for MDM to know about the Identity Provider the following environmental
 * **USER_API_USERNAME**: The username of the "resource server" you created in the Identity Provider setup.
 * **USER_API_PASSWORD**: The password of the "resource server" you created in the Identity Provider setup.
 
+## Client Build
+The client build expects the following environment variables in order to configure the client for using the identity provider:
+* local: CLIENT_ID_LOCAL, CLIENT_SECRET_LOCAL, ISSUER_LOCAL
+* dev: CLIENT_ID_DEV, CLIENT_SECRET_DEV, ISSUER_DEV
+* test: CLIENT_ID_TEST, CLIENT_SECRET_TEST, ISSUER_TEST
+* prod: CLIENT_ID_PROD, CLIENT_SECRET_PROD, ISSUER_PROD
+
+The builds are executed with `grunt buildlocal` for instance.
+
 # User API
 MDM also has a User API which can be used to search for and update users in the Identity Provider. You can read the Swagger Documentation for this API under the URL {MDM_SERVER}:{MDM_PORT}/api/swagger-ui/index.html#/user-resource
 

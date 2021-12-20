@@ -48,8 +48,8 @@ In order to setup the Identity Provider you will need to do the following:
 
 ## MDM Setup
 In order for MDM to know about the Identity Provider the following environmental endpoints will need to be set:
-* **RESOURCE_SERVER_ISSUER_URI**: The root URL to the Identity Provider. **NOTE**: "/.well-known/openid-configuration" will be added to the provided URI in order to configure the OAuth2 and OpenID Connect settings. This should usually be set to {IDP_SERVER}:{IDP_PORT} but may also need an additional path if the Identity Provider is not running on the root index of the specified server/port. 
-* **USER_API_ENDPOINT**: The root URL to the User API endpoint. **NOTE**: MDM adds "/jsonapi/user/user" to the URI whenever it makes requests to the Identiy Provider User API endpoints. This should usually be set to {IDP_SERVER}:{IDP_PORT} but may also need an additional path if the Identity Provider is not running on the root index of the specified server/port. 
+* **RESOURCE_SERVER_ISSUER_URI**: The root URL to the Identity Provider. **NOTE**: "/.well-known/openid-configuration" will be added to the provided URI in order to configure the OAuth2 and OpenID Connect settings. This should usually be set to {IDP_SERVER}:{IDP_PORT} but may also need an additional path if the Identity Provider is not running on the root index of the specified server/port. For example, http://example.com:1234/identity-provider.
+* **USER_API_ENDPOINT**: The root URL to the User API endpoint. **NOTE**: MDM adds "/jsonapi/user/user" to the URI whenever it makes requests to the Identiy Provider User API endpoints. This should usually be set to {IDP_SERVER}:{IDP_PORT} but may also need an additional path if the Identity Provider is not running on the root index of the specified server/port. For example, http://example.com:1234/identity-provider.
 * **USER_API_USERNAME**: The username of the "resource server" you created in the Identity Provider setup.
 * **USER_API_PASSWORD**: The password of the "resource server" you created in the Identity Provider setup.
 

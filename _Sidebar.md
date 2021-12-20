@@ -26,7 +26,7 @@
   * [[Robot Framework]]
   * [[Issues Testen]]
 * Authentication and Authorization
-  * [[Drupal Identity Provider]]
+  * [[Drupal Identity Provider Overview and Setup]]
 ***
 **User Docs**
 * [[ID-Generation]]

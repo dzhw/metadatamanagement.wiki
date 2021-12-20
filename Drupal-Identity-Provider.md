@@ -31,7 +31,7 @@ It is recommended that you use the Docker image for MDM since almost all configu
 
 ## MDM Setup
 In order for MDM to know about the Identity Provider the following environmental endpoints will need to be set:
-* **RESOURCE_SERVER_ISSUER_URI**: The root URI to the Identity Provider. **NOTE**: "/.well-known/openid-configuration" will be added to the provided URI in order to configure the OAuth and OpenID Connect settings.
+* **RESOURCE_SERVER_ISSUER_URI**: The root URI to the Identity Provider. **NOTE**: "/.well-known/openid-configuration" will be added to the provided URI in order to configure the OAuth2 and OpenID Connect settings.
 * **USER_API_ENDPOINT**: The root URI to the User API endpoint. **NOTE**: MDM adds "/jsonapi/user/user" to the URI whenever it makes requests to the Identiy Provider User API endpoints.
 * **USER_API_USERNAME**: The username of the "resource server" you created in the Identity Provider setup.
 * **USER_API_PASSWORD**: The password of the "resource server" you created in the Identity Provider setup.

@@ -3,6 +3,9 @@ MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OA
 
 The Drupal Identity Provider also provides a User API which MDM will use to search for users when necessary (e.g. sending out emails to said users and updating if a user wants the welcome dialog should be shown or not).
 
+# User API
+MDM also has a User API which can be used to search for and update users in the Identity Provider. You can read the Swagger Documentation for this API under the URL {YOUR_SERVER}/api/swagger-ui/index.html#/user-resource
+
 # Setup
 It is recommended that you use the Docker image for MDM since almost all configuration is already complete. If this is not possible, please follow the following steps:
 

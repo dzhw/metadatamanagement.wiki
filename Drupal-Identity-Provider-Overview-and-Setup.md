@@ -6,7 +6,7 @@ The Drupal Identity Provider also provides a User API which MDM will use to sear
 # Using `docker-compose` to Setup Identity Provider
 MDM provides the necessary Dockerfile and docker-compose.yml files to start the Identity Provider with little, to no, additional configuration necessary.
 
-Just run `docker-compose up` if it is your first time starting the Identity Provider or `docker-compose start` any time after that.
+Just download the MDM git repository, navigate to it in a terminal, and run `docker-compose up` if it is your first time starting the Identity Provider or `docker-compose start` any time after that.
 
 The Identity Provider will then start running on the machine you ran the command on port 8082.
 

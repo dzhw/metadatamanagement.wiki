@@ -67,9 +67,9 @@ The client build expects the following environment variables in order to configu
 
 The builds are executed with `grunt buildlocal` for instance.
 
-### Run local
+### Run locally
 
-Due to the same origin policy it is recommended to disable the web security (flag: --disable-web-security) on your chrome browser.
+Due to the same origin policy it is recommended to disable the web security (flag: --disable-web-security) on your chrome/chromium browser.
 
 # User API
 MDM also has a User API which can be used to search for and update users in the Identity Provider. You can read the Swagger Documentation for this API under the URL {MDM_SERVER}:{MDM_PORT}/api/swagger-ui/index.html#/user-resource

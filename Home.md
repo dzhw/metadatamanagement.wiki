@@ -30,6 +30,8 @@ Our development environment which contains the latest features is currently acce
   * [[Release Management]]
   * [[Robot Framework]]
   * [[Issues Testen]]
+* Authentication and Authorization
+  * [[Drupal Identity Provider Overview and Setup]]
 ***
 **User Docs**
 * [[ID-Generation]]

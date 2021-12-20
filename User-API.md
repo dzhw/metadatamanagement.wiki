@@ -12,7 +12,7 @@ The MDM User API has the following JSON object responses:
     * **roles**: the roles the user has.
 
 # Endpoints
-MDM has the following User API endpoints
+MDM has the following User API endpoints:
 
 ## PATCH request to /api/users/deactivatedWelcomeDialog
 This request takes a boolean request parameter and uses this parameter to set whether or not the welcome dialog you see when you are logged in to certain parts of the MDM App should continue to be shown the next time you log in.

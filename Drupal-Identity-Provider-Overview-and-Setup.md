@@ -4,10 +4,10 @@ MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OA
 The Drupal Identity Provider also provides a User API which MDM will use to search for users when necessary (e.g. sending out emails to said users and updating if a user wants the welcome dialog should be shown or not).
 
 **NOTE**: Throughout this WIKI you will see certain variables referenced. They are:
-* {IDP_SERVER} refers to the root URL that the identity provider is running on
-* {IDP_PORT} refers to the port the identity provider is acessible on
-* {MDM_SERVER} is the root URL that MDM is running on
-* {MDM_PORT} is the port on which MDM is accessible on. 
+* {IDP_SERVER} which refers to the root URL that the identity provider is running on
+* {IDP_PORT} which refers to the port the identity provider is acessible on
+* {MDM_SERVER} which refers to the root URL that MDM is running on
+* {MDM_PORT} which refers to the port on which MDM is accessible on. 
 
 # Using `docker-compose` to Setup Identity Provider
 MDM provides the necessary Dockerfile and docker-compose.yml files to start the Identity Provider with little additional configuration necessary. You will still need to add the "resource server" and "task user" users as well as any users you wish to have access to MDM. The people/users administration path is localhost:8082/admin/people

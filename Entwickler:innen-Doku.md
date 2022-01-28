@@ -1,8 +1,8 @@
 # Einleitung
 Dieses Dokument soll Entwickler:innen als Einstieg in die Weiterentwicklung des MDM dienen. Es gibt dafür einen Überblick über die folgenden Punkte:
-1. Was macht das MDM eigentlich?
-2. Welche Komponenten sind weiterzuentwickeln?
-3. Welche Komponenten sind für den Betrieb relevant?
+1. [Was macht das MDM eigentlich?](#1-was-macht-das-mdm-eigentlich)
+2. [Welche Komponenten sind weiterzuentwickeln?](#2-welche-komponenten-sind-weiterzuentwickeln)
+3. [Welche Komponenten sind für den Betrieb relevant?](#3-welche-komponenten-sind-f%C3%BCr-den-betrieb-relevant)
 
 In diesem Dokument werden weitere Dokumente verlinkt, die einen höheren Detaillierungsgrad haben und daher auch gelesen werden sollten.
 

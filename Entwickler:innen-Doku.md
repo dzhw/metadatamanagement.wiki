@@ -126,6 +126,7 @@ Eine Publikation muss zu mindestens einem Datenpaket oder einem Analysepaket geh
 
 Die Erfassung der Publikationen geschieht in Citavi. Der daraus resultierende Excelexport kann über die GUI hochgeladen werden. Der Prozess ist hier beschrieben:
 https://github.com/dzhw/fdz_related_publications/wiki
+https://github.com/dzhw/metadatamanagement/wiki/Metadata-Import#related-publication-import
 
 Da Publikationen projektübergreifend sind, gibt es von ihnen keine Schattenkopien. Sie referenzieren in Datenpakete oder Analysepakete von Projekten und werden damit sichtbar sobald ein solches Projekt veröffentlicht wird.
 

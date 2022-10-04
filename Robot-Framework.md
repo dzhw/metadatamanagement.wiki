@@ -1,5 +1,6 @@
 # Introduction
 We use Robot Framework as a tool to test the web app. Currently the test object is the [dev stage](https://dev.metadata.fdz.dzhw.eu/).
+To run tests locally have a look at the README under `/src/test/robotframework`.
 
 # Browser
 The web app is tested in the following browsers:
@@ -20,11 +21,29 @@ Tests, which are longer, but still follow important workflows. Used only in fire
 Tests, which are part of the smoketests, but would take too much time in <img src="http://i0.kym-cdn.com/entries/icons/original/000/000/128/slowpoke.jpg" width="10%"> browsers IE and edge.
 
 # Dependencies
-Several tests do not work on their own and depend on several conditions which the metadatamanagement must meet.
+Several tests do not work on their own and depend on several conditions which the testing environment must meet.
+The common setup process checks if the needed projects (not the concepts) exist.
 
-- Public user tests all need the project gra2005 with all the content the graduate panel of 2005 comprises.
-- Tests which create surveys require the project robotproject (without "s" between "robot" and "project"). The project itself must not contain anything.
-- The following survey edit tests require the fileuploadproject: upload_file, check_versioning and check_attachment_versioning. The project needs to contain a survey which is validly filled with every necessary input. Additionaly it has to have exactly one attachment.
+- Public user tests all need the project `gra2005` with all the content the graduate panel of 2005 comprises.
+- Tests which create surveys require the project `robotproject` (without "s" between "robot" and "project"). The project itself must not contain anything.
+- The following survey edit tests require the `fileuploadproject`: upload_file, check_versioning and check_attachment_versioning. The project needs to contain a survey which is validly filled with every necessary input. Additionaly it has to have exactly one attachment.
+- Also needed are the following projects and datasets:
+    - the complete `cmp2014` project
+    - `testanalysispackage`
+    - `robotprojectrelease4[BROWSERNAME]` 
+    - `robotproject4[BROWSERNAME]`
+    - `conceptproject[BROWSERNAME]`
+    - concept `Roll Back Concept [BROWSER] De` with one previous version with the title "Roll Back Concept [BROWSER] De_Rollback"
+    - concept `Referenced Concept [BROWSER] De`, which needs to be referenced in at least one instrument
+
+## Temporary test projects
+Some tests create test projects that are deleted after execution. Before running the tests there must be no projects with the following names:
+- `temprobotcheckaccess[BROWSERNAME]`
+- `temprobotassignroles[BROWSERNAME]`
+- `temprobotdeleteroles[BROWSERNAME]`
+- `atemprobotcheckicons[BROWSERNAME]` (needs an `a` at the beginning because of sorting)
+- `tempdatapackage[BROWSERNAME]`
+- `tempanalysis[BROWSERNAME]`
 
 # Keyword libraries
 The following libraries are used:
@@ -57,6 +76,7 @@ Download [https://chromedriver.chromium.org/](https://chromedriver.chromium.org/
 
 6. Useful Parameter
 * ```-t``` Select tests by name or by long name. Name is case and space insensitive. E.g. ```-t CreateAnalysisPackage```
+* ```-s``` Select test suits by name or by long name. Name is case and space insensitive. E.g. ```-s analysispackagemanagement```
 * ```-X``` Exit on failure
 
 # Useful links

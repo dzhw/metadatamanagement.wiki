@@ -153,6 +153,10 @@ Der Code für das Ordermanagement befindet sich in den folgenden fachlichen Slic
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/ordermanagement
 - Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/ordermanagement
 
+### 1.6. Übersicht: Projekte, Pakete, Rollen
+![grafik](https://user-images.githubusercontent.com/17981185/204769415-834f7d8d-e4bd-4f41-b659-4c8e27d6e0b5.png)
+
+
 ## 2. Welche Komponenten sind weiterzuentwickeln?
 In diesem Abschnitt werden alle Komponenten beschrieben, die für das MDM entwickelt wurden und die somit für die Weiterentwicklung relevant sind. Das folgende Bild gibt eine grobe Übersicht.
 ![Architekturübersicht](images/architecture/overview.JPG)

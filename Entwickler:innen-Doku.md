@@ -289,15 +289,25 @@ Die Firma tecracer ist unser AWS Reseller und schickt monatlich eine Rechnung ü
 Alle AWS Ressourcen werden mit [Terraform](https://www.terraform.io/) verwaltet. Das entsprechende Terraform Root Modul ist hier zu finden:
 https://github.com/dzhw/metadatamanagement/tree/development/terraform
 
+Für den lokalen Start von Terraform mit `terraform init` muss ein Access Key als lokale Umgebungsvariable hinterlegt werden. Access Keys können für den Nutzer `terraform` über die IAM Konsole erstellt werden. Der `terraform` Nutzer verfügt über alle notwendigen Berechtigungen.
+```
+export AWS_ACCESS_KEY_ID="your access key id"
+export AWS_SECRET_ACCESS_KEY="your access key"
+```
+
 Um `terraform plan` bzw. `terraform apply` ausführen zu können, muss in das lokale Verzeichnis noch folgende Datei kopiert werden, die die Zugangsdaten zu den externen Diensten, sowie andere sensible Daten enthält:
 ```
 s3://metadatamanagement-private/sensitive_variables.tf
 ```
 
+Das anschließende Ausführen von `terraform plan` führt die auszuführenden Änderungen in einer Übersicht auf. Mit `terraform apply` wird entweder der zuvor angelegte Plan ausgeführt oder ein neuer Plan erstellt und dieser ausgeführt. Die Ausführung muss bestätigt werden. Die Ausführung aktualisiert den terraform state und legt eine neue Version der `sensitive_variables.tf` im Bucket ab.
+
 Der terraform state liegt hier:
 ```
 s3://metadatamanagement-private/terraform.tfstate
 ```
+
+Anschließend ist eine Aktualisierung der entsprechenden Aufgaben und ein Neustart der betreffenden Container erforderlich. Beides ist über den [Amazon Elastic Container Service](https://eu-central-1.console.aws.amazon.com/ecs/v2/home?region=eu-central-1) möglich.
 
 ### 3.2 MongoDB (scalegrid)
 MongoDB ist unser primärer Datenstore, d.h. die Domänenobjekte und sonstige Daten werden hier persistiert. Es gibt jeweils eine Collection für die oben erwähnten Domänenobjekte. Zusätzlich gibt es noch Collections von [Javers (prefix `jv`)](https://javers.org/) für die Objektversionierung, sowie Collections für das User-/Identitymanagement und für Hintergrundaufgaben (Queues und Tasks). GridFS wird ebenfalls genutzt zur Speicherung sogenannter "Attachments" an den Domänenobjekten. Indices werden von der Anwendung (`dzhw/metadatamanagement`) gesetzt.

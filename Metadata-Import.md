@@ -56,3 +56,9 @@ The ins 2 Folder has the question 5, where the question has multiple images with
 
 ## Related Publication Import
 Globally (independent of any DataAcquisitionProject) it is possible to import Related Publications by exporting an excel (.xlsx) from Citavi and importing it in our system. The following example file shows the format of the **excel file** which is accepted as upload: [Related Publication Import File](examples/import/relatedPublications.xlsx)
+
+Steps to import:
+1. Login as a user that is equipped with the Publisher role
+2. Select the "Provide Data" tab
+3. Click on the upload icon in the lower right corner (**Note:** this button is hidden if a project has been selected in the sidebar beforehand)
+<img width="375" alt="Bildschirmfoto 2023-11-20 um 15 00 49" src="https://github.com/dzhw/metadatamanagement/assets/111056906/a32af083-518e-47cb-ba9b-fbb2f55f1978">

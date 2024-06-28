@@ -58,6 +58,8 @@ The following table describes the mapping from the MDM domain model to da|ra's X
 |<sub>13.2</sub>|<sub>availability.&shy;availabilityFree</sub>|<sub>---</sub>|<sub>constant: "Beantragung notwendig unter..."/"Application necessary under ..." in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>16.1.1</sub>|<sub>alternativeID.&shy;identifier</sub>|<sub>---</sub>|<sub>constant: 1</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>16.1.2</sub>|<sub>alternativeID.&shy;type</sub>|<sub>---</sub>|<sub>constant: VerbundFDB</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>16.1.1</sub>|<sub>alternativeID.&shy;identifier</sub>|<sub>---</sub>|<sub>constant: 2</sub>|<sub>---</sub>|<sub>mandatory</sub>|
+|<sub>16.1.2</sub>|<sub>alternativeID.&shy;type</sub>|<sub>---</sub>|<sub>constant: QDN</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>19</sub>|<sub>freeKeywords</sub>|<sub>---</sub>|<sub>dataPackage.&shy;tags in de and en</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>20.1.2</sub>|<sub>description.&shy;freetext</sub>|<sub>dataPackage.&shy;description in de and en</sub>|<sub>---</sub>|<sub>---</sub>|<sub>mandatory</sub>|
 |<sub>20.1.3</sub>|<sub>description.&shy;type</sub>|<sub>---</sub>|<sub>constant: Abstract</sub>|<sub>[Appendix][] 4.1.4</sub>|<sub>mandatory (constant: Abstract)</sub>|

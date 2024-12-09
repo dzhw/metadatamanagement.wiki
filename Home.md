@@ -37,6 +37,7 @@ Our development environment which contains the latest features is currently acce
 * [[ID-Generation]]
 * [[Metadata Import]]
 * [[Metadata and DOI registration at dara]]
+* [[PID Registration]]
 * Variable (Data Set) Reports
   * [[Report Generation]]
   * [[Tex Template]]

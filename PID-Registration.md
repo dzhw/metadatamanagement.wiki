@@ -1,3 +1,41 @@
-# Technical Background
+## Introduction
+This document describes how MDM uses the [da|ra](https://labs.da-ra.de/nfdi/) API to register Persistent Identifiers (PIDs) for variables.
+The following questions are answered:
+* How can PIDs be registered via MDM?
+* Which metadata does MDM use for the registration process?
+* What happens if errors occurr during registration?
+* What happens if the variables in this specific version have already been registered?
+* Where can I check if the PID registration service is available?
 
-# How can PIDs be registered via MDM?
+
+## How can PIDs be registered via MDM?
+PIDs can be registered on a per-project basis for each variable contained in the project via the release process. For projects with variables, the selection option “Registration of Persistent Identifiers (PIDs) for the variables of the data package” is available in the release dialog (see screenshot).
+
+![MDM-release-dialog](https://github.com/user-attachments/assets/48f72c72-5467-486d-a62a-15c6026b19c0)
+
+If the option is activated, the variables are registered collectively following the release process. The PIDs are transferred to the variable data records in MDM if the registration is successful. The registration process can take up to an hour. The user is informed about this fact by a toast notification. The message reads: _“The release process has been initiated. The data package will be available in a few minutes. The registration of the PIDs for variables is carried out in the background and can take up to an hour.”_
+
+## Which metadata does MDM use for the registration process?
+
+
+## What happens if errors occurr during registration?
+In the event of errors in the registration process, an email notification is sent to the user who made the release and to the admins. This email contains a description of the error that has occurred. No PIDs are saved in the system. The project will still get released.
+
+## How can variables be registered for already released projects?
+To prevent projects that have already been released from having to be published again in order to register PIDs, admins can view the PID registration status of the project via the status page of the project cockpit (see screenshot). This is only displayed if the project is currently released.
+
+![MDM-pid-reg-status](https://github.com/user-attachments/assets/037b8504-bbb0-4500-89f2-9c5b399649a4)
+
+The PIDs can be registered using the button in the PID registration status display. This process can also be used if errors occurred during a previous registration and the registration is to be carried out again.
+
+## What happens if the variables in this specific version have already been registered?
+If the registration option was activated in the release dialog even though the variables for the specified version have already been registered, the registration process is skipped. The release continues as usual. The user is informed about this by a toast notification. The message reads: _“PIDs are already registered for the variables in this version, no new registration will be made. The data package is released as usual, no further action is required.”_
+
+## Where can I check if the PID registration service is available?
+The status of the PID registration service can be checked in the administration area under “Availability of external services” under “Dara PID Registration”. If the status is “Up”, the service is available (see screenshot).
+
+![MDM-external-services-table](https://github.com/user-attachments/assets/88b425f8-085c-4dc7-84d4-35f315e8768b)
+
+If the service is not available and a user still wants to perform a release, a warning message is displayed before the release dialog informing the user that no PIDs can be registered during the release (see screenshot). The user needs to confirm whether they want to continue the release process or not. The release process can then be aborted or continued without PID registration.
+
+![MDM-service-unavailable](https://github.com/user-attachments/assets/2565ad99-f6d7-4199-bea7-79009c0e3bda)

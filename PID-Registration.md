@@ -16,20 +16,20 @@ PIDs can be registered on a per-project basis for each variable contained in the
 If the option is activated, the variables are registered collectively following the release process. The PIDs are transferred to the variable data records in MDM if the registration is successful. The registration process can take up to an hour. The user is informed about this fact by a toast notification. The message reads: _“The release process has been initiated. The data package will be available in a few minutes. The registration of the PIDs for variables is carried out in the background and can take up to an hour.”_
 
 ## Which metadata does MDM use for the registration process?
-| Field | MDM object field | Example |
+| Field | Value | Example |
 | ------|------------------| ------- |
-| studyDOI | data package DOI | 10.17889/DZHW:gsl2008:1.0.0 |
-| variableName | ... | ... |
-| variableLabel | ... | ... |
-| pidProposal | ... | ... |
-| landingPage | ... | ... |
-| resourceType | ... | ... |
-| title | ... | ... |
-| creators.firstname | ... | ... |
-| creators.lastName | ... | ... |
-| publisher | ... | ... |
-| publicationDate | ... | ... |
-| availability | ... | ... |
+| studyDOI | data package DOI | "10.17889/DZHW:gsl2008:1.0.0" |
+| variableName | variable name | "bstu07b_g1" |
+| variableLabel | variable label | "2nd entry: subject" |
+| pidProposal | 21.T11998/dzwh:[dapid]_[varname]:[dapid_version] | "21.T11998/dzhw:gsl2008_bstu07b_g1:1.0.0" |
+| landingPage | URL variables detail page incl. version parameters | "https://metadata.fdz.dzhw.eu/en/variables/var-nac2018-ds1-adbi01?page=1&size=10&type=questions&version=2.0.0" |
+| resourceType | always "variable" | "variable" |
+| title | [variable name]: [variable label] | "bstu07b_g1: 2nd entry: subject" |
+| creators.firstname | first name of creator listed in projectContributors (reference every contributor in single creator object) | "John" |
+| creators.lastName | last name of creator listed in projectContributors (reference every contributor in single creator object) | "Doe" |
+| publisher | always "FDZ-DZHW" | "FDZ-DZHW" |
+| publicationDate | publication date of current version of data package | "2021-04-09" |
+| availability | If a accessway is defined (cuf, download, remote, onsite) the type should be "delivery" else "not available"| "delivery" |
 
 ## What happens if errors occur during registration?
 In the event of errors in the registration process, an email notification is sent to the user who made the release and to the admins. This email contains a description of the error that has occurred. No PIDs are saved in the system. The project will still get released.

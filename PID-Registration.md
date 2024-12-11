@@ -16,9 +16,22 @@ PIDs can be registered on a per-project basis for each variable contained in the
 If the option is activated, the variables are registered collectively following the release process. The PIDs are transferred to the variable data records in MDM if the registration is successful. The registration process can take up to an hour. The user is informed about this fact by a toast notification. The message reads: _“The release process has been initiated. The data package will be available in a few minutes. The registration of the PIDs for variables is carried out in the background and can take up to an hour.”_
 
 ## Which metadata does MDM use for the registration process?
+| Field | MDM object field | Example |
+| ------|------------------| ------- |
+| studyDOI | data package DOI | 10.17889/DZHW:gsl2008:1.0.0 |
+| variableName | ... | ... |
+| variableLabel | ... | ... |
+| pidProposal | ... | ... |
+| landingPage | ... | ... |
+| resourceType | ... | ... |
+| title | ... | ... |
+| creators.firstname | ... | ... |
+| creators.lastName | ... | ... |
+| publisher | ... | ... |
+| publicationDate | ... | ... |
+| availability | ... | ... |
 
-
-## What happens if errors occurr during registration?
+## What happens if errors occur during registration?
 In the event of errors in the registration process, an email notification is sent to the user who made the release and to the admins. This email contains a description of the error that has occurred. No PIDs are saved in the system. The project will still get released.
 
 ## How can variables be registered for already released projects?

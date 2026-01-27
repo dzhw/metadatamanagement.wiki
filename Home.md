@@ -36,7 +36,7 @@ Our development environment which contains the latest features is currently acce
 **User Docs**
 * [[ID-Generation]]
 * [[Metadata Import]]
-* [[Metadata and DOI registration at dara]]
+* [[Metadata and DOI registration at DataCite]]
 * [[PID Registration]]
 * Variable (Data Set) Reports
   * [[Report Generation]]

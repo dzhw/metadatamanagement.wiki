@@ -1,3 +1,5 @@
+> **Archiviert / Archived (2026-12):** The Atom editor was discontinued in 2022, and the frontend toolchain is now the Angular CLI (Grunt and JSHint are no longer used). This page is kept for reference only; see the README of the main repository for the current development setup.
+
 # A list of used Atom packages for the development
 ### Community packages
 * angularjs

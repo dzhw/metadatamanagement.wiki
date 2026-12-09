@@ -1,3 +1,5 @@
+> **Archiviert / Archived (2026-12):** MDM does not use a Drupal Identity Provider. Authentication is built into MDM itself: an OAuth2 server (Spring Authorization Server) with password grant on `/oauth/token`, and tokens and users stored in MongoDB. None of the environment variables below (`RESOURCE_SERVER_ISSUER_URI`, `USER_API_*`, `CLIENT_ID_*`) are read by the code, and the `identity-provider` container in `docker-compose.yml` is not used by the application. See [[Architektur]] (section Authentifizierung). This page is kept for reference only.
+
 # Introduction
 MDM uses a Drupal Identity Provider to authenticate and authorize users (via [OAuth2](https://oauth.net/2/) and [OpenID Connect](https://openid.net/connect/)).
 

@@ -1,24 +1,24 @@
+> **Archiviert / Archived (2026-12):** The Robot Framework E2E tests have not been maintained since December 2021. The nightly workflow (`.github/workflows/nightly-e2e-tests.yml`) runs only when started manually and still uses the retired `ubuntu-18.04` runner, so it will most likely fail. This page is kept for reference only; see [[CI Pipeline]] for the current test setup.
+
 # Introduction
-We use Robot Framework as a tool to test the web app. Currently the test object is the [dev stage](https://dev.metadata.fdz.dzhw.eu/).
-To run tests locally have a look at the README under `/src/test/robotframework`.
+We use Robot Framework as a tool to test the web app. The test object was the [dev stage](https://dev.metadata.fdz.dzhw.eu/).
+The tests are located in `src/test/robotframework` (there is no README there; see [Set up and run Tests](#set-up-and-run-tests) below).
 
 # Browser
-The web app is tested in the following browsers:
-
-[![Sauce Build Matrix](https://saucelabs.com/browser-matrix/andydaniel.svg)](https://saucelabs.com/u/andydaniel)
+The tests were run on Sauce Labs (if `USE_SAUCELABS` is set) or in a local Chrome/Firefox.
 
 # Tags
 [Tags](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#test-case-tags) are used to define when and by which browser they are executed.
 
-Used tags:
-- smoketest
-Tests, which are short and follow important workflows. Used in tests which are run everytime a commit is done.
+Used tags (the tests were never run on every commit; they were part of the nightly workflow):
+- publicuser, dataprovider, publisher
+Select the test suites for the respective user role.
 - chromeonly
-Tests, which are longer, but still follow important workflows. Used only in chrome tests which are run everytime a commit is done.
-- firefoxonly
-Tests, which are longer, but still follow important workflows. Used only in firefox tests which are run everytime a commit is done.
+Tests which only run in Chrome.
+- firefoxonly / localonly
+Excluded in the workflow filters, but no test currently uses them.
 - noslowpoke
-Tests, which are part of the smoketests, but would take too much time in <img src="http://i0.kym-cdn.com/entries/icons/original/000/000/128/slowpoke.jpg" width="10%"> browsers IE and edge.
+Tests which would take too much time in slow browsers.
 
 # Dependencies
 Several tests do not work on their own and depend on several conditions which the testing environment must meet.
@@ -49,7 +49,9 @@ Some tests create test projects that are deleted after execution. Before running
 The following libraries are used:
 - [BuiltIn](http://robotframework.org/robotframework/latest/libraries/BuiltIn.html)
 - [String](http://robotframework.org/robotframework/latest/libraries/String.html)
-- [ExtendedSelenium2Library](https://rickypc.github.io/robotframework-extendedselenium2library/doc/ExtendedSelenium2Library.html)
+- [SeleniumLibrary](https://robotframework.org/SeleniumLibrary/) (3.2.0)
+- [AngularJSLibrary](https://github.com/Selenium2Library/robotframework-angularjs)
+- [RequestsLibrary](https://github.com/MarketSquare/robotframework-requests)
 
 # Special Keywords
 There are several keywords that we built and use differently than the standard keywords.
@@ -61,13 +63,13 @@ Firefox had several problems with tooltips as it can't execute properly the keyw
 
 1. Install python and pip:
 ```sudo apt get update```
-```sudo apt install python3.8.0```
+```sudo apt install python3```
 ```sudo apt install python3-pip```
 
 2. Install ChromeDriver:
 Download [https://chromedriver.chromium.org/](https://chromedriver.chromium.org/) 	and extract it to  ```.local/bin```  in your home directory.
 
-3. Execute the ```setup.sh``` file in the directory ```src/test/roboframework``` to install the necessary packages.
+3. Execute the ```setup.sh``` file in the directory ```src/test/robotframework``` to install the necessary packages.
 
 4. Start the tests from the command-line with:
  ```robot -P ./src/test/robotframework/libs -d target/test/robotframework/logs/chrome -v BROWSER:chrome --include publicuserNOTfirefoxonlyNOTlocalonly ./src/test/robotframework```

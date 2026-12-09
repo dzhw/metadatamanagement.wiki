@@ -23,10 +23,10 @@
 * DevOps Process
   * [[CI Pipeline]]
   * [[Release Management]]    
-  * [[Robot Framework]]
   * [[Issues Testen]]
+  * [Running tests locally (README, Testcontainers)](https://github.com/dzhw/metadatamanagement#readme)
 * Authentication and Authorization
-  * [[Drupal Identity Provider Overview and Setup]]
+  * [Built-in OAuth2 server (Architektur)](Architektur#authentifizierung)
 ***
 **User Docs**
 * [[ID-Generation]]

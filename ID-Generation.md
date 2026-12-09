@@ -1,15 +1,15 @@
 # ID-Generation
 ## Logic
-* DataAcquesitionProject (DAP-id) -> ???
+* DataAcquesitionProject (DAP-id) -> chosen manually when the project is created (letters and numbers only, at most 32 characters, e.g. `abs2005`)
 * Data Package -> "stu-" + DAP-id + "$"
 * Survey -> "sur-" + DAP-id + "-" + "sy" + survey.number + "$"
 * DataSet -> "dat-" + DAP-id + "-" + "ds" + dataSet.number + "$"
-* Variable -> "var-" + DAP-id + "-" + "ds" + "-" + variable.name + "$"
+* Variable -> "var-" + DAP-id + "-" + "ds" + dataSet.number + "-" + variable.name + "$"
 * Instrument -> "ins-" + DAP-id + "-" + "ins" + instrument.number + "$"
 * Question -> "que-" + DAP-id + "-" + "ins" + instrument.number + "-" + question.number + "$"
-* Related Publication-> "pub" + bibtexkey + "$"
-* Concept-> "con" + alphanum + "$"
-* Analysis Package -> "ana" + DAP-id + "$"
+* Related Publication-> "pub-" + bibtexkey + "$"
+* Concept-> "con-" + alphanum + "$"
+* Analysis Package -> "ana-" + DAP-id + "$"
 
 ## Examples
 * DataAcquesitionProject -> abs2005

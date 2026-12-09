@@ -1,3 +1,5 @@
+> **Note:** PID registration is currently **disabled in production** (`metadatamanagement.dara-pid.enabled: false` in `application-prod.yml`). It is only active on the local, dev and test stages. When it is disabled, no PIDs are registered during a release.
+
 ## Introduction
 This document describes how MDM uses the [da|ra](https://labs.da-ra.de/nfdi/) API to register Persistent Identifiers (PIDs) for variables.
 The following questions are answered:
@@ -14,29 +16,30 @@ PIDs can be registered on a per-project basis for each variable contained in the
 
 ![MDM-release-dialog](https://github.com/user-attachments/assets/48f72c72-5467-486d-a62a-15c6026b19c0)
 
-If the option is activated, the variables are registered collectively following the release process. The PIDs are transferred to the variable data records in MDM if the registration is successful. The registration process can take up to an hour. The user is informed about this fact by a toast notification. The message reads: _“The release process has been initiated. The data package will be available in a few minutes. The registration of the PIDs for variables is carried out in the background and can take up to an hour.”_
+If the option is activated, the variables are registered collectively following the release process. The PIDs are transferred to the variable data records in MDM if the registration is successful. The user is informed by a toast notification that the registration can take up to an hour. Technically, MDM polls da|ra for the registration status every 60 seconds and gives up after 120 minutes (`statusPollIntervalInSeconds` and `abortAfterMinutesElapsed` in `application.yml`). The message reads: _“The release process has been initiated. The data package will be available in a few minutes. The registration of the PIDs for variables is carried out in the background and can take up to an hour.”_
 
 ## Which metadata does MDM use for the registration process?
 | Field | Value | Example |
 | ------|------------------| ------- |
-| studyDOI | data package DOI | "10.17889/DZHW:gsl2008:1.0.0" |
+| studyDOI | DataCite DOI of the data package (prefix `10.21249` in prod, `10.83079` on the other stages) | "10.21249/DZHW:gsl2008:1.0.0" |
 | variableName | variable name | "bstu07b_g1" |
-| variableLabel | variable label | "2nd entry: subject" |
-| pidProposal | 21.T11998/dzwh:[dapid]_[varname]:[dapid_version] | "21.T11998/dzhw:gsl2008_bstu07b_g1:1.0.0" |
-| landingPage | URL variables detail page incl. version parameters | "https://metadata.fdz.dzhw.eu/en/variables/var-nac2018-ds1-adbi01?page=1&size=10&type=questions&version=2.0.0" |
-| resourceType | always "variable" | "variable" |
+| variableLabel | English variable label, the German label if there is no English one | "2nd entry: subject" |
+| pidProposal | 21.T11998/dzhw:[dapid]_[varname]:[dapid_version] | "21.T11998/dzhw:gsl2008_bstu07b_g1:1.0.0" |
+| landingPage | URL of the variable detail page: [context root]/en/variables/[variable masterId without "$"]?version=[version] | "https://metadata.fdz.dzhw.eu/en/variables/var-gsl2008-ds1-bstu07b_g1?version=1.0.0" |
+| resourceType | always "Variable" | "Variable" |
 | title | [variable name]: [variable label] | "bstu07b_g1: 2nd entry: subject" |
-| creators.firstname | first name of creator listed in projectContributors (reference every contributor in single creator object) | "John" |
+| creators.firstName | first name of creator listed in projectContributors (reference every contributor in single creator object) | "John" |
+| creators.middleName | middle name of creator listed in projectContributors (if any) | "M." |
 | creators.lastName | last name of creator listed in projectContributors (reference every contributor in single creator object) | "Doe" |
 | publisher | always "FDZ-DZHW" | "FDZ-DZHW" |
-| publicationDate | publication date of current version of data package | "2021-04-09" |
-| availability | If a accessway is defined (cuf, download, remote, onsite) the type should be "delivery" else "not available"| "delivery" |
+| publicationDate | date of the latest release of the project (`release.lastDate`) | "2021-04-09" |
+| availability | "Delivery" if the variable has one of the access ways download-cuf, download-suf, remote-desktop-suf or onsite-suf; "NotAvailable" if it is not accessible; "Unknown" otherwise | "Delivery" |
 
 Here you can see an example JSON object that could be used for registering PIDs:
 
 ```
 {
-      "studyDOI": "10.17889/DZHW:gsl2008:1.0.0",
+      "studyDOI": "10.21249/DZHW:gsl2008:1.0.0",
       "variableName": "bstu07b_g1",
       "variableLabel": "2nd entry: subject",
       "pidProposal": "21.T11998/dzhw:gsl2008_bstu07b_g1:1.0.0",
@@ -55,7 +58,7 @@ Here you can see an example JSON object that could be used for registering PIDs:
       ],
       "publisher": "FDZ-DZHW",
       "publicationDate": "2021-04-09",
-      "availability": "delivery"
+      "availability": "Delivery"
     }
 ```
 

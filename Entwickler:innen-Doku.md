@@ -27,16 +27,16 @@ Eine aus dem Code generierte JavaDoc kann [hier](https://dzhw.github.io/metadata
 ### 1.1 [Datenaufbereitungsprojekte](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/projectmanagement/domain/DataAcquisitionProject.html)
 Datenaufbereitungsprojekte oder kurz Projekte werden durch angemeldete Publisher in der Seitenleiste des Clients angelegt und im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) bearbeitet.
 
-Projekte - und damit die in dem Projekt angelegten Metadaten - können entweder der Gruppe der Publisher oder der Gruppe der Data Provider zur Bearbeitung zugewiesen sein. Das Zuweisen zur jeweils anderen Projektgruppe ist im Projektcockpit möglich. Ein Projekt dient entweder der Veröffentlichung eines Datenpakets und seiner Metadaten, oder der Veröffentlichung eines Analysepakets und seiner Metadaten. Mit der Veröffentlichung einer Version größer oder gleich 1.0.0 werden die Metadaten auch über da|ra veröffentlicht und dabei wird eine DOI (Digital Object Identifier) zu dem entsprechenden Datenpaket oder Analysepaket registriert. Details dazu finden sich hier:
-https://github.com/dzhw/metadatamanagement/wiki/Metadata-and-DOI-registration-at-dara
+Projekte - und damit die in dem Projekt angelegten Metadaten - können entweder der Gruppe der Publisher oder der Gruppe der Data Provider zur Bearbeitung zugewiesen sein. Das Zuweisen zur jeweils anderen Projektgruppe ist im Projektcockpit möglich. Ein Projekt dient entweder der Veröffentlichung eines Datenpakets und seiner Metadaten, oder der Veröffentlichung eines Analysepakets und seiner Metadaten. Mit der Veröffentlichung einer Version größer oder gleich 1.0.0 werden die Metadaten auch bei DataCite veröffentlicht und dabei wird eine DOI (Digital Object Identifier) zu dem entsprechenden Datenpaket oder Analysepaket registriert. Details dazu finden sich hier:
+[[Metadata and DOI registration at DataCite]]
 
-Bei der Veröffentlichung einer Projektversion entstehen "Schattenkopien" der aktuellen Mastermetadaten. Das bedeutet, dass jedes Objekt des Projektes (Datenpaket, Erhebungen, Instrumente, Fragen, Datensätze, Variablen Analysepaket, ... und Attachments) kopiert wird. Damit wird der Zustand des Projektes zu diesem Zeitpunkt festgehalten. Schattenkopien kennen die optionale ID ihrer Nachfolgerversion (`successorId`) und die ID ihres Masters (`masterId`). Masterobjekte erkennt man daran, dass `id` und `masterId` übereinstimmen. Die Schattenkopien haben eine `id` der Form `{masterId}-{version}`. Schattenkopien mit Version größer oder gleich 1.0.0 können nicht gelöscht werden, da bei da|ra eine öffentlich zugängliche Landing Page (die öffentliche Datenpaket- bzw. Analysepaketdetailseite) registriert wurde. Sobald eine Nachfolgeversion existiert, können Projektversionen jedoch im Projektcockpit versteckt werden. Damit sind sie nicht mehr über den Warenkorb beantragbar.
+Bei der Veröffentlichung einer Projektversion entstehen "Schattenkopien" der aktuellen Mastermetadaten. Das bedeutet, dass jedes Objekt des Projektes (Datenpaket, Erhebungen, Instrumente, Fragen, Datensätze, Variablen Analysepaket, ... und Attachments) kopiert wird. Damit wird der Zustand des Projektes zu diesem Zeitpunkt festgehalten. Schattenkopien kennen die optionale ID ihrer Nachfolgerversion (`successorId`) und die ID ihres Masters (`masterId`). Masterobjekte erkennt man daran, dass `id` und `masterId` übereinstimmen. Die Schattenkopien haben eine `id` der Form `{masterId}-{version}`. Schattenkopien mit Version größer oder gleich 1.0.0 können nicht gelöscht werden, da bei DataCite eine öffentlich zugängliche Landing Page (die öffentliche Datenpaket- bzw. Analysepaketdetailseite) registriert wurde. Sobald eine Nachfolgeversion existiert, können Projektversionen jedoch im Projektcockpit versteckt werden. Damit sind sie nicht mehr über den Warenkorb beantragbar.
 
 Projekte können gelöscht werden, solange noch keine Version veröffentlicht wurde. Auf den Stages local, dev und test können Projekte auch nach Veröffentlichung gelöscht werden. Beim Löschen eines Projektes werden alle in dem Projekt enthaltenen Metadaten und Attachments gelöscht.
 
 Der Code für das Projektmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/projectmanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/dataacquisitionprojectmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/dataacquisitionprojectmanagement
 
 ### 1.2 [Datenpakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datapackagemanagement/domain/DataPackage.html)
 [Datenpakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datapackagemanagement/domain/DataPackage.html), auch SUFs (Scientific-Use-Files) genannt, beschreiben die Daten, die das FDZ der wissenschaftlichen Community neben Analysepaketen zur Verfügung stellt. Public User können veröffentlichte Datenpakete über den Warenkorb im MDM beantragen.
@@ -47,7 +47,7 @@ Die Erfassung der Datenpakete und ihrer Attachments geschieht über das [Projekt
 
 Der Code für das Datenpaketmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/datapackagemanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/datapackagemanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/datapackagemanagement
 
 #### 1.2.1 [Erhebungen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/surveymanagement/domain/Survey.html)
 [Erhebungen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/surveymanagement/domain/Survey.html) beschreiben einen Zeitraum in dem die Daten des Datenpakets beispielsweise mit einer Onlinebefragung erhoben wurden.
@@ -58,7 +58,7 @@ Die Erfassung der Erhebungen und ihrer Attachments geschieht über das [Projektc
 
 Der Code für das Erhebungsmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/surveymanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/surveymanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/surveymanagement
 
 #### 1.2.2 [Instrumente](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/instrumentmanagement/domain/Instrument.html)
 [Instrumente](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/instrumentmanagement/domain/Instrument.html), oder auch Erhebungsinstrumente, beschreiben das Werkzeug, mit dem die Daten des Datenpakets erhoben wurden. Ein Beispiel hierfür ist ein (Papier)-Fragebogen.
@@ -69,7 +69,7 @@ Die Erfassung der Instrumente und ihrer Attachments geschieht über das [Projekt
 
 Der Code für das Erhebungsmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/instrumentmanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/instrumentmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/instrumentmanagement
 
 #### 1.2.3 [Fragen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/questionmanagement/domain/Question.html)
 [Fragen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/questionmanagement/domain/Question.html) können Teil eines Instrumentes (z.B. Online- oder Papierfragebogen) sein.
@@ -83,7 +83,7 @@ Bei Veröffentlichung des Projektes entstehen, wie unter 1.1 beschrieben, Schatt
 
 Der Code für das Fragenmanagement im MDM befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/questionmanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/questionmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/questionmanagement
 
 #### 1.2.4 [Datensätze](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datasetmanagement/domain/DataSet.html)
 [Datensätze](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/datasetmanagement/domain/DataSet.html) beschreiben die analysierbaren Dateien (z.B. Stata-Files), die mit einem Datenpaket der Datennutzer:in zur Verfügung gestellt werden.
@@ -94,7 +94,7 @@ Die Erfassung der Datensätze und ihrer Attachments geschieht über das [Projekt
 
 Der Code für das Datensatzmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/datasetmanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/datasetmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/datasetmanagement
 
 #### 1.2.5 [Variablen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/variablemanagement/domain/Variable.html)
 [Variablen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/variablemanagement/domain/Variable.html) beschreiben die Spalten in tabellarischen Datensätzen.
@@ -106,7 +106,7 @@ https://github.com/dzhw/FDZ_Allgemein/wiki/Variablen-(Variables)
 
 Der Code für das Variablenmanagement im MDM befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/variablemanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/variablemanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/variablemanagement
 
 ### 1.3 [Konzepte](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/conceptmanagement/domain/Concept.html)
 [Konzepte](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/conceptmanagement/domain/Concept.html) beschreiben etwas, dass nicht direkt gemessen werden kann, wozu es aber ein Modell gibt, mit dem es gemessen werden kann. Beispielsweise ist das Konzept "Persönlichkeit" mit dem [Big Five](https://de.wikipedia.org/wiki/Big_Five_(Psychologie)) -Modell messbar.
@@ -117,7 +117,7 @@ Die Erfassung der Konzepte und ihrer Attachments geschieht über das [Projektcoc
 
 Der Code für das Konzeptmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/conceptmanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/conceptmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/conceptmanagement
 
 ### 1.4 [Publikationen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/relatedpublicationmanagement/domain/RelatedPublication.html)
 [Publikationen](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/relatedpublicationmanagement/domain/RelatedPublication.html) beschreiben Artikel oder andere Veröffentlichungen zu unseren Daten- oder Analysepaketen.
@@ -133,7 +133,7 @@ Da Publikationen projektübergreifend sind, gibt es von ihnen keine Schattenkopi
 
 Der Code für das Publikationsmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/relatedpublicationmanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/relatedpublicationmanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/relatedpublicationmanagement
 
 ### 1.5 [Analysepakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/analysispackagemanagement/domain/AnalysisPackage.html)
 [Analysepakete](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/analysispackagemanagement/domain/AnalysisPackage.html), auch Skripte genannt, werden neben Datenpaketen der wissenschaftlichen Community vom FDZ zur Verfügung stellt. Public User können veröffentlichte Analysepakete über den Warenkorb im MDM beantragen.
@@ -144,14 +144,14 @@ Die Erfassung der Analysepakete und ihrer Attachments geschieht über das Projek
 
 Der Code für das Analysepaketmanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/analysispackagemanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/analysispackagemanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/analysispackagemanagement
 
 ### 1.6 [Warenkorb (Order)](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/ordermanagement/domain/Order.html)
 Public User können sich im MDM einen Warenkorb bestehend aus Datenpaketen und/oder Analysepaketen zusammenstellen. Dieser Warenkorb wird beim ersten Klick auf "Kostenlos beantragen" als [Order](https://dzhw.github.io/metadatamanagement/eu/dzhw/fdz/metadatamanagement/ordermanagement/domain/Order.html) gespeichert. Die User werden anschließend mit der Order-ID an das DLP (Dienstleistungsportal) weitergeleitet. Das DLP holt sich dann über die [REST-API](https://metadata.fdz.dzhw.eu/api/swagger-ui/index.html#/Order%20Resource) die entsprechende Order vom MDM, so dass der Beantragungsprozess im DLP starten kann.
 
 Der Code für das Ordermanagement befindet sich in den folgenden fachlichen Slices:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement/ordermanagement
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp/scripts/ordermanagement
+- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend/src/app/legacy/ordermanagement
 
 ### 1.6. Übersicht: Projekte, Pakete, Rollen
 ![grafik](https://user-images.githubusercontent.com/17981185/204769415-834f7d8d-e4bd-4f41-b659-4c8e27d6e0b5.png)
@@ -161,23 +161,26 @@ Der Code für das Ordermanagement befindet sich in den folgenden fachlichen Slic
 In diesem Abschnitt werden alle Komponenten beschrieben, die für das MDM entwickelt wurden und die somit für die Weiterentwicklung relevant sind. Das folgende Bild gibt eine grobe Übersicht.
 ![Architekturübersicht](images/architecture/overview.JPG)
 
+> **Hinweis:** Das Bild ist veraltet (RabbitMQ entfernt, DOI-Registrierung bei DataCite statt da|ra, kein DLP Identity Provider). Siehe [[Architektur]].
+
 Die folgenden Repos enthalten den Code der eigenentwickelten Komponenten.
 
 ### 2.1 [dzhw/metadatamanagement](https://github.com/dzhw/metadatamanagement)
 Das Repo [`dzhw/metadatamanagement`](https://github.com/dzhw/metadatamanagement) ist das Hauptrepo des MDM und enthält sowohl das Frontend als auch das Backend des MDMs:
-- Frontend (AngularJS, AngularJS Material): https://github.com/dzhw/metadatamanagement/tree/development/src/main/webapp
-- Backend (Spring Boot, Spring MVC, Spring Security, Spring Data Mongo): https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement
+- Frontend (hybride Anwendung aus Angular 16 und AngularJS 1.8 mit AngularJS Material; der Großteil des Codes liegt unter `src/app/legacy`): https://github.com/dzhw/metadatamanagement/tree/development/mdm-frontend
+- Backend (Java 25, Spring Boot 4, Spring MVC, Spring Security mit Spring Authorization Server, Spring Data Mongo): https://github.com/dzhw/metadatamanagement/tree/development/src/main/java/eu/dzhw/fdz/metadatamanagement
 
 In den [Issues](https://github.com/dzhw/metadatamanagement/issues) findet sowohl das Management der [Scrum Backlog Items](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abacklog+item%22), als auch das Tracking der [Bugs](https://github.com/dzhw/metadatamanagement/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3Abug%22) aller hier genannten Repos statt.
 
 Die [README](https://github.com/dzhw/metadatamanagement#readme) beschreibt, welche Abhängigkeiten sich sowohl Frontend- als auch Backendentwickler auf ihrem Rechner installieren müssen, um das MDM weiterzuentwickeln.
 
-[GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) werden verwendet, um das Paket kontinuierlich zu testen und zu deployen. Jede Nacht werden End-to-End-Tests ausgeführt, die das [Devsystem](https://dev.metadata.fdz.dzhw.eu) mit Hilfe des [Robotframeworks](https://robotframework.org/) und [Saucelabs](https://saucelabs.com/) aus Benutzersicht testen. Der Code für die E2E-Tests ist hier zu finden:
+[GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) werden verwendet, um das Paket kontinuierlich zu testen und zu deployen (siehe [[CI Pipeline]]). Früher wurden jede Nacht End-to-End-Tests ausgeführt, die das [Devsystem](https://dev.metadata.fdz.dzhw.eu) mit Hilfe des [Robotframeworks](https://robotframework.org/) und [Saucelabs](https://saucelabs.com/) aus Benutzersicht testen. Der nächtliche Lauf ist deaktiviert (der Workflow kann nur manuell gestartet werden), und die Tests werden seit 2021 nicht mehr gepflegt. Der Code für die E2E-Tests ist hier zu finden:
 https://github.com/dzhw/metadatamanagement/tree/development/src/test/robotframework
 
-Bei jedem Push von Commits werden durch GitHub Actions JUnit-Tests (Backend) und Jasmine-Tests (Frontend) ausgeführt. Diese sind hier zu finden:
+Bei jedem Push von Commits werden durch GitHub Actions die JUnit-Tests des Backends ausgeführt. Sie nutzen [Testcontainers](https://testcontainers.com/), die MongoDB und Elasticsearch in Docker starten. Lokal wird daher ein laufender Docker-Daemon benötigt. Die Tests sind hier zu finden:
 - Backend: https://github.com/dzhw/metadatamanagement/tree/development/src/test/java
-- Frontend: https://github.com/dzhw/metadatamanagement/tree/development/src/test/javascript
+
+Frontend-Unit-Tests (Jasmine/Karma) werden im Build nicht ausgeführt.
 
 Abnahmetests durch FDZ-Mitarbeiter:innen finden auf dem [Testsystem](https://test.metadata.fdz.dzhw.eu) statt.
 
@@ -193,14 +196,13 @@ https://github.com/dzhw/metadatamanagement/tree/development/docs
 Zusätzlich gibt es noch Benutzerdokumentation für FDZ-Mitarbeiter:innen, welche hier zu finden ist:
 https://github.com/dzhw/FDZ_Allgemein/wiki/Strukturierte-Metadaten
 
-Snyk und dependabot stellen zwar Pull Requests für Updates zu den verwendeten Bibliotheken, dennoch sollten regelmäßig die Maven und Node Dependencies auf Updates überprüft werden:
+Snyk stellt zwar Pull Requests für Updates zu den verwendeten Bibliotheken, dennoch sollten regelmäßig die Maven und Node Dependencies auf Updates überprüft werden:
 ```
 mvn versions:display-dependency-updates
 mvn versions:display-property-updates
 npm outdated
 ```
-Für Spring Boot Updates bietet es sich an Spring Boot auf Twitter zu folgen:
-https://twitter.com/springboot. Updates sollten erst auf dem `development`-System eingespielt werden und die nächtlichen E2E-Tests sollten abgewartet werden bevor Updates produktiv gehen.
+Für Spring Boot Updates bietet es sich an, den [Spring Blog](https://spring.io/blog) bzw. die [Release Notes](https://github.com/spring-projects/spring-boot/releases) zu verfolgen. Updates sollten erst auf dem `development`-System eingespielt und dort getestet werden, bevor sie produktiv gehen.
 
 #### 2.1.1 [dzhw/metadatamanagement-modelio](https://github.com/dzhw/metadatamanagement-modelio)
 Das Repo [`dzhw/metadatamanagement-modelio`](https://github.com/dzhw/metadatamanagement-modelio) enthält das Domänenmodell (als UML-Klassendiagramm). Dieses wurde mit [Modelio 3.4.1](https://sourceforge.net/projects/modeliouml/files/3.4.1/) erstellt, welches nur unter Java 1.8 läuft.
@@ -274,9 +276,9 @@ role_arn = arn:aws:iam::347729458675:role/Admin
 source_profile = default
 ```
 
-Das MDM besteht hauptsächlich aus drei Fargate ([ECS](https://eu-central-1.console.aws.amazon.com/ecs/home?region=eu-central-1#/clusters)) Clustern (jeweils einer für dev, test und prod) und einem Application Load Balancer, der das SSL-Offloading macht und je nach Domäne (dev.metadata.fdz.dzhw.eu, test.metadata.fdz.dzhw.eu, metadata.fdz.dzhw.eu und www.metadata.fdz.dzhw.eu) Anfragen an den Service `metadatamanagement` in dem jeweiligen Fargate Cluster weiterleitet. Der Service `metadatamanagement` besteht aus drei Taskinstanzen (sollte eine abstürzen, wird automatisch eine weitere gestartet), auf die die Anfragen Round-Robin verteilt werden. In der Taskdefinition (z.B. `metadatamanagement-dev-web`) wird festgelegt mit welchen Umgebungsvariablen und welchen Parametern (z.B. CPU, Memory) das Containerimage aus der [AWS ECR](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/metadatamanagement?region=eu-central-1) instanziiert wird. Die Umgebungsvariablen enthalten dabei die Verbindungsdaten zu den benötigten externen Diensten (AWS SES, Scalegrid, elastic, CloudAMQP, da|ra).
+Das MDM besteht hauptsächlich aus drei Fargate ([ECS](https://eu-central-1.console.aws.amazon.com/ecs/home?region=eu-central-1#/clusters)) Clustern (jeweils einer für dev, test und prod) und einem Application Load Balancer, der das SSL-Offloading macht und je nach Domäne (dev.metadata.fdz.dzhw.eu, test.metadata.fdz.dzhw.eu, metadata.fdz.dzhw.eu und www.metadata.fdz.dzhw.eu) Anfragen an den Service `metadatamanagement` in dem jeweiligen Fargate Cluster weiterleitet. Der Service `metadatamanagement` besteht aus drei Taskinstanzen (sollte eine abstürzen, wird automatisch eine weitere gestartet), auf die die Anfragen Round-Robin verteilt werden. In der Taskdefinition (z.B. `metadatamanagement-dev-web`) wird festgelegt mit welchen Umgebungsvariablen und welchen Parametern (z.B. CPU, Memory) das Containerimage aus der [AWS ECR](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/metadatamanagement?region=eu-central-1) instanziiert wird. Die Umgebungsvariablen enthalten dabei die Verbindungsdaten zu den benötigten externen Diensten (AWS SES, Scalegrid, elastic, DataCite, da|ra PID).
 
-Zusätzlich gibt es noch einen Service `metadatamanagement-worker`, der eine weitere Instanz des selben Containers enthält, der aber keine Webanfragen bekommt, sondern Hintergrundaufgaben erledigt. Dazu erhält dieser Container eine Taskdefinition (z.B. `metadatamanagement-dev-worker`) in der die Umgebungsvariable `cf_instance_index=0` gesetzt wird. Die Webcontainer haben die Umgebungsvariable `cf_instance_index=1`.
+Zusätzlich gibt es noch einen Service `metadatamanagement-worker`, der eine weitere Instanz des selben Containers enthält, der aber keine Webanfragen bekommt, sondern Hintergrundaufgaben erledigt. Dazu erhält dieser Container eine Taskdefinition (z.B. `metadatamanagement-dev-worker`) in der die Umgebungsvariable `cf_instance_index=0` gesetzt wird. Die Webcontainer haben die Umgebungsvariable `cf_instance_index=2`.
 
 Zusätzlich zu den genannten Containerinstanzen können zur Laufzeit noch Instanzen des Containerimages [`dzhw/report-task`](https://eu-central-1.console.aws.amazon.com/ecr/repositories/private/347729458675/dzhw/report-task?region=eu-central-1) erzeugt werden. Diese Instanzen sind kurzlebig, erhalten keine HTTP-Anfragen und werden auch über eine Taskdefinition (z.B. `report-task-dev`) konfiguriert.
 
@@ -331,16 +333,19 @@ Elasticsearch ist unser sekundärer Datenstore, d.h. alle Daten liegen weitestge
 
 Zugangsdaten zu den einzelnen Instanzen sind unter `s3://metadatamanagement-private/sensitive_variables.tf` zu finden.
 
-### 3.4 CloudAMQP (Message Broker, RabbitMQ)
-[CloudAMQP](https://customer.cloudamqp.com/instance) betreibt für uns je Stage (dev, test, prod) eine kostenlose RabbitMQ Instanz bei AWS Frankfurt. Der kostenlose Plan umfasst lediglich 20 Connections.
+### 3.4 CloudAMQP (Message Broker, RabbitMQ) – entfernt
+Der Message Broker und die WebSocket-Nachrichten an alle Benutzer:innen (Benutzer:innenverwaltung -> oranger Papierflieger) wurden entfernt. CloudAMQP wird nicht mehr benötigt.
 
-Dieser Message Broker wird verwendet, um allen per Websocket verbundenen Clients Nachrichten zu schicken (in der GUI: Benutzer:innenverwaltung -> oranger Papierflieger). Bisher wurde diese Funktionalität lediglich verwendet, um die aktiven User direkt vor dem Deployment einer neuen Version über die bevorstehende Downtime zu informieren.
+### 3.5 DataCite
+DataCite ist der Dienst, bei dem das MDM eine DOI (Digital Object Identifier) für veröffentlichte Datenpaket- und Analysepaketversionen zusammen mit einigen Metadaten registriert (`DataCiteService`, JSON-REST-API). Details dazu finden sich hier:
+[[Metadata and DOI registration at DataCite]]
 
-Zugangsdaten zu den einzelnen Instanzen sind unter `s3://metadatamanagement-private/sensitive_variables.tf` zu finden.
+Lokale Entwicklersysteme sowie das Dev- und Testsystem registrieren DOIs mit dem Test-Präfix `10.83079`. Das Produktivsystem nutzt das Präfix `10.21249` (siehe `DoiBuilder`). Die Verbindungsdaten werden über die Umgebungsvariablen `DATACITE_ENDPOINT`, `DATACITE_USERNAME` und `DATACITE_PASSWORD` gesetzt.
 
-### 3.5 da|ra
-da|ra ist der Dienst bei dem das MDM eine DOI (Digital Object Identifier) für veröffentlichte Datenpaket- und Analysepaketversionen zusammen mit einigen Metadaten registriert. Details dazu finden sich hier:
-https://github.com/dzhw/metadatamanagement/wiki/Metadata-and-DOI-registration-at-dara
+Zugangsdaten sind unter `s3://metadatamanagement-private/sensitive_variables.tf` zu finden.
+
+#### 3.5.1 da|ra (PID-Registrierung für Variablen)
+da|ra wird nur noch für die Registrierung von PIDs für Variablen verwendet (`DaraPidClientService`, siehe [[PID Registration]]). Die Funktion ist auf local, dev und test aktiv und **in Produktion deaktiviert** (`metadatamanagement.dara-pid.enabled: false` in `application-prod.yml`). Die Verbindungsdaten werden über `DARA_PID_ENDPOINT`, `DARA_PID_USERNAME` und `DARA_PID_PASSWORD` gesetzt.
 
 Lokale Entwicklersysteme und das Dev- und Testsystem nutzen folgende da|ra Instanz: https://labs.da-ra.de/dara/mydara/index?lang=en
 
@@ -381,13 +386,15 @@ Der Slack-Channel `mdm-review` wird genutzt, um das Scrum Event "Sprint Review" 
 
 |Name       |Endpoint                                            |
 |-----------|----------------------------------------------------|
-|Dara Health|https://metadata.fdz.dzhw.eu/management/health/dara |
+|DataCite Health|https://metadata.fdz.dzhw.eu/management/health/dataCite |
 |Elasticsearch Health|https://metadata.fdz.dzhw.eu/management/health/elasticsearch
 |Index HTML|https://metadata.fdz.dzhw.eu |
 |Info (no SSL)|http://metadata.fdz.dzhw.eu/management/info |
 |Mail Health|https://metadata.fdz.dzhw.eu/management/health/mail |
 |Mongo Health| https://metadata.fdz.dzhw.eu/management/health/mongo |
 |Seo4Ajax Health| https://metadata.fdz.dzhw.eu/management/health/seo4Ajax |
+
+Hinweis: Den früheren Endpoint `/management/health/dara` gibt es nicht mehr. Ein entsprechender Monitor in Uptimerobot muss auf `/management/health/dataCite` umgestellt werden. Zusätzlich gibt es `/management/health/daraPid` für die PID-Registrierung von Variablen.
 
 ### 3.11 Docker Hub
 Aktuell nutzen wir Docker Hub nicht mehr, sondern nutzen [Amazon ECR (Elastic Container Registry)](https://eu-central-1.console.aws.amazon.com/ecr/repositories?region=eu-central-1) zum deployen unserer container images (`dzhw/metadatamanagement` und `dzhw/report-task`). Es gibt allerdings noch die Organisation DZHW bei Docker Hub:

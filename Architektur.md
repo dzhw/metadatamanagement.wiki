@@ -2,19 +2,21 @@
 Dieses Dokument gibt zuerst einen Überblick über die aktuelle Architektur des MDM. Anschließend wird auf die wichtigsten Evolutionsschritte eingegangen, um einen Eindruck zu vermitteln, wie wir zu der aktuellen Architektur gekommen sind.  
 
 ## Aktuelle Architektur
-Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Authentication (DLP als OpenID Connect Identity). Für Analytics wird Matomo eingesetzt.
+Das MDM ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) mit einem zustandslosen Server. Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), DOI-Registrierung (DataCite), PID-Registrierung von Variablen (da|ra) und Prerendering für Crawler (Seo4Ajax). Die Benutzerauthentifizierung übernimmt der Server selbst (integrierter OAuth2-Server). Für Analytics wird Matomo eingesetzt.
 
 [[images/architecture/overview.JPG]]
 
+> **Hinweis:** Das Übersichtsbild ist veraltet. RabbitMQ (Message Broker) wurde entfernt, DOIs werden nicht mehr bei da|ra sondern bei DataCite registriert (da|ra nur noch für Variablen-PIDs) und der DLP OpenID Connect Identity Provider wird nicht verwendet.
+
 ### Frontend aka. Client
-Der Client ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)), die mit [AngularJS](https://angularjs.org/) realisiert wurde. Die GUI-Komponenten von [Angular Material](https://material.angularjs.org/latest/) sind die Grundlage für das visuelle Design der Anwendung.
+Der Client ist eine SPA ([Single Page Application](https://en.wikipedia.org/wiki/Single-page_application)) im Verzeichnis `mdm-frontend/`. Es handelt sich um eine hybride Anwendung aus [Angular](https://angular.dev/) (Version 16) und [AngularJS](https://angularjs.org/) (1.8). Der Großteil des Codes ist noch AngularJS und liegt unter `mdm-frontend/src/app/legacy/`. Die GUI-Komponenten von [Angular Material](https://material.angularjs.org/latest/) sind die Grundlage für das visuelle Design der Anwendung. Gebaut wird der Client mit der Angular CLI (`ng build`), die vom Maven-Build aufgerufen wird.
 
 [Angular Ressourcen](https://docs.angularjs.org/api/ngResource/service/$resource) bilden eine Fassade für die Kommunikation mit dem HTTP-server.
 
 ### Server
-Der Server ist eine [12-factor-app](https://12factor.net/) welche [Spring Boot (ein Java-Framework)](https://spring.io/projects/spring-boot) und Docker nutzt, um die 12 Faktoren in einer Java Anwendung zu implementieren.
+Der Server ist eine [12-factor-app](https://12factor.net/) welche [Spring Boot (ein Java-Framework)](https://spring.io/projects/spring-boot) und Docker nutzt, um die 12 Faktoren in einer Java Anwendung zu implementieren. Aktuelle Versionen: Java 25, Spring Boot 4.1, MongoDB 8.3, Elasticsearch 8.19.
 
-Der Server Prozess ist ein containerisierter Java-Prozess, der eine JSON-over-HTTP API (manchmal auch REST-API genannt) für die Kommunikation mit dem Client anbietet. Die REST-API wird aktuell mit [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) realisiert, was zur Folge hat, dass der Server jeden Request in einem separaten Thread abarbeitet. Zur Benutzerauthentifizierung wird ein externer OpenID Connect Identity Provider verwendet, welcher mit [Spring Security](https://spring.io/projects/spring-security) angebunden wurde.
+Der Server Prozess ist ein containerisierter Java-Prozess, der eine JSON-over-HTTP API (manchmal auch REST-API genannt) für die Kommunikation mit dem Client anbietet. Die REST-API wird aktuell mit [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) realisiert, was zur Folge hat, dass der Server jeden Request in einem separaten Thread abarbeitet. Die Benutzerauthentifizierung wird vom Server selbst übernommen (siehe [Authentifizierung](#authentifizierung)).
 
 Der Server Prozess ist zustandslos und kann dadurch sehr einfach horizontal skaliert werden, indem einfach mehrere Instanzen gestartet bzw. gestoppt werden. Die Laufzeitumgebung für den Server Prozess (Platform-as-a-Service) ist ein [AWS Fargate Cluster](https://aws.amazon.com/de/fargate/). Da Fargate die Containerisierung nicht für uns übernimmt (im Gegensatz zu Cloudfoundry), erzeugen wir während des Buildprozesses ([Github Actions](https://github.com/dzhw/metadatamanagement/actions)) ein Containerimage und deployen dies zur [Amazon ECR](https://aws.amazon.com/de/ecr/).
 
@@ -39,7 +41,7 @@ Die AWS-Ressourcen werden mit [Terraform](https://www.terraform.io/) für alle d
 Intern ist die Java Anwendung wie eine klassische Spring Anwendung strukturiert, d.h. es gibt fachliche Slices abgeleitet von den [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) der Anwendung und technische Schichten (Web bzw. REST, Service, Repository).
 
 ### Externe Dienste
-Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), Kommunikation (RabbitMQ-as-a-Service) mit dem Benutzer, Prerendering für Crawler (Seo4Ajax) und Authentication (DLP als OpenID Connect Identity). Für Analytics wird Matomo eingesetzt.
+Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a-Service), Suche (Elasticsearch-as-a-Service), DOI-Registrierung (DataCite), PID-Registrierung von Variablen (da|ra) und Prerendering für Crawler (Seo4Ajax). Die Benutzerauthentifizierung übernimmt der Server selbst (integrierter OAuth2-Server). Für Analytics wird Matomo eingesetzt.
 
 #### Primary Datastore - MongoDB
 [MongoDB](https://docs.mongodb.com/) ist unsere primärer Datenstore, welcher eine normalisierte Form unserer [Aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) (Studie/Datenpaket, Erhebung, Instrument, Frage, Datensatz, Variable, Publikation, Konzept) persistiert. MongoDB-as-a-Service wird uns zur Verfügung gestellt von [Scalegrid](https://scalegrid.io/).
@@ -50,11 +52,11 @@ Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a
 #### E-Mail
 Der Server nutzt [Amazon SES](https://aws.amazon.com/de/ses/) um den Benutzern HTML-E-Mails via SMTP zu senden. Diese Mails werden mit [Thymeleaf (eine Template Engine für HTML Dokumente)](https://www.thymeleaf.org/) serverseitig gerendert.
 
-#### Message Broker - RabbitMQ
-Der Server nutzt [RabbitMQ](https://www.rabbitmq.com/) als [Message Broker](https://en.wikipedia.org/wiki/Message_broker) um (administrative) Nachrichten via [WebSockets](https://developer.mozilla.org/de/docs/WebSockets) an alle Benutzer zu senden. RabbitMQ-as-a-Service wird uns zur Verfügung gestellt von [CloudAMQP](https://www.cloudamqp.com/).
+#### DataCite - DOI-Registrierung
+Wir nutzen die JSON-REST-API von [DataCite](https://datacite.org/), um DOIs für unsere Daten- und Analysepakete bei jedem Release (und Pre-Release) zu registrieren bzw. zu aktualisieren (`DataCiteService`). Details siehe [[Metadata and DOI registration at DataCite]].
 
-#### da|ra - Doi Registrierung
-Wir nutzen [da|ra's](https://www.da-ra.de/home/) XML-API um DOIs für unsere Datenpakete bei jedem Release zu registrieren. Um ein da|ra-konformes XML aus unseren Metadaten zu erzeugen, nutzen wir [Freemarker](https://freemarker.apache.org/).
+#### da|ra - PID-Registrierung für Variablen
+Die XML-API von [da|ra](https://www.da-ra.de/home/) wird nur noch zur Registrierung von PIDs für Variablen genutzt (`DaraPidClientService`). Diese Funktion ist in Produktion derzeit deaktiviert. Details siehe [[PID Registration]].
 
 #### Prerender - seo4ajax
 Wir nutzen [seo4ajax](https://console.seo4ajax.com/), um Crawlern von Suchmaschinen und Bots von sozialen Netzwerken serverseitig gerendertes HTML zur Verfügung zu stellen. Seo4ajax hat einen eigenen Crawler, der regelmäßig unsere Seiten besucht und in einem Cache ablegt. Die Crawler und Bots bekommen dann die Seiten aus dem Cache.
@@ -62,8 +64,13 @@ Wir nutzen [seo4ajax](https://console.seo4ajax.com/), um Crawlern von Suchmaschi
 #### Analytics - Matomo aka. Piwik
 Wir nutzen dieselbe, von der HIS eG gehostete, Matomo-Instanz zur statistischen Auswertung von Benutzerzugriffen, wie die DZHW-Webseite. Dabei wird per Javascript u.a. getrackt, wie lange Besucher auf der Webseite waren, welche Suchbegriffe im MDM verwendet wurden und welche Materialien heruntergeladen wurden.
 
-#### DLP als OpenID Connect Identity Provider
-Das DLP wird zur Authentifizierung und Autorisierung der User verwendet. Es hat dabei die Rolle eines OpenID Connect kompatiblen Identity Providers, welcher mit Spring Security angebunden wird.
+### Authentifizierung
+Die Authentifizierung und Autorisierung der User erfolgt im MDM selbst. Der Server ist mit [Spring Authorization Server](https://spring.io/projects/spring-authorization-server) als OAuth2-Server konfiguriert (`OAuth2ServerConfiguration`, `RegisteredClientConfiguration`):
+- Der Client meldet sich per Password-Grant am Token-Endpoint `/oauth/token` an. Zusätzlich wird der Refresh-Token-Grant unterstützt.
+- Die ausgestellten (opaken) Tokens werden in MongoDB gespeichert (`MongoDbOAuth2AuthorizationService`) und bei jedem Request über `MongoOAuth2OpaqueTokenIntrospector` geprüft.
+- Benutzer und Rollen liegen ebenfalls in MongoDB (`usermanagement`-Slice).
+
+Ein externer Identity Provider (z.B. das DLP) wird nicht verwendet.
 
 ## Architekturevolution
 Im Folgenden wird beschrieben, wie die aktuelle Architektur des MDM schrittweise entstanden ist.
@@ -119,12 +126,15 @@ Da die Platform für unsere Server Container (Pivotal Web Services) lediglich in
 
 Verglichen mit Pivotal Web Services haben wir jetzt zwar mehr Aufwand, können dank Terraform allerdings die benötigte Infrastruktur bei AWS deklarativ und versionskontrolliert verwalten.
 
-### Evolutionsschritt 6 (WIP, Work-In-Progress)
-Da ein Single-Sign-On zwischen DLP und MDM gewünscht wurde, wurde das mit Spring Security realisierte, interne Usermanagement durch einen externen Identity Provider (OpenID Connect kompatibel) ersetzt. Dieser Identity Provider wird vom DLP bereitgestellt.
+### Evolutionsschritt 6 (nicht umgesetzt)
+Da ein Single-Sign-On zwischen DLP und MDM gewünscht wurde, sollte das mit Spring Security realisierte, interne Usermanagement durch einen externen Identity Provider (OpenID Connect kompatibel) ersetzt werden, der vom DLP bereitgestellt wird. Dieser Schritt wurde nicht in den Hauptzweig übernommen. Das MDM nutzt weiterhin sein internes Usermanagement.
+
+### Evolutionsschritt 7
+Upgrade des Technologiestacks auf Java 25, Spring Boot 4, MongoDB 8.3 und Elasticsearch 8.19. Das OAuth2-Setup wurde dabei auf Spring Authorization Server umgestellt. RabbitMQ und WebSockets (administrative Nachrichten an alle Benutzer) wurden entfernt. Die DOI-Registrierung wurde von da|ra auf DataCite umgestellt.
 
 Damit sind wir bei der aktuellen Architektur angekommen. Aber auch diese stellen wir schon in Frage:
 1. Die User Experiences wird von vielen kritisiert, da das MDM sich nicht in das Design der DZHW-Umsysteme integriert und auch nicht die Komplexität der Domäne vor dem Benutzer versteckt.
-2. AngularJS wurde von Google mittlerweile komplett neu implementiert. Das neue, auf Typescript basierende, Angular löst viele Probleme, die wir auch festgestellt haben, wie z.B. lange Startup-Zeiten des Clients durch Parsen und Initialisieren des Javascript-Codes.
+2. AngularJS wurde von Google mittlerweile komplett neu implementiert. Das neue, auf Typescript basierende, Angular löst viele Probleme, die wir auch festgestellt haben, wie z.B. lange Startup-Zeiten des Clients durch Parsen und Initialisieren des Javascript-Codes. Die Migration hat begonnen (hybride Anwendung), der Großteil des Codes ist aber noch AngularJS.
 3. Multithreading zur Verarbeitung von HTTP-Requests ist ressourcenintensiv. [Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux) erscheint eine bessere Alternative.
 4. [Microservice Architekturen](https://de.wikipedia.org/wiki/Microservices) versprechen eine bessere Modularisierung des Backends. Momentan favorisieren wir allerdings [Modulithen](https://github.com/odrotbohm/moduliths).  
 5. Elasticsearch liefert nicht annähernd die gleichen Features (z.B. bessere Unterstützung der deutschen Sprache) wie die Google Search Engine, welche man auf der Google Cloud Platform dazubuchen könnte.

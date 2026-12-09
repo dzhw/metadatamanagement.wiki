@@ -1,7 +1,7 @@
 # Metadata Import
 This page describes all import interfaces of the MDM.
 
-Notice: all upload files have to be encoded in UTF8. At the moment you can only use Chrome and Firefox to upload files (see Discussion [Issue 644](https://github.com/dzhw/metadatamanagement/issues/664)).
+Notice: all upload files have to be encoded in UTF8. Use a current browser (e.g. Chrome, Firefox or Edge) to upload files. Internet Explorer is not supported (see the old discussion in [Issue 664](https://github.com/dzhw/metadatamanagement/issues/664)).
 
 The following metadata imports are available:
 <!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->

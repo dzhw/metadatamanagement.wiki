@@ -54,6 +54,7 @@ We track when a visitor clicks a download link in the MDM. Therefore it is possi
 Matomo allows to track arbitrary events (e.g. visitor clicks a specific button) in order to be able to understand what a visitor does in the application. Those events have to be defined in the MDM client code. Currently we track the following events:
 - "report-publications": tracked when a visitor clicks one of the buttons which can be used to report related publications.
 - "download-method-report": tracked when a visitor clicks a download link of a method report.
+- "download-script": tracked when a visitor clicks the download link of a script attachment in an analysis package.
 - "add-to-shopping-cart": tracked when a visitor clicks the button "Add to shopping cart".
 - "checkout-shopping-cart": tracked when a visitor clicks the button "Order free of charge"
 

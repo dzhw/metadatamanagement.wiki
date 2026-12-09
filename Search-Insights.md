@@ -2,10 +2,10 @@ Elasticsearch which is the search engine empowering our metadata search distingu
 
 This document describes which fields of our domain model are used for **matching** and which fields are used for **scoring**.
 
-For each domain object all fields (german and english ones) plus some fields from related domain objects (see [Sub Documents](#sub-documents)) are used for **matching**. For our search the words the user types in have to match "exactly" (case insensitive) but not in order.
+For each domain object all fields (german and english ones) plus some fields from related domain objects (see [Sub Documents](#sub-documents)) are used for **matching**. All these fields are copied into one `all` field, which is analyzed with an ngram analyzer (ngrams of 1-5 characters, lowercase). The query is analyzed the same way and all of its ngrams have to match (`operator: AND`). This means a match does not need whole words: parts of words also match (case insensitive), and the order of the words does not matter.
 
 ## Sub Documents
-The following list describes all fields of all sub documents. These fields are used for **matching** in addition to the fields of the domain object itself. (e.g. When you search for variables and type 'dzhw' it will match many variables cause the institution of most Data Package Sub Documents is 'DZHW' and is copied into each Variable of the data üpackage).
+The following list describes all fields of all sub documents. These fields are used for **matching** in addition to the fields of the domain object itself. (e.g. When you search for variables and type 'dzhw' it will match many variables cause the institution of most Data Package Sub Documents is 'DZHW' and is copied into each Variable of the data package).
 
 - Data Package Sub Document:
   - id
@@ -69,7 +69,7 @@ The following list describes all fields of all sub documents. These fields are u
   - language
 
 ## Scoring
-By now we have described how we find matches for the words the user typed into our search box. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for data packages and types 'absolventen' then all Studies having 'absolventen' in the title receive a reward (of one Point in this case).
+By now we have described how we find matches for the words the user typed into our search box. This section is about how we decide which matches are more relevant than others. Simplified a match receives a reward when it contains a word, which the user typed in, in a specific field. E.g.: If the user searches for data packages and types 'absolventen' then all Data Packages having 'absolventen' in the title receive a reward (of one Point in this case).
 
 We have three levels of rewards:
 1. Super (10 Points): For fields like dataPackage.surveyDesign (search for 'dzhw querschnitt') which have to overtake other matches.
@@ -81,39 +81,55 @@ Since we can find matches for english words even when the user is currently view
 To summarize: For each word which the user typed in and which is present in one of the fields described below the match receives a reward.
 
 ### Fields and Rewards for scoring
-- Study Search
+The rewards are defined in `mdm-frontend/src/app/legacy/searchmanagement/services/search.dao.js`. Fields with a German and an English version (e.g. `title.de` / `title.en`) get the language-dependent reward described above. Most fields are matched via their `.ngrams` sub field.
+
+- Data Package Search
   - title (major)
   - surveyDesign (super)
-  - surveyDataType (super)
+  - surveyDataTypes (super)
+  - accessWays (super)
+  - concepts.title, concepts.tags, concepts.tagsElsst.prefLabel (major)
   - id (major)
-  - projectContributors (major)
+  - projectContributors.firstName, middleName, lastName (major)
+  - tags, tagsElsst.prefLabel (major)
+  - description (minor)
+- Analysis Package Search
+  - title (major)
+  - id (major)
+  - authors.firstName, middleName, lastName (major)
+  - tags, tagsElsst.prefLabel (major)
   - description (minor)
 - Survey Search
   - title (major)
+  - concepts.title, concepts.tags (major)
   - dataType (major)
   - surveyMethod (major)
   - id (major)
-  - population (minor)
+  - population.description (minor)
   - sample (minor)
 - Instrument Search
   - description (major)
+  - concepts.title, concepts.tags (major)
   - id (major)
   - type (major)
   - title (minor)
 - Question Search
   - instrument.description (major)
+  - concepts.title, concepts.tags (major)
   - id (major)
   - number (super)
   - type (major)
   - questionText (minor)
 - Data Set Search
   - description (major)
+  - concepts.title, concepts.tags (major)
   - id (major)
   - type (major)
   - surveys.title (minor)
   - subDataSets.accessWays (minor)
 - Variable Search
   - label (major)
+  - concepts.title, concepts.tags (major)
   - name (major)
   - id (major)
   - dataType (major)
@@ -125,3 +141,9 @@ To summarize: For each word which the user typed in and which is present in one 
   - id (major)
   - year (super)
   - sourceReference (minor)
+- Concept Search
+  - title (major)
+  - id (major)
+  - authors.firstName, middleName, lastName (major)
+  - tags, tagsElsst.prefLabel (major)
+  - description (minor)

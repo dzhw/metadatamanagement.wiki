@@ -11,11 +11,9 @@ ab.
 Generell sind die folgenden Punkte zu beachten:
 
 -  ist alles so umgesetzt, wie erwartet?
--  verschiedene Browser benutzen (Firefox, Chrome, Internet Explorer 11
-   und - wenn möglich - Edge)
+-  verschiedene Browser benutzen (Firefox, Chrome und - wenn möglich -
+   Edge)
 -  sowohl deutsche als auch englische Seiten testen
--  Issues, die den Upload betreffen, können nur über Chrome und Firefox
-   getestet werden, da der Upload über IE nicht funktioniert
 -  bei Issues, die den Upload betreffen, auch prüfen, ob das
    Fehlerprotokoll nachvollziehbar ist
 -  nicht nur prüfen, ob etwas funktioniert, sondern auch, ob es nicht

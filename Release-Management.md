@@ -4,7 +4,7 @@ This page describes the Release Management of our Metadata Management Aplication
 
 ![Release Management](images/release_management.jpg)
 
-We are using feature branches and some other permanent branches. Every push to `development`, `test` or `master` is built by GitHub Actions and deployed automatically to the matching stage (see [[CI Pipeline]]):
+We are using feature branches and some other permanent branches. Every push to `development`, `test` or `master` is built by GitHub Actions and deployed automatically to the matching stage (see [[CI Pipeline|CI-Pipeline]]):
 
 | Branch | Stage |
 |---|---|

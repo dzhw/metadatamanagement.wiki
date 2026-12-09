@@ -53,10 +53,10 @@ Der Server nutzt mehrere externe Dienste u.a. für Datenpersistenz (MongoDB-as-a
 Der Server nutzt [Amazon SES](https://aws.amazon.com/de/ses/) um den Benutzern HTML-E-Mails via SMTP zu senden. Diese Mails werden mit [Thymeleaf (eine Template Engine für HTML Dokumente)](https://www.thymeleaf.org/) serverseitig gerendert.
 
 #### DataCite - DOI-Registrierung
-Wir nutzen die JSON-REST-API von [DataCite](https://datacite.org/), um DOIs für unsere Daten- und Analysepakete bei jedem Release (und Pre-Release) zu registrieren bzw. zu aktualisieren (`DataCiteService`). Details siehe [[Metadata and DOI registration at DataCite]].
+Wir nutzen die JSON-REST-API von [DataCite](https://datacite.org/), um DOIs für unsere Daten- und Analysepakete bei jedem Release (und Pre-Release) zu registrieren bzw. zu aktualisieren (`DataCiteService`). Details siehe [[Metadata and DOI registration at DataCite|Metadata-and-DOI-registration-at-DataCite]].
 
 #### da|ra - PID-Registrierung für Variablen
-Die XML-API von [da|ra](https://www.da-ra.de/home/) wird nur noch zur Registrierung von PIDs für Variablen genutzt (`DaraPidClientService`). Diese Funktion ist in Produktion derzeit deaktiviert. Details siehe [[PID Registration]].
+Die XML-API von [da|ra](https://www.da-ra.de/home/) wird nur noch zur Registrierung von PIDs für Variablen genutzt (`DaraPidClientService`). Diese Funktion ist in Produktion derzeit deaktiviert. Details siehe [[PID Registration|PID-Registration]].
 
 #### Prerender - seo4ajax
 Wir nutzen [seo4ajax](https://console.seo4ajax.com/), um Crawlern von Suchmaschinen und Bots von sozialen Netzwerken serverseitig gerendertes HTML zur Verfügung zu stellen. Seo4ajax hat einen eigenen Crawler, der regelmäßig unsere Seiten besucht und in einem Cache ablegt. Die Crawler und Bots bekommen dann die Seiten aus dem Cache.

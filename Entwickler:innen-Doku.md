@@ -28,7 +28,7 @@ Eine aus dem Code generierte JavaDoc kann [hier](https://dzhw.github.io/metadata
 Datenaufbereitungsprojekte oder kurz Projekte werden durch angemeldete Publisher in der Seitenleiste des Clients angelegt und im [Projektcockpit](https://metadatamanagement.readthedocs.io/de/latest/03_ProjektCockpit.html) bearbeitet.
 
 Projekte - und damit die in dem Projekt angelegten Metadaten - können entweder der Gruppe der Publisher oder der Gruppe der Data Provider zur Bearbeitung zugewiesen sein. Das Zuweisen zur jeweils anderen Projektgruppe ist im Projektcockpit möglich. Ein Projekt dient entweder der Veröffentlichung eines Datenpakets und seiner Metadaten, oder der Veröffentlichung eines Analysepakets und seiner Metadaten. Mit der Veröffentlichung einer Version größer oder gleich 1.0.0 werden die Metadaten auch bei DataCite veröffentlicht und dabei wird eine DOI (Digital Object Identifier) zu dem entsprechenden Datenpaket oder Analysepaket registriert. Details dazu finden sich hier:
-[[Metadata and DOI registration at DataCite]]
+[[Metadata and DOI registration at DataCite|Metadata-and-DOI-registration-at-DataCite]]
 
 Bei der Veröffentlichung einer Projektversion entstehen "Schattenkopien" der aktuellen Mastermetadaten. Das bedeutet, dass jedes Objekt des Projektes (Datenpaket, Erhebungen, Instrumente, Fragen, Datensätze, Variablen Analysepaket, ... und Attachments) kopiert wird. Damit wird der Zustand des Projektes zu diesem Zeitpunkt festgehalten. Schattenkopien kennen die optionale ID ihrer Nachfolgerversion (`successorId`) und die ID ihres Masters (`masterId`). Masterobjekte erkennt man daran, dass `id` und `masterId` übereinstimmen. Die Schattenkopien haben eine `id` der Form `{masterId}-{version}`. Schattenkopien mit Version größer oder gleich 1.0.0 können nicht gelöscht werden, da bei DataCite eine öffentlich zugängliche Landing Page (die öffentliche Datenpaket- bzw. Analysepaketdetailseite) registriert wurde. Sobald eine Nachfolgeversion existiert, können Projektversionen jedoch im Projektcockpit versteckt werden. Damit sind sie nicht mehr über den Warenkorb beantragbar.
 
@@ -174,7 +174,7 @@ In den [Issues](https://github.com/dzhw/metadatamanagement/issues) findet sowohl
 
 Die [README](https://github.com/dzhw/metadatamanagement#readme) beschreibt, welche Abhängigkeiten sich sowohl Frontend- als auch Backendentwickler auf ihrem Rechner installieren müssen, um das MDM weiterzuentwickeln.
 
-[GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) werden verwendet, um das Paket kontinuierlich zu testen und zu deployen (siehe [[CI Pipeline]]). Früher wurden jede Nacht End-to-End-Tests ausgeführt, die das [Devsystem](https://dev.metadata.fdz.dzhw.eu) mit Hilfe des [Robotframeworks](https://robotframework.org/) und [Saucelabs](https://saucelabs.com/) aus Benutzersicht testen. Der nächtliche Lauf ist deaktiviert (der Workflow kann nur manuell gestartet werden), und die Tests werden seit 2021 nicht mehr gepflegt. Der Code für die E2E-Tests ist hier zu finden:
+[GitHub Actions](https://github.com/dzhw/metadatamanagement/actions) werden verwendet, um das Paket kontinuierlich zu testen und zu deployen (siehe [[CI Pipeline|CI-Pipeline]]). Früher wurden jede Nacht End-to-End-Tests ausgeführt, die das [Devsystem](https://dev.metadata.fdz.dzhw.eu) mit Hilfe des [Robotframeworks](https://robotframework.org/) und [Saucelabs](https://saucelabs.com/) aus Benutzersicht testen. Der nächtliche Lauf ist deaktiviert (der Workflow kann nur manuell gestartet werden), und die Tests werden seit 2021 nicht mehr gepflegt. Der Code für die E2E-Tests ist hier zu finden:
 https://github.com/dzhw/metadatamanagement/tree/development/src/test/robotframework
 
 Bei jedem Push von Commits werden durch GitHub Actions die JUnit-Tests des Backends ausgeführt. Sie nutzen [Testcontainers](https://testcontainers.com/), die MongoDB und Elasticsearch in Docker starten. Lokal wird daher ein laufender Docker-Daemon benötigt. Die Tests sind hier zu finden:
@@ -338,14 +338,14 @@ Der Message Broker und die WebSocket-Nachrichten an alle Benutzer:innen (Benutze
 
 ### 3.5 DataCite
 DataCite ist der Dienst, bei dem das MDM eine DOI (Digital Object Identifier) für veröffentlichte Datenpaket- und Analysepaketversionen zusammen mit einigen Metadaten registriert (`DataCiteService`, JSON-REST-API). Details dazu finden sich hier:
-[[Metadata and DOI registration at DataCite]]
+[[Metadata and DOI registration at DataCite|Metadata-and-DOI-registration-at-DataCite]]
 
 Lokale Entwicklersysteme sowie das Dev- und Testsystem registrieren DOIs mit dem Test-Präfix `10.83079`. Das Produktivsystem nutzt das Präfix `10.21249` (siehe `DoiBuilder`). Die Verbindungsdaten werden über die Umgebungsvariablen `DATACITE_ENDPOINT`, `DATACITE_USERNAME` und `DATACITE_PASSWORD` gesetzt.
 
 Zugangsdaten sind unter `s3://metadatamanagement-private/sensitive_variables.tf` zu finden.
 
 #### 3.5.1 da|ra (PID-Registrierung für Variablen)
-da|ra wird nur noch für die Registrierung von PIDs für Variablen verwendet (`DaraPidClientService`, siehe [[PID Registration]]). Die Funktion ist auf local, dev und test aktiv und **in Produktion deaktiviert** (`metadatamanagement.dara-pid.enabled: false` in `application-prod.yml`). Die Verbindungsdaten werden über `DARA_PID_ENDPOINT`, `DARA_PID_USERNAME` und `DARA_PID_PASSWORD` gesetzt.
+da|ra wird nur noch für die Registrierung von PIDs für Variablen verwendet (`DaraPidClientService`, siehe [[PID Registration|PID-Registration]]). Die Funktion ist auf local, dev und test aktiv und **in Produktion deaktiviert** (`metadatamanagement.dara-pid.enabled: false` in `application-prod.yml`). Die Verbindungsdaten werden über `DARA_PID_ENDPOINT`, `DARA_PID_USERNAME` und `DARA_PID_PASSWORD` gesetzt.
 
 Lokale Entwicklersysteme und das Dev- und Testsystem nutzen folgende da|ra Instanz: https://labs.da-ra.de/dara/mydara/index?lang=en
 

@@ -1,4 +1,4 @@
-> **Archiviert / Archived (2026-12):** The Robot Framework E2E tests have not been maintained since December 2021. The nightly workflow (`.github/workflows/nightly-e2e-tests.yml`) runs only when started manually and still uses the retired `ubuntu-18.04` runner, so it will most likely fail. This page is kept for reference only; see [[CI Pipeline]] for the current test setup.
+> **Archiviert / Archived (2026-12):** The Robot Framework E2E tests have not been maintained since December 2021. The nightly workflow (`.github/workflows/nightly-e2e-tests.yml`) runs only when started manually and still uses the retired `ubuntu-18.04` runner, so it will most likely fail. This page is kept for reference only; see [[CI Pipeline|CI-Pipeline]] for the current test setup.
 
 # Introduction
 We use Robot Framework as a tool to test the web app. The test object was the [dev stage](https://dev.metadata.fdz.dzhw.eu/).
